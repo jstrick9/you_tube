@@ -30,12 +30,12 @@
       "privacy": "public",
       "upload_status": "processed",
       "rejection": null,
-      "hours_live": 1562.3,
+      "hours_live": 1568.8,
       "vph": 0.008,
-      "checked_at": "2026-11-28T18:18:21.218293+00:00",
+      "checked_at": "2026-11-29T00:50:33.619603+00:00",
       "engaged_views_window": {
         "start": "2026-09-24",
-        "end": "2026-11-28"
+        "end": "2026-11-29"
       },
       "vph_basis": "engaged_views",
       "retention_curve_last_attempt_at": "2026-11-28T18:18:21.218293+00:00",
@@ -79,9 +79,9 @@
       "privacy": "public",
       "upload_status": "processed",
       "rejection": null,
-      "hours_live": 1556.8,
-      "vph": 0.389,
-      "checked_at": "2026-11-28T18:18:21.218293+00:00",
+      "hours_live": 1563.3,
+      "vph": 0.388,
+      "checked_at": "2026-11-29T00:50:33.619603+00:00",
       "curve_points": 100,
       "end_watch_ratio": 0.4939,
       "watch_ratio_at_15pct": 1.0277,
@@ -101,12 +101,12 @@
       "first_below_half_watch_ratio_at": 0.99,
       "engaged_views_window": {
         "start": "2026-09-24",
-        "end": "2026-11-28"
+        "end": "2026-11-29"
       },
       "vph_basis": "engaged_views",
       "retention_curve_last_attempt_at": "2026-11-28T18:18:21.218293+00:00",
-      "a_views": 1273,
-      "engaged_views_90d": 605,
+      "a_views": 1276,
+      "engaged_views_90d": 606,
       "avg_view_pct": 78.94,
       "avg_view_dur": 34,
       "subs_gained": 2,
@@ -156,9 +156,9 @@
       "privacy": "public",
       "upload_status": "processed",
       "rejection": null,
-      "hours_live": 1553.8,
-      "vph": 0.39,
-      "checked_at": "2026-11-28T18:18:21.218293+00:00",
+      "hours_live": 1560.3,
+      "vph": 0.388,
+      "checked_at": "2026-11-29T00:50:33.619603+00:00",
       "curve_points": 100,
       "end_watch_ratio": 0.0814,
       "watch_ratio_at_15pct": 0.9136,
@@ -178,7 +178,7 @@
       "first_below_half_watch_ratio_at": 0.29,
       "engaged_views_window": {
         "start": "2026-09-24",
-        "end": "2026-11-28"
+        "end": "2026-11-29"
       },
       "vph_basis": "engaged_views",
       "retention_curve_last_attempt_at": "2026-11-28T18:18:21.218293+00:00",
@@ -233,9 +233,9 @@
       "privacy": "public",
       "upload_status": "processed",
       "rejection": null,
-      "hours_live": 1538.3,
-      "vph": 0.304,
-      "checked_at": "2026-11-28T18:18:21.218293+00:00",
+      "hours_live": 1544.8,
+      "vph": 0.303,
+      "checked_at": "2026-11-29T00:50:33.619603+00:00",
       "curve_points": 100,
       "end_watch_ratio": 0.2146,
       "watch_ratio_at_15pct": 1.118,
@@ -255,7 +255,7 @@
       "first_below_half_watch_ratio_at": 0.34,
       "engaged_views_window": {
         "start": "2026-09-24",
-        "end": "2026-11-28"
+        "end": "2026-11-29"
       },
       "vph_basis": "engaged_views",
       "retention_curve_last_attempt_at": "2026-11-28T18:18:21.218293+00:00",
@@ -310,9 +310,9 @@
       "privacy": "public",
       "upload_status": "processed",
       "rejection": null,
-      "hours_live": 1532.8,
-      "vph": 0.232,
-      "checked_at": "2026-11-28T18:18:21.218293+00:00",
+      "hours_live": 1539.3,
+      "vph": 0.231,
+      "checked_at": "2026-11-29T00:50:33.619603+00:00",
       "curve_points": 100,
       "end_watch_ratio": 0.291,
       "watch_ratio_at_15pct": 1.1271,
@@ -332,7 +332,7 @@
       "first_below_half_watch_ratio_at": 0.5,
       "engaged_views_window": {
         "start": "2026-09-24",
-        "end": "2026-11-28"
+        "end": "2026-11-29"
       },
       "vph_basis": "engaged_views",
       "retention_curve_last_attempt_at": "2026-11-28T18:18:21.218293+00:00",
@@ -387,9 +387,9 @@
       "privacy": "public",
       "upload_status": "processed",
       "rejection": null,
-      "hours_live": 1529.8,
-      "vph": 0.325,
-      "checked_at": "2026-11-28T18:18:21.218293+00:00",
+      "hours_live": 1536.3,
+      "vph": 0.323,
+      "checked_at": "2026-11-29T00:50:33.619603+00:00",
       "curve_points": 100,
       "end_watch_ratio": 0.0827,
       "watch_ratio_at_15pct": 0.6593,
@@ -409,7 +409,7 @@
       "first_below_half_watch_ratio_at": 0.19,
       "engaged_views_window": {
         "start": "2026-09-24",
-        "end": "2026-11-28"
+        "end": "2026-11-29"
       },
       "vph_basis": "engaged_views",
       "retention_curve_last_attempt_at": "2026-11-28T18:18:21.218293+00:00",
@@ -464,9 +464,9 @@
       "privacy": "public",
       "upload_status": "processed",
       "rejection": null,
-      "hours_live": 1514.3,
-      "vph": 0.252,
-      "checked_at": "2026-11-28T18:18:21.218293+00:00",
+      "hours_live": 1520.8,
+      "vph": 0.251,
+      "checked_at": "2026-11-29T00:50:33.619603+00:00",
       "curve_points": 100,
       "end_watch_ratio": 0.0971,
       "watch_ratio_at_15pct": 0.9554,
@@ -486,7 +486,7 @@
       "first_below_half_watch_ratio_at": 0.34,
       "engaged_views_window": {
         "start": "2026-09-24",
-        "end": "2026-11-28"
+        "end": "2026-11-29"
       },
       "vph_basis": "engaged_views",
       "retention_curve_last_attempt_at": "2026-11-28T18:18:21.218293+00:00",
@@ -541,9 +541,9 @@
       "privacy": "public",
       "upload_status": "processed",
       "rejection": null,
-      "hours_live": 1508.8,
-      "vph": 0.363,
-      "checked_at": "2026-11-28T18:18:21.218293+00:00",
+      "hours_live": 1515.3,
+      "vph": 0.361,
+      "checked_at": "2026-11-29T00:50:33.619603+00:00",
       "curve_points": 100,
       "end_watch_ratio": 0.3297,
       "watch_ratio_at_15pct": 1.0037,
@@ -563,7 +563,7 @@
       "first_below_half_watch_ratio_at": 0.45,
       "engaged_views_window": {
         "start": "2026-09-24",
-        "end": "2026-11-28"
+        "end": "2026-11-29"
       },
       "vph_basis": "engaged_views",
       "retention_curve_last_attempt_at": "2026-11-28T18:18:21.218293+00:00",
@@ -618,9 +618,9 @@
       "privacy": "public",
       "upload_status": "processed",
       "rejection": null,
-      "hours_live": 1505.8,
-      "vph": 0.165,
-      "checked_at": "2026-11-28T18:18:21.218293+00:00",
+      "hours_live": 1512.3,
+      "vph": 0.164,
+      "checked_at": "2026-11-29T00:50:33.619603+00:00",
       "curve_points": 100,
       "end_watch_ratio": 0.2379,
       "watch_ratio_at_15pct": 0.9637,
@@ -640,7 +640,7 @@
       "first_below_half_watch_ratio_at": 0.53,
       "engaged_views_window": {
         "start": "2026-09-24",
-        "end": "2026-11-28"
+        "end": "2026-11-29"
       },
       "vph_basis": "engaged_views",
       "retention_curve_last_attempt_at": "2026-11-28T18:18:21.218293+00:00",
@@ -695,9 +695,9 @@
       "privacy": "public",
       "upload_status": "processed",
       "rejection": null,
-      "hours_live": 1490.3,
-      "vph": 0.212,
-      "checked_at": "2026-11-28T18:18:21.218293+00:00",
+      "hours_live": 1496.8,
+      "vph": 0.211,
+      "checked_at": "2026-11-29T00:50:33.619603+00:00",
       "curve_points": 100,
       "end_watch_ratio": 0.1186,
       "watch_ratio_at_15pct": 1.0032,
@@ -717,7 +717,7 @@
       "first_below_half_watch_ratio_at": 0.39,
       "engaged_views_window": {
         "start": "2026-09-24",
-        "end": "2026-11-28"
+        "end": "2026-11-29"
       },
       "vph_basis": "engaged_views",
       "retention_curve_last_attempt_at": "2026-11-28T18:18:21.218293+00:00",
@@ -772,9 +772,9 @@
       "privacy": "public",
       "upload_status": "processed",
       "rejection": null,
-      "hours_live": 1484.8,
-      "vph": 0.365,
-      "checked_at": "2026-11-28T18:18:21.218293+00:00",
+      "hours_live": 1491.3,
+      "vph": 0.363,
+      "checked_at": "2026-11-29T00:50:33.619603+00:00",
       "curve_points": 100,
       "end_watch_ratio": 0.1556,
       "watch_ratio_at_15pct": 0.9013,
@@ -794,7 +794,7 @@
       "first_below_half_watch_ratio_at": 0.38,
       "engaged_views_window": {
         "start": "2026-09-24",
-        "end": "2026-11-28"
+        "end": "2026-11-29"
       },
       "vph_basis": "engaged_views",
       "retention_curve_last_attempt_at": "2026-11-28T18:18:21.218293+00:00",
@@ -849,9 +849,9 @@
       "privacy": "public",
       "upload_status": "processed",
       "rejection": null,
-      "hours_live": 1481.8,
-      "vph": 0.183,
-      "checked_at": "2026-11-28T18:18:21.218293+00:00",
+      "hours_live": 1488.3,
+      "vph": 0.182,
+      "checked_at": "2026-11-29T00:50:33.619603+00:00",
       "curve_points": 100,
       "end_watch_ratio": 0.1623,
       "watch_ratio_at_15pct": 0.9434,
@@ -871,7 +871,7 @@
       "first_below_half_watch_ratio_at": 0.33,
       "engaged_views_window": {
         "start": "2026-09-24",
-        "end": "2026-11-28"
+        "end": "2026-11-29"
       },
       "vph_basis": "engaged_views",
       "retention_curve_last_attempt_at": "2026-11-28T18:18:21.218293+00:00",
@@ -926,9 +926,9 @@
       "privacy": "public",
       "upload_status": "processed",
       "rejection": null,
-      "hours_live": 1466.3,
-      "vph": 0.369,
-      "checked_at": "2026-11-28T18:18:21.218293+00:00",
+      "hours_live": 1472.8,
+      "vph": 0.367,
+      "checked_at": "2026-11-29T00:50:33.619603+00:00",
       "curve_points": 100,
       "end_watch_ratio": 0.1571,
       "watch_ratio_at_15pct": 0.817,
@@ -948,7 +948,7 @@
       "first_below_half_watch_ratio_at": 0.25,
       "engaged_views_window": {
         "start": "2026-09-24",
-        "end": "2026-11-28"
+        "end": "2026-11-29"
       },
       "vph_basis": "engaged_views",
       "retention_curve_last_attempt_at": "2026-11-28T18:18:21.218293+00:00",
@@ -1081,9 +1081,9 @@
       "privacy": "public",
       "upload_status": "processed",
       "rejection": null,
-      "hours_live": 1442.3,
-      "vph": 0.042,
-      "checked_at": "2026-11-28T18:18:21.218293+00:00",
+      "hours_live": 1448.8,
+      "vph": 0.041,
+      "checked_at": "2026-11-29T00:50:33.619603+00:00",
       "curve_points": 100,
       "end_watch_ratio": 0.0702,
       "watch_ratio_at_15pct": 0.6491,
@@ -1103,7 +1103,7 @@
       "first_below_half_watch_ratio_at": 0.19,
       "engaged_views_window": {
         "start": "2026-09-24",
-        "end": "2026-11-28"
+        "end": "2026-11-29"
       },
       "vph_basis": "engaged_views",
       "retention_curve_last_attempt_at": "2026-11-28T18:18:21.218293+00:00",
@@ -1258,12 +1258,12 @@
       "privacy": "public",
       "upload_status": "processed",
       "rejection": null,
-      "hours_live": 1412.8,
+      "hours_live": 1419.3,
       "vph": 0.004,
-      "checked_at": "2026-11-28T18:18:21.218293+00:00",
+      "checked_at": "2026-11-29T00:50:33.619603+00:00",
       "engaged_views_window": {
         "start": "2026-09-24",
-        "end": "2026-11-28"
+        "end": "2026-11-29"
       },
       "vph_basis": "engaged_views",
       "retention_curve_last_attempt_at": "2026-11-28T18:18:21.218293+00:00",
@@ -1313,12 +1313,12 @@
       "privacy": "public",
       "upload_status": "processed",
       "rejection": null,
-      "hours_live": 1409.8,
+      "hours_live": 1416.3,
       "vph": 0.003,
-      "checked_at": "2026-11-28T18:18:21.218293+00:00",
+      "checked_at": "2026-11-29T00:50:33.619603+00:00",
       "engaged_views_window": {
         "start": "2026-09-24",
-        "end": "2026-11-28"
+        "end": "2026-11-29"
       },
       "vph_basis": "engaged_views",
       "retention_curve_last_attempt_at": "2026-11-28T18:18:21.218293+00:00",
@@ -1368,12 +1368,12 @@
       "privacy": "public",
       "upload_status": "processed",
       "rejection": null,
-      "hours_live": 1394.3,
+      "hours_live": 1400.8,
       "vph": 0.001,
-      "checked_at": "2026-11-28T18:18:21.218293+00:00",
+      "checked_at": "2026-11-29T00:50:33.619603+00:00",
       "engaged_views_window": {
         "start": "2026-09-24",
-        "end": "2026-11-28"
+        "end": "2026-11-29"
       },
       "vph_basis": "engaged_views",
       "retention_curve_last_attempt_at": "2026-11-28T18:18:21.218293+00:00",
@@ -1424,13 +1424,13 @@
       "privacy": "public",
       "upload_status": "processed",
       "rejection": null,
-      "hours_live": 1388.8,
-      "vph": 0.311,
-      "checked_at": "2026-11-28T18:18:21.218293+00:00",
+      "hours_live": 1395.3,
+      "vph": 0.31,
+      "checked_at": "2026-11-29T00:50:33.619603+00:00",
       "first_below_half_watch_ratio_at": 0.41,
       "engaged_views_window": {
         "start": "2026-09-24",
-        "end": "2026-11-28"
+        "end": "2026-11-29"
       },
       "vph_basis": "engaged_views",
       "retention_curve_last_attempt_at": "2026-11-28T18:18:21.218293+00:00",
@@ -1514,9 +1514,9 @@
       "privacy": "public",
       "upload_status": "processed",
       "rejection": null,
-      "hours_live": 1385.8,
-      "vph": 0.462,
-      "checked_at": "2026-11-28T18:18:21.218293+00:00",
+      "hours_live": 1392.3,
+      "vph": 0.46,
+      "checked_at": "2026-11-29T00:50:33.619603+00:00",
       "curve_points": 100,
       "end_watch_ratio": 0.4121,
       "watch_ratio_at_15pct": 1.0065,
@@ -1536,7 +1536,7 @@
       "first_below_half_watch_ratio_at": 0.6,
       "engaged_views_window": {
         "start": "2026-09-24",
-        "end": "2026-11-28"
+        "end": "2026-11-29"
       },
       "vph_basis": "engaged_views",
       "retention_curve_last_attempt_at": "2026-11-28T18:18:21.218293+00:00",
@@ -1592,15 +1592,15 @@
     "video_id": "j1f2p7A4P48",
     "status": "scheduled",
     "metrics": {
-      "views": 298,
+      "views": 300,
       "likes": 8,
       "comments": 0,
       "privacy": "public",
       "upload_status": "processed",
       "rejection": null,
-      "hours_live": 1370.3,
+      "hours_live": 1376.8,
       "vph": 0.066,
-      "checked_at": "2026-11-28T18:18:21.218293+00:00",
+      "checked_at": "2026-11-29T00:50:33.619603+00:00",
       "curve_points": 100,
       "end_watch_ratio": 0.2584,
       "watch_ratio_at_15pct": 1.1011,
@@ -1620,7 +1620,7 @@
       "first_below_half_watch_ratio_at": 0.5,
       "engaged_views_window": {
         "start": "2026-09-24",
-        "end": "2026-11-28"
+        "end": "2026-11-29"
       },
       "vph_basis": "engaged_views",
       "retention_curve_last_attempt_at": "2026-11-28T18:18:21.218293+00:00",
@@ -1681,9 +1681,9 @@
       "privacy": "public",
       "upload_status": "processed",
       "rejection": null,
-      "hours_live": 1364.8,
-      "vph": 0.1,
-      "checked_at": "2026-11-28T18:18:21.218293+00:00",
+      "hours_live": 1371.3,
+      "vph": 0.099,
+      "checked_at": "2026-11-29T00:50:33.619603+00:00",
       "curve_points": 100,
       "end_watch_ratio": 0.4188,
       "watch_ratio_at_15pct": 1.0427,
@@ -1703,7 +1703,7 @@
       "first_below_half_watch_ratio_at": 0.78,
       "engaged_views_window": {
         "start": "2026-09-24",
-        "end": "2026-11-28"
+        "end": "2026-11-29"
       },
       "vph_basis": "engaged_views",
       "retention_curve_last_attempt_at": "2026-11-28T18:18:21.218293+00:00",
@@ -1795,9 +1795,9 @@
       "privacy": "public",
       "upload_status": "processed",
       "rejection": null,
-      "hours_live": 1346.3,
-      "vph": 0.322,
-      "checked_at": "2026-11-28T18:18:21.218293+00:00",
+      "hours_live": 1352.8,
+      "vph": 0.321,
+      "checked_at": "2026-11-29T00:50:33.619603+00:00",
       "curve_points": 100,
       "end_watch_ratio": 0.2353,
       "watch_ratio_at_15pct": 1.0381,
@@ -1817,7 +1817,7 @@
       "first_below_half_watch_ratio_at": 0.45,
       "engaged_views_window": {
         "start": "2026-09-24",
-        "end": "2026-11-28"
+        "end": "2026-11-29"
       },
       "vph_basis": "engaged_views",
       "retention_curve_last_attempt_at": "2026-11-28T18:18:21.218293+00:00",
@@ -1881,9 +1881,9 @@
       "privacy": "public",
       "upload_status": "processed",
       "rejection": null,
-      "hours_live": 1361.8,
-      "vph": 0.518,
-      "checked_at": "2026-11-28T18:18:21.218293+00:00",
+      "hours_live": 1368.3,
+      "vph": 0.516,
+      "checked_at": "2026-11-29T00:50:33.619603+00:00",
       "curve_points": 100,
       "end_watch_ratio": 0.6677,
       "watch_ratio_at_15pct": 1.406,
@@ -1903,7 +1903,7 @@
       "first_below_half_watch_ratio_at": null,
       "engaged_views_window": {
         "start": "2026-09-24",
-        "end": "2026-11-28"
+        "end": "2026-11-29"
       },
       "vph_basis": "engaged_views",
       "retention_curve_last_attempt_at": "2026-11-28T18:18:21.218293+00:00",
@@ -2151,9 +2151,9 @@
       "privacy": "public",
       "upload_status": "processed",
       "rejection": null,
-      "hours_live": 1293.0,
-      "vph": 0.159,
-      "checked_at": "2026-11-28T18:18:21.218293+00:00",
+      "hours_live": 1299.5,
+      "vph": 0.158,
+      "checked_at": "2026-11-29T00:50:33.619603+00:00",
       "curve_points": 100,
       "end_watch_ratio": 0.3299,
       "watch_ratio_at_15pct": 1.2132,
@@ -2173,7 +2173,7 @@
       "first_below_half_watch_ratio_at": 0.68,
       "engaged_views_window": {
         "start": "2026-09-24",
-        "end": "2026-11-28"
+        "end": "2026-11-29"
       },
       "vph_basis": "engaged_views",
       "retention_curve_last_attempt_at": "2026-11-28T18:18:21.218293+00:00",
@@ -2274,9 +2274,9 @@
       "privacy": "public",
       "upload_status": "processed",
       "rejection": null,
-      "hours_live": 1289.3,
-      "vph": 0.178,
-      "checked_at": "2026-11-28T18:18:21.218293+00:00",
+      "hours_live": 1295.8,
+      "vph": 0.177,
+      "checked_at": "2026-11-29T00:50:33.619603+00:00",
       "curve_points": 100,
       "end_watch_ratio": 0.4677,
       "watch_ratio_at_15pct": 1.2339,
@@ -2296,7 +2296,7 @@
       "first_below_half_watch_ratio_at": 0.78,
       "engaged_views_window": {
         "start": "2026-09-24",
-        "end": "2026-11-28"
+        "end": "2026-11-29"
       },
       "vph_basis": "engaged_views",
       "retention_curve_last_attempt_at": "2026-11-28T18:18:21.218293+00:00",
@@ -2406,9 +2406,9 @@
       "privacy": "public",
       "upload_status": "processed",
       "rejection": null,
-      "hours_live": 1268.2,
-      "vph": 0.288,
-      "checked_at": "2026-11-28T18:18:21.218293+00:00",
+      "hours_live": 1274.7,
+      "vph": 0.286,
+      "checked_at": "2026-11-29T00:50:33.619603+00:00",
       "curve_points": 100,
       "end_watch_ratio": 0.1853,
       "watch_ratio_at_15pct": 1.0799,
@@ -2428,7 +2428,7 @@
       "first_below_half_watch_ratio_at": 0.48,
       "engaged_views_window": {
         "start": "2026-09-24",
-        "end": "2026-11-28"
+        "end": "2026-11-29"
       },
       "vph_basis": "engaged_views",
       "retention_curve_last_attempt_at": "2026-11-28T18:18:21.218293+00:00",
@@ -2527,9 +2527,9 @@
       "privacy": "public",
       "upload_status": "processed",
       "rejection": null,
-      "hours_live": 1265.6,
-      "vph": 0.521,
-      "checked_at": "2026-11-28T18:18:21.218293+00:00",
+      "hours_live": 1272.2,
+      "vph": 0.519,
+      "checked_at": "2026-11-29T00:50:33.619603+00:00",
       "curve_points": 100,
       "end_watch_ratio": 1.177,
       "watch_ratio_at_15pct": 1.8053,
@@ -2549,7 +2549,7 @@
       "first_below_half_watch_ratio_at": null,
       "engaged_views_window": {
         "start": "2026-09-24",
-        "end": "2026-11-28"
+        "end": "2026-11-29"
       },
       "vph_basis": "engaged_views",
       "retention_curve_last_attempt_at": "2026-11-28T18:18:21.218293+00:00",
@@ -2654,9 +2654,9 @@
       "privacy": "public",
       "upload_status": "processed",
       "rejection": null,
-      "hours_live": 1250.2,
-      "vph": 0.096,
-      "checked_at": "2026-11-28T18:18:21.218293+00:00",
+      "hours_live": 1256.8,
+      "vph": 0.095,
+      "checked_at": "2026-11-29T00:50:33.619603+00:00",
       "curve_points": 100,
       "end_watch_ratio": 0.1842,
       "watch_ratio_at_15pct": 1.0965,
@@ -2676,7 +2676,7 @@
       "first_below_half_watch_ratio_at": 0.43,
       "engaged_views_window": {
         "start": "2026-09-24",
-        "end": "2026-11-28"
+        "end": "2026-11-29"
       },
       "vph_basis": "engaged_views",
       "retention_curve_last_attempt_at": "2026-11-28T18:18:21.218293+00:00",
@@ -2783,9 +2783,9 @@
       "privacy": "public",
       "upload_status": "processed",
       "rejection": null,
-      "hours_live": 1244.6,
+      "hours_live": 1251.2,
       "vph": 0.07,
-      "checked_at": "2026-11-28T18:18:21.218293+00:00",
+      "checked_at": "2026-11-29T00:50:33.619603+00:00",
       "curve_points": 100,
       "end_watch_ratio": 0.6986,
       "watch_ratio_at_15pct": 1.5616,
@@ -2805,7 +2805,7 @@
       "first_below_half_watch_ratio_at": null,
       "engaged_views_window": {
         "start": "2026-09-24",
-        "end": "2026-11-28"
+        "end": "2026-11-29"
       },
       "vph_basis": "engaged_views",
       "retention_curve_last_attempt_at": "2026-11-28T18:18:21.218293+00:00",
@@ -2903,9 +2903,9 @@
       "privacy": "public",
       "upload_status": "processed",
       "rejection": null,
-      "hours_live": 1242.4,
-      "vph": 0.192,
-      "checked_at": "2026-11-28T18:18:21.218293+00:00",
+      "hours_live": 1249.0,
+      "vph": 0.191,
+      "checked_at": "2026-11-29T00:50:33.619603+00:00",
       "curve_points": 100,
       "end_watch_ratio": 0.4183,
       "watch_ratio_at_15pct": 1.1961,
@@ -2925,7 +2925,7 @@
       "first_below_half_watch_ratio_at": 0.77,
       "engaged_views_window": {
         "start": "2026-09-24",
-        "end": "2026-11-28"
+        "end": "2026-11-29"
       },
       "vph_basis": "engaged_views",
       "retention_curve_last_attempt_at": "2026-11-28T18:18:21.218293+00:00",
@@ -3028,12 +3028,12 @@
       "privacy": "public",
       "upload_status": "processed",
       "rejection": null,
-      "hours_live": 1221.4,
+      "hours_live": 1228.0,
       "vph": 0.102,
-      "checked_at": "2026-11-28T18:18:21.218293+00:00",
+      "checked_at": "2026-11-29T00:50:33.619603+00:00",
       "engaged_views_window": {
         "start": "2026-09-24",
-        "end": "2026-11-28"
+        "end": "2026-11-29"
       },
       "vph_basis": "engaged_views",
       "watch_ratio_at_15pct": 4.2556,
@@ -3148,12 +3148,12 @@
       "privacy": "public",
       "upload_status": "processed",
       "rejection": null,
-      "hours_live": 1218.4,
-      "vph": 0.14,
-      "checked_at": "2026-11-28T18:18:21.218293+00:00",
+      "hours_live": 1225.0,
+      "vph": 0.139,
+      "checked_at": "2026-11-29T00:50:33.619603+00:00",
       "engaged_views_window": {
         "start": "2026-09-24",
-        "end": "2026-11-28"
+        "end": "2026-11-29"
       },
       "vph_basis": "engaged_views",
       "retention_curve_last_attempt_at": "2026-11-28T18:18:21.218293+00:00",
@@ -3260,12 +3260,12 @@
       "privacy": "public",
       "upload_status": "processed",
       "rejection": null,
-      "hours_live": 1201.6,
+      "hours_live": 1208.2,
       "vph": 0.022,
-      "checked_at": "2026-11-28T18:18:21.218293+00:00",
+      "checked_at": "2026-11-29T00:50:33.619603+00:00",
       "engaged_views_window": {
         "start": "2026-09-24",
-        "end": "2026-11-28"
+        "end": "2026-11-29"
       },
       "vph_basis": "engaged_views",
       "retention_curve_last_attempt_at": "2026-11-23T22:06:33.524362+00:00",
@@ -3448,12 +3448,12 @@
       "privacy": "public",
       "upload_status": "processed",
       "rejection": null,
-      "hours_live": 1173.4,
+      "hours_live": 1179.9,
       "vph": 0.031,
-      "checked_at": "2026-11-28T18:18:21.218293+00:00",
+      "checked_at": "2026-11-29T00:50:33.619603+00:00",
       "engaged_views_window": {
         "start": "2026-09-24",
-        "end": "2026-11-28"
+        "end": "2026-11-29"
       },
       "vph_basis": "engaged_views",
       "retention_curve_last_attempt_at": "2026-11-28T18:18:21.218293+00:00",
@@ -3601,12 +3601,12 @@
       "rejection": null,
       "engaged_views_window": {
         "start": "2026-09-24",
-        "end": "2026-11-28"
+        "end": "2026-11-29"
       },
-      "hours_live": 932.9,
-      "vph": 0.158,
+      "hours_live": 939.5,
+      "vph": 0.156,
       "vph_basis": "engaged_views",
-      "checked_at": "2026-11-28T18:18:21.218293+00:00",
+      "checked_at": "2026-11-29T00:50:33.619603+00:00",
       "retention_curve_last_attempt_at": "2026-11-28T18:18:21.218293+00:00",
       "a_views": 724,
       "engaged_views_90d": 147,
@@ -3761,12 +3761,12 @@
       "rejection": null,
       "engaged_views_window": {
         "start": "2026-09-24",
-        "end": "2026-11-28"
+        "end": "2026-11-29"
       },
-      "hours_live": 433.9,
-      "vph": 1.286,
+      "hours_live": 440.4,
+      "vph": 1.267,
       "vph_basis": "engaged_views",
-      "checked_at": "2026-11-28T18:18:21.218293+00:00",
+      "checked_at": "2026-11-29T00:50:33.619603+00:00",
       "retention_curve_last_attempt_at": "2026-11-28T18:18:21.218293+00:00",
       "a_views": 1338,
       "engaged_views_90d": 558,
