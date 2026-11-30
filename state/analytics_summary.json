@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T18:45:57.519963+00:00",
+  "updated": "2026-11-30T01:39:02.853704+00:00",
   "videos_total": 45,
   "videos_7d": 0,
   "views_7d": 0,
@@ -46,7 +46,7 @@
         },
         {
           "arm": "culture",
-          "mean": 0.426,
+          "mean": 0.427,
           "n": 3
         }
       ]
@@ -102,7 +102,7 @@
         },
         {
           "arm": "plot_twist",
-          "mean": 0.395,
+          "mean": 0.396,
           "n": 2
         }
       ]
@@ -340,10 +340,10 @@
     }
   },
   "retention_curve_refresh": {
-    "attempted_videos": 0,
+    "attempted_videos": 35,
     "usable_reports_returned": 0,
     "reports_with_segment_metrics": 0,
-    "reports_without_usable_rows": 0,
+    "reports_without_usable_rows": 35,
     "note": "Current-pass query results only. Missing rows are not zeroes; this summary does not distinguish an empty report from a failed per-video query."
   },
   "retention_segments": {
@@ -467,8 +467,8 @@
     "n": 35,
     "gate_pct": 70.0,
     "metric": "average_view_percentage",
-    "passing": 12,
-    "pass_rate": 0.343,
+    "passing": 11,
+    "pass_rate": 0.314,
     "median_avg_view_pct": 59.75,
     "learning_qualified": {
       "minimum_sample_views": 50,
@@ -479,18 +479,18 @@
       "median_avg_view_pct": 59.59
     },
     "provisional_n": 5,
-    "provisional_below_target": 2,
-    "verdict": "12/35 measured videos clear the internal 70% average-view target (median 60%). This is average watch percentage, not the share of viewers who reached the end. 30/35 meet the configured ≥50-view learning sample; 5 low- or unknown-sample reading(s) are provisional."
+    "provisional_below_target": 3,
+    "verdict": "11/35 measured videos clear the internal 70% average-view target (median 60%). This is average watch percentage, not the share of viewers who reached the end. 30/35 meet the configured ≥50-view learning sample; 5 low- or unknown-sample reading(s) are provisional."
   },
   "average_view_watchlist": {
     "gate_pct": 70.0,
     "minimum_sample_views": 50,
     "evaluated": 35,
-    "below_target": 23,
+    "below_target": 24,
     "qualified_evaluated": 30,
     "qualified_below_target": 21,
     "provisional_evaluated": 5,
-    "provisional_below_target": 2,
+    "provisional_below_target": 3,
     "shown": 10,
     "videos": [
       {
@@ -657,7 +657,7 @@
   },
   "subscribers": {
     "net_90d": 28,
-    "views_90d": 10867,
+    "views_90d": 10870,
     "per_1k_views": 2.58,
     "videos": 36,
     "denominator_basis": "engaged_views",
@@ -668,13 +668,13 @@
   },
   "shorts_monetization": {
     "metric": "engaged_views",
-    "engaged_views_90d": 10867,
+    "engaged_views_90d": 10870,
     "expanded_ypp_threshold": 3000000,
     "current_full_ypp_threshold": 10000000,
     "feb_2027_full_ypp_threshold": 20000000,
-    "expanded_threshold_progress": 0.003622,
+    "expanded_threshold_progress": 0.003623,
     "current_full_threshold_progress": 0.001087,
-    "feb_2027_full_threshold_progress": 0.000543,
+    "feb_2027_full_threshold_progress": 0.000544,
     "public_videos": 36,
     "videos_with_metric": 36,
     "coverage": 1.0,
