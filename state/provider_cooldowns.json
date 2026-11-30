@@ -6,18 +6,7 @@
       "status_code": 402,
       "recorded_at": "2026-11-29T18:50:27.711490+00:00",
       "blocked_until": "2026-11-30T18:50:27.711490+00:00"
-    },
-    "gemini": {
-      "reason": "repeated_http_5xx",
-      "status_code": 503,
-      "recorded_at": "2026-11-30T01:41:27.115391+00:00",
-      "blocked_until": "2026-11-30T01:51:27.115391+00:00"
     }
   },
-  "failures_5xx": {
-    "gemini": {
-      "count": 3,
-      "last_at": "2026-11-30T01:41:27.115372+00:00"
-    }
-  }
+  "failures_5xx": {}
 }
