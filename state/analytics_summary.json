@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T00:23:02.221838+00:00",
+  "updated": "2026-12-01T18:04:30.343941+00:00",
   "videos_total": 45,
   "videos_7d": 0,
   "views_7d": 0,
@@ -36,7 +36,7 @@
         },
         {
           "arm": "science",
-          "mean": 0.464,
+          "mean": 0.465,
           "n": 7
         },
         {
@@ -46,7 +46,7 @@
         },
         {
           "arm": "culture",
-          "mean": 0.427,
+          "mean": 0.428,
           "n": 3
         }
       ]
@@ -62,12 +62,12 @@
         },
         {
           "arm": "guess_reveal",
-          "mean": 0.526,
+          "mean": 0.525,
           "n": 1
         },
         {
           "arm": "dumbest_decision",
-          "mean": 0.524,
+          "mean": 0.523,
           "n": 1
         },
         {
@@ -97,7 +97,7 @@
         },
         {
           "arm": "backstory",
-          "mean": 0.44,
+          "mean": 0.441,
           "n": 5
         },
         {
@@ -241,12 +241,12 @@
         },
         {
           "arm": "hot_take",
-          "mean": 0.486,
+          "mean": 0.487,
           "n": 1
         },
         {
           "arm": "challenge",
-          "mean": 0.398,
+          "mean": 0.399,
           "n": 2
         }
       ]
@@ -262,7 +262,7 @@
     {
       "title": "Why Beavers Bully Trees #shorts",
       "id": "Rvls-5FVgdg",
-      "views": 1451,
+      "views": 1452,
       "avg_view_pct": 90.44
     },
     {
@@ -286,7 +286,7 @@
     {
       "title": "When the Catholic Church Banned Heliocentrism #shorts",
       "id": "vBTIN-iRO9k",
-      "views": 1276,
+      "views": 1277,
       "avg_view_pct": 78.94
     },
     {
@@ -340,10 +340,10 @@
     }
   },
   "retention_curve_refresh": {
-    "attempted_videos": 0,
+    "attempted_videos": 36,
     "usable_reports_returned": 0,
     "reports_with_segment_metrics": 0,
-    "reports_without_usable_rows": 0,
+    "reports_without_usable_rows": 36,
     "note": "Current-pass query results only. Missing rows are not zeroes; this summary does not distinguish an empty report from a failed per-video query."
   },
   "retention_segments": {
