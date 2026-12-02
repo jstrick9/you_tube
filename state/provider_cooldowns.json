@@ -1,12 +1,17 @@
 {
   "schema_version": 1,
   "providers": {
-    "mistral": {
-      "reason": "billing_or_entitlement",
-      "status_code": 402,
-      "recorded_at": "2026-11-30T23:32:26.786521+00:00",
-      "blocked_until": "2026-12-01T23:32:26.786521+00:00"
+    "gemini": {
+      "reason": "repeated_http_5xx",
+      "status_code": 503,
+      "recorded_at": "2026-12-02T08:07:06.239510+00:00",
+      "blocked_until": "2026-12-02T08:17:06.239510+00:00"
     }
   },
-  "failures_5xx": {}
+  "failures_5xx": {
+    "gemini": {
+      "count": 3,
+      "last_at": "2026-12-02T08:07:06.239491+00:00"
+    }
+  }
 }
