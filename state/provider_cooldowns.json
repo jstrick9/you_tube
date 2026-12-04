@@ -1,5 +1,10 @@
 {
   "schema_version": 1,
   "providers": {},
-  "failures_5xx": {}
+  "failures_5xx": {
+    "gemini": {
+      "count": 1,
+      "last_at": "2026-12-04T20:00:13.488554+00:00"
+    }
+  }
 }
