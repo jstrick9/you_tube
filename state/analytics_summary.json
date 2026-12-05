@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T09:45:27.587452+00:00",
+  "updated": "2026-12-05T18:50:04.048329+00:00",
   "videos_total": 45,
   "videos_7d": 0,
   "views_7d": 0,
@@ -57,7 +57,7 @@
       "arms": [
         {
           "arm": "scale_shock",
-          "mean": 0.536,
+          "mean": 0.535,
           "n": 3
         },
         {
@@ -246,7 +246,7 @@
         },
         {
           "arm": "challenge",
-          "mean": 0.402,
+          "mean": 0.403,
           "n": 2
         }
       ]
@@ -311,14 +311,14 @@
       "title": "The Surprising History of Barbie and Mattel #shorts",
       "id": "kM3myuf1c-Y",
       "views": 1188,
-      "avg_view_pct": 41.76
+      "avg_view_pct": null
     }
   ],
   "rejected": [],
   "retention": {
     "videos": 27,
     "where": "hook",
-    "verdict": "Largest relative watch-ratio drop: 20% of the opening level between 10% and 20% of runtime (opening). This is a ratio-curve change, not a percentage of viewers. Median average view percentage is 60% against the internal 70% target.",
+    "verdict": "Largest relative watch-ratio drop: 20% of the opening level between 10% and 20% of runtime (opening). This is a ratio-curve change, not a percentage of viewers. Median average view percentage is 62% against the internal 70% target.",
     "avg_curve": [
       1.4094,
       1.313,
@@ -332,7 +332,7 @@
       0.488,
       0.4303
     ],
-    "median_avg_view_pct": 59.59,
+    "median_avg_view_pct": 62.23,
     "worst_drop": {
       "size_of_opening_ratio": 0.2016,
       "from_pct": 10,
@@ -464,51 +464,35 @@
     "interpretation": "Small samples and different trending topics, lanes, and posting times can affect outcomes. Treat these summaries as exploratory; no treatment is auto-selected and no score or retention metric adds a publication veto."
   },
   "average_view_target": {
-    "n": 35,
+    "n": 31,
     "gate_pct": 70.0,
     "metric": "average_view_percentage",
     "passing": 11,
-    "pass_rate": 0.314,
-    "median_avg_view_pct": 59.75,
+    "pass_rate": 0.355,
+    "median_avg_view_pct": 63.49,
     "learning_qualified": {
       "minimum_sample_views": 50,
       "sample_basis": "engaged_views_90d; public views are used only when engaged views are unavailable",
-      "n": 30,
+      "n": 26,
       "passing": 9,
-      "pass_rate": 0.3,
-      "median_avg_view_pct": 59.59
+      "pass_rate": 0.346,
+      "median_avg_view_pct": 62.23
     },
     "provisional_n": 5,
     "provisional_below_target": 3,
-    "verdict": "11/35 measured videos clear the internal 70% average-view target (median 60%). This is average watch percentage, not the share of viewers who reached the end. 30/35 meet the configured ≥50-view learning sample; 5 low- or unknown-sample reading(s) are provisional."
+    "verdict": "11/31 measured videos clear the internal 70% average-view target (median 63%). This is average watch percentage, not the share of viewers who reached the end. 26/31 meet the configured ≥50-view learning sample; 5 low- or unknown-sample reading(s) are provisional."
   },
   "average_view_watchlist": {
     "gate_pct": 70.0,
     "minimum_sample_views": 50,
-    "evaluated": 35,
-    "below_target": 24,
-    "qualified_evaluated": 30,
-    "qualified_below_target": 21,
+    "evaluated": 31,
+    "below_target": 20,
+    "qualified_evaluated": 26,
+    "qualified_below_target": 17,
     "provisional_evaluated": 5,
     "provisional_below_target": 3,
     "shown": 10,
     "videos": [
-      {
-        "id": "oTgoKlCkGE0",
-        "title": "How Your Liver Rebuilds Itself #shorts",
-        "topic": "Why is the liver so weirdly regenerative?",
-        "created_at": "2026-09-25T17:00:40.966352+00:00",
-        "category": "science",
-        "format": "backstory",
-        "hook_style": "bold_claim",
-        "duration_seconds": 45.6,
-        "avg_view_pct": 30.05,
-        "views": 1129,
-        "engaged_views_90d": 497,
-        "sample_size": 497,
-        "sample_basis": "engaged_views_90d",
-        "sample_qualified": true
-      },
       {
         "id": "Tm86-6r3k6I",
         "title": "The Strange Origin Story of the Venus Flytrap #shorts",
@@ -522,38 +506,6 @@
         "views": 333,
         "engaged_views_90d": 60,
         "sample_size": 60,
-        "sample_basis": "engaged_views_90d",
-        "sample_qualified": true
-      },
-      {
-        "id": "OyHMkwqEOKo",
-        "title": "Can you win chess by losing everything? #shorts",
-        "topic": "In losing chess, a chess variant where the goal is to lose by getting your pieces captured or getting stalemated, it is known that 13 of white's 20 opening moves lead to a forced win for black.",
-        "created_at": "2026-09-25T17:00:44.383783+00:00",
-        "category": "culture",
-        "format": "myth_vs_fact",
-        "hook_style": "question",
-        "duration_seconds": 31.8,
-        "avg_view_pct": 41.37,
-        "views": 1160,
-        "engaged_views_90d": 381,
-        "sample_size": 381,
-        "sample_basis": "engaged_views_90d",
-        "sample_qualified": true
-      },
-      {
-        "id": "kM3myuf1c-Y",
-        "title": "The Surprising History of Barbie and Mattel #shorts",
-        "topic": "a 1963 Barbie outfit \"Barbie Baby-Sits\" came with a bathroom scale set at 50 kg (110 pounds). To scale Barbie is 1.75 m (5'9\"), so this is underweight. It also included a book titled How to Lose Weight which advised \"Don't eat!\"",
-        "created_at": "2026-09-24T18:04:55.259364+00:00",
-        "category": "culture",
-        "format": "myth_vs_fact",
-        "hook_style": "question",
-        "duration_seconds": 35.8,
-        "avg_view_pct": 41.76,
-        "views": 1188,
-        "engaged_views_90d": 606,
-        "sample_size": 606,
         "sample_basis": "engaged_views_90d",
         "sample_qualified": true
       },
@@ -652,33 +604,81 @@
         "sample_size": 120,
         "sample_basis": "engaged_views_90d",
         "sample_qualified": true
+      },
+      {
+        "id": "j1f2p7A4P48",
+        "title": "Why Did Aztec Swords Use Volcanic Glass Blades? #shorts",
+        "topic": "Why FEATHER Swords? Aztec",
+        "created_at": "2026-10-01T17:16:03.564535+00:00",
+        "category": "history",
+        "format": "myth_buster",
+        "hook_style": "question",
+        "duration_seconds": 26.8,
+        "avg_view_pct": 53.54,
+        "views": 301,
+        "engaged_views_90d": 91,
+        "sample_size": 91,
+        "sample_basis": "engaged_views_90d",
+        "sample_qualified": true
+      },
+      {
+        "id": "Mh57dHFzYa0",
+        "title": "How Helicopter Linemen Work on Live Power Lines #shorts",
+        "topic": "HOW Do Helicopter Linemen Work on Live Power Lines?",
+        "created_at": "2026-10-02T16:53:17.029702+00:00",
+        "category": "technology",
+        "format": "sounds_fake",
+        "hook_style": "you_statement",
+        "duration_seconds": 29.0,
+        "avg_view_pct": 53.78,
+        "views": 1033,
+        "engaged_views_90d": 435,
+        "sample_size": 435,
+        "sample_basis": "engaged_views_90d",
+        "sample_qualified": true
+      },
+      {
+        "id": "1ed_FohPwqs",
+        "title": "How the Largest Animal Ever Eats Tiny Prey #shorts",
+        "topic": "How Blue Whales Feed",
+        "created_at": "2026-10-01T17:15:58.611792+00:00",
+        "category": "animals",
+        "format": "scale_shock",
+        "hook_style": "question",
+        "duration_seconds": 23.0,
+        "avg_view_pct": 54.56,
+        "views": 1204,
+        "engaged_views_90d": 432,
+        "sample_size": 432,
+        "sample_basis": "engaged_views_90d",
+        "sample_qualified": true
       }
     ]
   },
   "subscribers": {
-    "net_90d": 28,
-    "views_90d": 10874,
-    "per_1k_views": 2.57,
+    "net_90d": 25,
+    "views_90d": 27843,
+    "per_1k_views": 0.9,
     "videos": 36,
-    "denominator_basis": "engaged_views",
-    "videos_with_engaged_views": 36,
-    "complete_engaged_view_coverage": true,
-    "days_to_500": 1607.1,
-    "days_to_1000": 3214.3
+    "denominator_basis": "public_views_fallback",
+    "videos_with_engaged_views": 32,
+    "complete_engaged_view_coverage": false,
+    "days_to_500": 1800.0,
+    "days_to_1000": 3600.0
   },
   "shorts_monetization": {
     "metric": "engaged_views",
-    "engaged_views_90d": 10874,
+    "engaged_views_90d": 9035,
     "expanded_ypp_threshold": 3000000,
     "current_full_ypp_threshold": 10000000,
     "feb_2027_full_ypp_threshold": 20000000,
-    "expanded_threshold_progress": 0.003625,
-    "current_full_threshold_progress": 0.001087,
-    "feb_2027_full_threshold_progress": 0.000544,
+    "expanded_threshold_progress": 0.003012,
+    "current_full_threshold_progress": 0.000904,
+    "feb_2027_full_threshold_progress": 0.000452,
     "public_videos": 36,
-    "videos_with_metric": 36,
-    "coverage": 1.0,
-    "complete": true,
+    "videos_with_metric": 32,
+    "coverage": 0.889,
+    "complete": false,
     "note": "Partial if coverage is below 100%; only YouTube Analytics engagedViews count toward this proxy."
   },
   "originality": {
