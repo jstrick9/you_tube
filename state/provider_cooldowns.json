@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "providers": {
-    "mistral": {
-      "reason": "rate_limited",
-      "status_code": 429,
-      "recorded_at": "2026-12-06T01:19:53.289049+00:00",
-      "blocked_until": "2026-12-06T01:39:53.289049+00:00"
-    },
     "gemini": {
       "reason": "quota_exhausted",
       "status_code": 429,
       "recorded_at": "2026-12-06T01:27:01.483992+00:00",
       "blocked_until": "2026-12-07T01:27:01.483992+00:00"
+    },
+    "mistral": {
+      "reason": "rate_limited",
+      "status_code": 429,
+      "recorded_at": "2026-12-06T07:23:19.648088+00:00",
+      "blocked_until": "2026-12-06T07:43:19.648088+00:00"
     }
   },
   "failures_5xx": {}
