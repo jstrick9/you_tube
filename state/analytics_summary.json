@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T09:27:03.903879+00:00",
+  "updated": "2026-12-06T18:47:17.359883+00:00",
   "videos_total": 45,
   "videos_7d": 0,
   "views_7d": 0,
@@ -31,7 +31,7 @@
         },
         {
           "arm": "history",
-          "mean": 0.484,
+          "mean": 0.485,
           "n": 5
         },
         {
@@ -87,7 +87,7 @@
         },
         {
           "arm": "ranked_escalation",
-          "mean": 0.482,
+          "mean": 0.483,
           "n": 1
         },
         {
@@ -340,10 +340,10 @@
     }
   },
   "retention_curve_refresh": {
-    "attempted_videos": 0,
+    "attempted_videos": 36,
     "usable_reports_returned": 0,
     "reports_with_segment_metrics": 0,
-    "reports_without_usable_rows": 0,
+    "reports_without_usable_rows": 36,
     "note": "Current-pass query results only. Missing rows are not zeroes; this summary does not distinguish an empty report from a failed per-video query."
   },
   "retention_segments": {
@@ -535,7 +535,7 @@
         "hook_style": "question",
         "duration_seconds": 31.8,
         "avg_view_pct": 41.37,
-        "views": 1160,
+        "views": 1161,
         "engaged_views_90d": 381,
         "sample_size": 381,
         "sample_basis": "engaged_views_90d",
