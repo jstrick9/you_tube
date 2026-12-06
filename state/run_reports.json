@@ -1,174 +1,6 @@
 [
   {
     "schema_version": 1,
-    "run_id": "20261126-053626-3537",
-    "workflow_run_id": "45761779422",
-    "workflow_run_attempt": "1",
-    "started_at": "2026-11-26T05:36:26.428715+00:00",
-    "finished_at": "2026-11-26T05:41:53.124682+00:00",
-    "duration_seconds": 326.696,
-    "mode": "upload",
-    "target_count": 3,
-    "target_count_known": true,
-    "produced_count": 0,
-    "scheduled_count": 0,
-    "upload_failure_count": 0,
-    "outcome": "no_output",
-    "stage": "cleanup",
-    "stage_entries": {
-      "initialization": 1,
-      "trends": 1,
-      "topic_selection": 3,
-      "vision_preflight": 1,
-      "topic_production": 1,
-      "topic_validation": 2,
-      "script_research": 4,
-      "script_draft": 1,
-      "upload": 1,
-      "cleanup": 1
-    },
-    "retry_budgets": {
-      "script_drafts": 4,
-      "visual_repairs": 2,
-      "selection_rounds": 3,
-      "topics_per_video": 6
-    },
-    "topic_attempts": [
-      {
-        "index": 1,
-        "topic": "Why the Moon Looks Bigger Tonight",
-        "topic_key": "why the moon looks bigger tonight",
-        "outcome": "rejected",
-        "stage": "script_draft",
-        "failure_category": "script_or_grounding_rejected"
-      },
-      {
-        "index": 2,
-        "topic": "What If the Sun Became a Giant Star?",
-        "topic_key": "what if the sun became a giant star",
-        "outcome": "rejected",
-        "stage": "script_research",
-        "failure_category": "script_or_grounding_rejected"
-      }
-    ],
-    "failures": [
-      {
-        "at": "2026-11-26T05:41:08.153213+00:00",
-        "stage": "script_draft",
-        "category": "script_or_review_gate",
-        "exception_type": "LLMError",
-        "attempt": 1
-      },
-      {
-        "at": "2026-11-26T05:41:08.153344+00:00",
-        "stage": "script_research",
-        "category": "script_or_grounding_rejected"
-      },
-      {
-        "at": "2026-11-26T05:41:30.254642+00:00",
-        "stage": "topic_selection",
-        "category": "no_more_eligible_trending_topics"
-      },
-      {
-        "at": "2026-11-26T05:41:53.121330+00:00",
-        "stage": "script_research",
-        "category": "source_subject_mismatch"
-      },
-      {
-        "at": "2026-11-26T05:41:53.121428+00:00",
-        "stage": "script_research",
-        "category": "script_or_grounding_rejected"
-      },
-      {
-        "at": "2026-11-26T05:41:53.121525+00:00",
-        "stage": "topic_selection",
-        "category": "selection_round_budget_exhausted"
-      },
-      {
-        "at": "2026-11-26T05:41:53.121545+00:00",
-        "stage": "topic_selection",
-        "category": "selection_round_budget_exhausted"
-      }
-    ],
-    "retry_events": [
-      {
-        "stage": "topic_selection",
-        "attempt": 1,
-        "limit": 3,
-        "action": "select_fresh_live_candidates"
-      },
-      {
-        "stage": "topic_selection",
-        "attempt": 2,
-        "limit": 3,
-        "action": "select_fresh_live_candidates"
-      }
-    ],
-    "provider_events": [
-      {
-        "provider": "pollinations",
-        "status_code": 402,
-        "action": "cooldown_skip",
-        "at": "2026-11-26T05:36:26.429354+00:00",
-        "cooldown_until": "2026-11-26T08:24:31.582341+00:00"
-      },
-      {
-        "provider": "mistral",
-        "status_code": 402,
-        "action": "cooldown_skip",
-        "at": "2026-11-26T05:36:26.429366+00:00",
-        "cooldown_until": "2026-11-26T20:01:22.251694+00:00"
-      },
-      {
-        "provider": "groq",
-        "status_code": 429,
-        "action": "model_rate_limited",
-        "at": "2026-11-26T05:37:00.770422+00:00",
-        "retry_after_seconds": 13.0
-      },
-      {
-        "provider": "groq",
-        "status_code": 429,
-        "action": "model_rate_limited",
-        "at": "2026-11-26T05:37:27.490846+00:00",
-        "retry_after_seconds": 1.0
-      },
-      {
-        "provider": "groq",
-        "status_code": 429,
-        "action": "model_rate_limited",
-        "at": "2026-11-26T05:37:30.544304+00:00",
-        "retry_after_seconds": 35.0
-      },
-      {
-        "provider": "gemini",
-        "status_code": 503,
-        "action": "transient_failure",
-        "at": "2026-11-26T05:37:31.347619+00:00"
-      },
-      {
-        "provider": "gemini",
-        "status_code": 503,
-        "action": "transient_failure",
-        "at": "2026-11-26T05:37:42.962972+00:00"
-      },
-      {
-        "provider": "gemini",
-        "status_code": null,
-        "action": "transient_network_failure",
-        "at": "2026-11-26T05:39:20.964652+00:00"
-      }
-    ],
-    "grounding_repairs": [],
-    "top_up": true,
-    "rate_limited_models": [
-      "groq:openai/gpt-oss-120b",
-      "groq:openai/gpt-oss-20b",
-      "groq:qwen/qwen3.8-27b"
-    ]
-  },
-  {
-    "schema_version": 1,
     "run_id": "20261126-080535-3412",
     "workflow_run_id": "45780085982",
     "workflow_run_attempt": "1",
@@ -4577,5 +4409,349 @@
     "retry_events": [],
     "provider_events": [],
     "preflight_skip_reason": "delayed_schedule_superseded"
+  },
+  {
+    "schema_version": 1,
+    "run_id": "20261206-011606-3411",
+    "workflow_run_id": "47592044098",
+    "workflow_run_attempt": "1",
+    "started_at": "2026-12-06T01:16:06.663326+00:00",
+    "finished_at": "2026-12-06T01:42:00.076027+00:00",
+    "duration_seconds": 1553.413,
+    "mode": "upload",
+    "target_count": 3,
+    "target_count_known": true,
+    "produced_count": 0,
+    "scheduled_count": 0,
+    "upload_failure_count": 0,
+    "outcome": "no_output",
+    "stage": "cleanup",
+    "stage_entries": {
+      "initialization": 1,
+      "trends": 1,
+      "topic_selection": 3,
+      "vision_preflight": 1,
+      "topic_production": 1,
+      "topic_validation": 11,
+      "script_research": 22,
+      "script_draft": 5,
+      "script_review": 4,
+      "tts": 3,
+      "visuals": 3,
+      "music": 3,
+      "render_qa": 6,
+      "upload": 1,
+      "cleanup": 1
+    },
+    "retry_budgets": {
+      "script_drafts": 4,
+      "visual_repairs": 2,
+      "selection_rounds": 3,
+      "topics_per_video": 6
+    },
+    "topic_attempts": [
+      {
+        "index": 1,
+        "topic": "How fast does Jupiter spin?",
+        "topic_key": "how fast does jupiter spin",
+        "outcome": "rejected",
+        "stage": "render_qa",
+        "failure_category": "no_verified_shot_replacement"
+      },
+      {
+        "index": 1,
+        "topic": "Crazy Moon Events Coming in 2027!",
+        "topic_key": "crazy moon events coming in 2027",
+        "outcome": "rejected",
+        "stage": "render_qa",
+        "failure_category": "visual_repair_budget_exhausted"
+      },
+      {
+        "index": 1,
+        "topic": "How Weaver Ants Build Homes With Living Leaves",
+        "topic_key": "how weaver ants build homes with living leaves",
+        "outcome": "rejected",
+        "stage": "render_qa",
+        "failure_category": "no_verified_shot_replacement"
+      },
+      {
+        "index": 1,
+        "topic": "A WALL OF THORNS ACROSS INDIA",
+        "topic_key": "a wall of thorns across india",
+        "outcome": "rejected",
+        "stage": "script_research",
+        "failure_category": "script_or_grounding_rejected"
+      },
+      {
+        "index": 1,
+        "topic": "Kya Aapko Pata Hai Kya? Church Gate Station Ka Naam Church Gate Kyun Pada! Mumbai History",
+        "topic_key": "kya aapko pata hai kya church gate station ka naam church gate kyun pada mumbai history",
+        "outcome": "rejected",
+        "stage": "script_research",
+        "failure_category": "script_or_grounding_rejected"
+      },
+      {
+        "index": 1,
+        "topic": "How One London Order Cost Pakistan the Siachen Glacier",
+        "topic_key": "how one london order cost pakistan the siachen glacier",
+        "outcome": "rejected",
+        "stage": "script_draft",
+        "failure_category": "script_or_grounding_rejected"
+      },
+      {
+        "index": 2,
+        "topic": "Africa’s Giant Antelope With Incredible Strength! Eland Bull",
+        "topic_key": "africas giant antelope with incredible strength eland bull",
+        "outcome": "rejected",
+        "stage": "script_research",
+        "failure_category": "script_or_grounding_rejected"
+      },
+      {
+        "index": 2,
+        "topic": "Discovery of a Hidden Ancient Bronze Idol",
+        "topic_key": "discovery of a hidden ancient bronze idol",
+        "outcome": "rejected",
+        "stage": "script_research",
+        "failure_category": "script_or_grounding_rejected"
+      },
+      {
+        "index": 2,
+        "topic": "December 2026 Space Events Don't Miss These Amazing Sky Events!",
+        "topic_key": "december 2026 space events dont miss these amazing sky events",
+        "outcome": "rejected",
+        "stage": "script_research",
+        "failure_category": "script_or_grounding_rejected"
+      },
+      {
+        "index": 2,
+        "topic": "Sad Story Of A Bird",
+        "topic_key": "sad story of a bird",
+        "outcome": "rejected",
+        "stage": "script_research",
+        "failure_category": "script_or_grounding_rejected"
+      },
+      {
+        "index": 2,
+        "topic": "An animal that can never see its mother's face even once",
+        "topic_key": "an animal that can never see its mothers face even once",
+        "outcome": "rejected",
+        "stage": "script_research",
+        "failure_category": "script_or_grounding_rejected"
+      }
+    ],
+    "failures": [
+      {
+        "at": "2026-12-06T01:22:43.228596+00:00",
+        "stage": "render_qa",
+        "category": "no_verified_shot_replacement",
+        "attempt": 1
+      },
+      {
+        "at": "2026-12-06T01:31:52.587879+00:00",
+        "stage": "render_qa",
+        "category": "visual_repair_budget_exhausted",
+        "attempt": 3
+      },
+      {
+        "at": "2026-12-06T01:40:01.018260+00:00",
+        "stage": "render_qa",
+        "category": "no_verified_shot_replacement",
+        "attempt": 2
+      },
+      {
+        "at": "2026-12-06T01:40:05.906658+00:00",
+        "stage": "script_research",
+        "category": "source_subject_mismatch"
+      },
+      {
+        "at": "2026-12-06T01:40:05.906806+00:00",
+        "stage": "script_research",
+        "category": "script_or_grounding_rejected"
+      },
+      {
+        "at": "2026-12-06T01:40:07.260362+00:00",
+        "stage": "script_research",
+        "category": "trend_angle_unsupported_by_source"
+      },
+      {
+        "at": "2026-12-06T01:40:07.260494+00:00",
+        "stage": "script_research",
+        "category": "script_or_grounding_rejected"
+      },
+      {
+        "at": "2026-12-06T01:41:34.927398+00:00",
+        "stage": "script_draft",
+        "category": "script_or_review_gate",
+        "exception_type": "LLMError",
+        "attempt": 1
+      },
+      {
+        "at": "2026-12-06T01:41:34.927651+00:00",
+        "stage": "script_research",
+        "category": "script_or_grounding_rejected"
+      },
+      {
+        "at": "2026-12-06T01:41:34.927767+00:00",
+        "stage": "topic_selection",
+        "category": "topic_attempt_budget_exhausted",
+        "attempt": 6
+      },
+      {
+        "at": "2026-12-06T01:41:37.329486+00:00",
+        "stage": "script_research",
+        "category": "trend_angle_unsupported_by_source"
+      },
+      {
+        "at": "2026-12-06T01:41:37.329613+00:00",
+        "stage": "script_research",
+        "category": "script_or_grounding_rejected"
+      },
+      {
+        "at": "2026-12-06T01:41:47.918241+00:00",
+        "stage": "script_research",
+        "category": "source_subject_mismatch"
+      },
+      {
+        "at": "2026-12-06T01:41:47.918368+00:00",
+        "stage": "script_research",
+        "category": "script_or_grounding_rejected"
+      },
+      {
+        "at": "2026-12-06T01:41:48.164283+00:00",
+        "stage": "script_research",
+        "category": "source_grounding_failed"
+      },
+      {
+        "at": "2026-12-06T01:41:48.164312+00:00",
+        "stage": "script_research",
+        "category": "script_or_grounding_rejected"
+      },
+      {
+        "at": "2026-12-06T01:41:58.410448+00:00",
+        "stage": "script_research",
+        "category": "trend_angle_unsupported_by_source"
+      },
+      {
+        "at": "2026-12-06T01:41:58.410639+00:00",
+        "stage": "script_research",
+        "category": "script_or_grounding_rejected"
+      },
+      {
+        "at": "2026-12-06T01:42:00.040967+00:00",
+        "stage": "script_research",
+        "category": "source_subject_mismatch"
+      },
+      {
+        "at": "2026-12-06T01:42:00.041094+00:00",
+        "stage": "script_research",
+        "category": "script_or_grounding_rejected"
+      },
+      {
+        "at": "2026-12-06T01:42:00.041182+00:00",
+        "stage": "topic_selection",
+        "category": "selection_round_budget_exhausted"
+      },
+      {
+        "at": "2026-12-06T01:42:00.041208+00:00",
+        "stage": "topic_selection",
+        "category": "selection_round_budget_exhausted"
+      }
+    ],
+    "retry_events": [
+      {
+        "stage": "script_review",
+        "attempt": 1,
+        "limit": 4,
+        "action": "rewrite_with_review_feedback"
+      },
+      {
+        "stage": "topic_selection",
+        "attempt": 1,
+        "limit": 3,
+        "action": "select_fresh_live_candidates"
+      },
+      {
+        "stage": "visual_repair",
+        "attempt": 1,
+        "limit": 3,
+        "action": "replace_rejected_shots_and_rerender"
+      },
+      {
+        "stage": "visual_repair",
+        "attempt": 2,
+        "limit": 3,
+        "action": "replace_rejected_shots_and_rerender"
+      },
+      {
+        "stage": "topic_selection",
+        "attempt": 2,
+        "limit": 3,
+        "action": "select_fresh_live_candidates"
+      },
+      {
+        "stage": "visual_repair",
+        "attempt": 1,
+        "limit": 3,
+        "action": "replace_rejected_shots_and_rerender"
+      }
+    ],
+    "provider_events": [
+      {
+        "provider": "groq",
+        "status_code": 429,
+        "action": "model_rate_limited",
+        "at": "2026-12-06T01:17:08.640032+00:00",
+        "retry_after_seconds": 33.0
+      },
+      {
+        "provider": "groq",
+        "status_code": 429,
+        "action": "model_rate_limited",
+        "at": "2026-12-06T01:17:53.445666+00:00",
+        "retry_after_seconds": 35.0
+      },
+      {
+        "provider": "groq",
+        "status_code": 429,
+        "action": "model_rate_limited",
+        "at": "2026-12-06T01:18:39.446588+00:00",
+        "retry_after_seconds": 53.0
+      },
+      {
+        "provider": "mistral",
+        "status_code": 429,
+        "action": "circuit_open",
+        "at": "2026-12-06T01:19:53.289659+00:00",
+        "cooldown_until": "2026-12-06T01:39:53.289049+00:00"
+      },
+      {
+        "provider": "gemini",
+        "status_code": 429,
+        "action": "circuit_open",
+        "at": "2026-12-06T01:27:01.484566+00:00",
+        "cooldown_until": "2026-12-07T01:27:01.483992+00:00"
+      },
+      {
+        "provider": "pollinations",
+        "status_code": 413,
+        "action": "model_request_too_large",
+        "at": "2026-12-06T01:41:34.702591+00:00"
+      },
+      {
+        "provider": "pollinations",
+        "status_code": 413,
+        "action": "model_request_too_large",
+        "at": "2026-12-06T01:41:34.927033+00:00"
+      }
+    ],
+    "grounding_repairs": [],
+    "top_up": true,
+    "rate_limited_models": [
+      "gemini:gemini-flash-lite-latest",
+      "groq:openai/gpt-oss-120b",
+      "groq:openai/gpt-oss-20b",
+      "groq:qwen/qwen3.8-27b",
+      "mistral:mistral-small-latest"
+    ]
   }
 ]
