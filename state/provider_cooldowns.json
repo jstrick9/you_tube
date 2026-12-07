@@ -1,12 +1,5 @@
 {
   "schema_version": 1,
-  "providers": {
-    "gemini": {
-      "reason": "quota_exhausted",
-      "status_code": 429,
-      "recorded_at": "2026-12-06T01:27:01.483992+00:00",
-      "blocked_until": "2026-12-07T01:27:01.483992+00:00"
-    }
-  },
+  "providers": {},
   "failures_5xx": {}
 }

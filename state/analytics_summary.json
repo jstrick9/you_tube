@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T18:47:17.359883+00:00",
+  "updated": "2026-12-07T01:30:13.737724+00:00",
   "videos_total": 45,
   "videos_7d": 0,
   "views_7d": 0,
@@ -16,7 +16,7 @@
         },
         {
           "arm": "mysteries",
-          "mean": 0.492,
+          "mean": 0.493,
           "n": 1
         },
         {
@@ -41,7 +41,7 @@
         },
         {
           "arm": "geography",
-          "mean": 0.445,
+          "mean": 0.446,
           "n": 2
         },
         {
@@ -77,7 +77,7 @@
         },
         {
           "arm": "sounds_fake",
-          "mean": 0.508,
+          "mean": 0.507,
           "n": 3
         },
         {
@@ -102,7 +102,7 @@
         },
         {
           "arm": "plot_twist",
-          "mean": 0.402,
+          "mean": 0.403,
           "n": 2
         }
       ]
@@ -246,7 +246,7 @@
         },
         {
           "arm": "challenge",
-          "mean": 0.403,
+          "mean": 0.404,
           "n": 2
         }
       ]
@@ -262,7 +262,7 @@
     {
       "title": "Why Beavers Bully Trees #shorts",
       "id": "Rvls-5FVgdg",
-      "views": 1453,
+      "views": 1454,
       "avg_view_pct": 90.44
     },
     {
@@ -340,10 +340,10 @@
     }
   },
   "retention_curve_refresh": {
-    "attempted_videos": 36,
+    "attempted_videos": 0,
     "usable_reports_returned": 0,
     "reports_with_segment_metrics": 0,
-    "reports_without_usable_rows": 36,
+    "reports_without_usable_rows": 0,
     "note": "Current-pass query results only. Missing rows are not zeroes; this summary does not distinguish an empty report from a failed per-video query."
   },
   "retention_segments": {
