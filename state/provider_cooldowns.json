@@ -1,5 +1,23 @@
 {
   "schema_version": 1,
-  "providers": {},
-  "failures_5xx": {}
+  "providers": {
+    "mistral": {
+      "reason": "rate_limited",
+      "status_code": 429,
+      "recorded_at": "2026-12-09T11:09:29.834063+00:00",
+      "blocked_until": "2026-12-09T11:29:29.834063+00:00"
+    },
+    "gemini": {
+      "reason": "repeated_http_5xx",
+      "status_code": 503,
+      "recorded_at": "2026-12-09T11:13:57.110434+00:00",
+      "blocked_until": "2026-12-09T11:23:57.110434+00:00"
+    }
+  },
+  "failures_5xx": {
+    "gemini": {
+      "count": 3,
+      "last_at": "2026-12-09T11:13:57.110414+00:00"
+    }
+  }
 }
