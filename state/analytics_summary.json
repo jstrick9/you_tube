@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T13:35:50.845393+00:00",
+  "updated": "2026-12-10T15:57:56.503849+00:00",
   "videos_total": 45,
   "videos_7d": 0,
   "views_7d": 0,
@@ -41,7 +41,7 @@
         },
         {
           "arm": "geography",
-          "mean": 0.447,
+          "mean": 0.448,
           "n": 2
         },
         {
@@ -102,7 +102,7 @@
         },
         {
           "arm": "plot_twist",
-          "mean": 0.405,
+          "mean": 0.406,
           "n": 2
         }
       ]
@@ -246,7 +246,7 @@
         },
         {
           "arm": "challenge",
-          "mean": 0.406,
+          "mean": 0.407,
           "n": 2
         }
       ]
@@ -278,16 +278,16 @@
       "avg_view_pct": 78.63
     },
     {
+      "title": "When the Catholic Church Banned Heliocentrism #shorts",
+      "id": "vBTIN-iRO9k",
+      "views": 1284,
+      "avg_view_pct": 78.83
+    },
+    {
       "title": "Surprising Facts About the Octopus #shorts",
       "id": "jnlRW0Ca1o8",
       "views": 1283,
       "avg_view_pct": 51.93
-    },
-    {
-      "title": "When the Catholic Church Banned Heliocentrism #shorts",
-      "id": "vBTIN-iRO9k",
-      "views": 1282,
-      "avg_view_pct": 78.83
     },
     {
       "title": "The Long Development of Ant-Man #shorts",
@@ -340,10 +340,10 @@
     }
   },
   "retention_curve_refresh": {
-    "attempted_videos": 0,
+    "attempted_videos": 36,
     "usable_reports_returned": 0,
     "reports_with_segment_metrics": 0,
-    "reports_without_usable_rows": 0,
+    "reports_without_usable_rows": 36,
     "note": "Current-pass query results only. Missing rows are not zeroes; this summary does not distinguish an empty report from a failed per-video query."
   },
   "retention_segments": {
@@ -582,10 +582,10 @@
         "format": "timeline",
         "hook_style": "number_first",
         "duration_seconds": 37.9,
-        "avg_view_pct": 49.0,
+        "avg_view_pct": 49.16,
         "views": 484,
-        "engaged_views_90d": 271,
-        "sample_size": 271,
+        "engaged_views_90d": 272,
+        "sample_size": 272,
         "sample_basis": "engaged_views_90d",
         "sample_qualified": true
       },
@@ -657,7 +657,7 @@
   },
   "subscribers": {
     "net_90d": 28,
-    "views_90d": 10879,
+    "views_90d": 10880,
     "per_1k_views": 2.57,
     "videos": 36,
     "denominator_basis": "engaged_views",
@@ -668,11 +668,11 @@
   },
   "shorts_monetization": {
     "metric": "engaged_views",
-    "engaged_views_90d": 10879,
+    "engaged_views_90d": 10880,
     "expanded_ypp_threshold": 3000000,
     "current_full_ypp_threshold": 10000000,
     "feb_2027_full_ypp_threshold": 20000000,
-    "expanded_threshold_progress": 0.003626,
+    "expanded_threshold_progress": 0.003627,
     "current_full_threshold_progress": 0.001088,
     "feb_2027_full_threshold_progress": 0.000544,
     "public_videos": 36,
