@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T15:57:56.503849+00:00",
+  "updated": "2026-12-11T03:38:17.845158+00:00",
   "videos_total": 45,
   "videos_7d": 0,
   "views_7d": 0,
@@ -36,7 +36,7 @@
         },
         {
           "arm": "science",
-          "mean": 0.466,
+          "mean": 0.467,
           "n": 7
         },
         {
@@ -46,7 +46,7 @@
         },
         {
           "arm": "culture",
-          "mean": 0.433,
+          "mean": 0.434,
           "n": 3
         }
       ]
@@ -87,7 +87,7 @@
         },
         {
           "arm": "ranked_escalation",
-          "mean": 0.483,
+          "mean": 0.484,
           "n": 1
         },
         {
@@ -97,12 +97,12 @@
         },
         {
           "arm": "backstory",
-          "mean": 0.444,
+          "mean": 0.445,
           "n": 5
         },
         {
           "arm": "plot_twist",
-          "mean": 0.406,
+          "mean": 0.407,
           "n": 2
         }
       ]
@@ -246,7 +246,7 @@
         },
         {
           "arm": "challenge",
-          "mean": 0.407,
+          "mean": 0.408,
           "n": 2
         }
       ]
@@ -275,12 +275,12 @@
       "title": "FIELD #013 — The Massive Scale of the Green Anaconda #shorts",
       "id": "NtWEKWFOlNk",
       "views": 1340,
-      "avg_view_pct": 78.63
+      "avg_view_pct": 78.69
     },
     {
       "title": "When the Catholic Church Banned Heliocentrism #shorts",
       "id": "vBTIN-iRO9k",
-      "views": 1284,
+      "views": 1286,
       "avg_view_pct": 78.83
     },
     {
@@ -340,10 +340,10 @@
     }
   },
   "retention_curve_refresh": {
-    "attempted_videos": 36,
+    "attempted_videos": 0,
     "usable_reports_returned": 0,
     "reports_with_segment_metrics": 0,
-    "reports_without_usable_rows": 36,
+    "reports_without_usable_rows": 0,
     "note": "Current-pass query results only. Missing rows are not zeroes; this summary does not distinguish an empty report from a failed per-video query."
   },
   "retention_segments": {
@@ -391,7 +391,7 @@
         },
         "median_turn_strength": 9.0,
         "retention_n": 2,
-        "median_average_view_percentage": 73.66,
+        "median_average_view_percentage": 73.69,
         "over_internal_average_view_target": 1,
         "turn_start_n": 2,
         "median_turn_start_runtime_pct": 16.25,
@@ -447,7 +447,7 @@
       },
       "median_turn_strength": 9.0,
       "retention_n": 2,
-      "median_average_view_percentage": 73.66,
+      "median_average_view_percentage": 73.69,
       "over_internal_average_view_target": 1,
       "turn_start_n": 2,
       "median_turn_start_runtime_pct": 16.25,
@@ -657,7 +657,7 @@
   },
   "subscribers": {
     "net_90d": 28,
-    "views_90d": 10880,
+    "views_90d": 10881,
     "per_1k_views": 2.57,
     "videos": 36,
     "denominator_basis": "engaged_views",
@@ -668,7 +668,7 @@
   },
   "shorts_monetization": {
     "metric": "engaged_views",
-    "engaged_views_90d": 10880,
+    "engaged_views_90d": 10881,
     "expanded_ypp_threshold": 3000000,
     "current_full_ypp_threshold": 10000000,
     "feb_2027_full_ypp_threshold": 20000000,
