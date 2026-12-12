@@ -1,5 +1,12 @@
 {
   "schema_version": 1,
-  "providers": {},
+  "providers": {
+    "mistral": {
+      "reason": "rate_limited",
+      "status_code": 429,
+      "recorded_at": "2026-12-12T03:37:47.753082+00:00",
+      "blocked_until": "2026-12-12T03:57:47.753082+00:00"
+    }
+  },
   "failures_5xx": {}
 }

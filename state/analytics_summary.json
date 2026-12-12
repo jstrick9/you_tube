@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T17:06:48.477911+00:00",
+  "updated": "2026-12-12T03:29:15.881447+00:00",
   "videos_total": 45,
   "videos_7d": 0,
   "views_7d": 0,
@@ -41,7 +41,7 @@
         },
         {
           "arm": "geography",
-          "mean": 0.448,
+          "mean": 0.449,
           "n": 2
         },
         {
@@ -92,7 +92,7 @@
         },
         {
           "arm": "myth_buster",
-          "mean": 0.471,
+          "mean": 0.472,
           "n": 2
         },
         {
@@ -246,7 +246,7 @@
         },
         {
           "arm": "challenge",
-          "mean": 0.408,
+          "mean": 0.409,
           "n": 2
         }
       ]
@@ -340,10 +340,10 @@
     }
   },
   "retention_curve_refresh": {
-    "attempted_videos": 36,
+    "attempted_videos": 0,
     "usable_reports_returned": 0,
     "reports_with_segment_metrics": 0,
-    "reports_without_usable_rows": 36,
+    "reports_without_usable_rows": 0,
     "note": "Current-pass query results only. Missing rows are not zeroes; this summary does not distinguish an empty report from a failed per-video query."
   },
   "retention_segments": {
@@ -519,7 +519,7 @@
         "hook_style": "you_statement",
         "duration_seconds": 33.3,
         "avg_view_pct": 38.62,
-        "views": 333,
+        "views": 334,
         "engaged_views_90d": 60,
         "sample_size": 60,
         "sample_basis": "engaged_views_90d",
@@ -657,7 +657,7 @@
   },
   "subscribers": {
     "net_90d": 28,
-    "views_90d": 10881,
+    "views_90d": 10883,
     "per_1k_views": 2.57,
     "videos": 36,
     "denominator_basis": "engaged_views",
@@ -668,11 +668,11 @@
   },
   "shorts_monetization": {
     "metric": "engaged_views",
-    "engaged_views_90d": 10881,
+    "engaged_views_90d": 10883,
     "expanded_ypp_threshold": 3000000,
     "current_full_ypp_threshold": 10000000,
     "feb_2027_full_ypp_threshold": 20000000,
-    "expanded_threshold_progress": 0.003627,
+    "expanded_threshold_progress": 0.003628,
     "current_full_threshold_progress": 0.001088,
     "feb_2027_full_threshold_progress": 0.000544,
     "public_videos": 36,
