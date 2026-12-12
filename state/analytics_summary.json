@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T03:29:15.881447+00:00",
+  "updated": "2026-12-12T16:03:55.333629+00:00",
   "videos_total": 45,
   "videos_7d": 0,
   "views_7d": 0,
@@ -11,7 +11,7 @@
       "arms": [
         {
           "arm": "space",
-          "mean": 0.518,
+          "mean": 0.517,
           "n": 1
         },
         {
@@ -46,7 +46,7 @@
         },
         {
           "arm": "culture",
-          "mean": 0.434,
+          "mean": 0.435,
           "n": 3
         }
       ]
@@ -67,12 +67,12 @@
         },
         {
           "arm": "dumbest_decision",
-          "mean": 0.521,
+          "mean": 0.52,
           "n": 1
         },
         {
           "arm": "would_you_survive",
-          "mean": 0.518,
+          "mean": 0.517,
           "n": 1
         },
         {
@@ -102,7 +102,7 @@
         },
         {
           "arm": "plot_twist",
-          "mean": 0.407,
+          "mean": 0.408,
           "n": 2
         }
       ]
@@ -280,7 +280,7 @@
     {
       "title": "When the Catholic Church Banned Heliocentrism #shorts",
       "id": "vBTIN-iRO9k",
-      "views": 1287,
+      "views": 1289,
       "avg_view_pct": 78.83
     },
     {
@@ -340,10 +340,10 @@
     }
   },
   "retention_curve_refresh": {
-    "attempted_videos": 0,
+    "attempted_videos": 36,
     "usable_reports_returned": 0,
     "reports_with_segment_metrics": 0,
-    "reports_without_usable_rows": 0,
+    "reports_without_usable_rows": 36,
     "note": "Current-pass query results only. Missing rows are not zeroes; this summary does not distinguish an empty report from a failed per-video query."
   },
   "retention_segments": {
