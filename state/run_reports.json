@@ -1,116 +1,6 @@
 [
   {
     "schema_version": 1,
-    "run_id": "20261130-232922-3636",
-    "workflow_run_id": "46536845612",
-    "workflow_run_attempt": "1",
-    "started_at": "2026-11-30T23:29:22.837313+00:00",
-    "finished_at": "2026-11-30T23:36:03.794240+00:00",
-    "duration_seconds": 400.957,
-    "mode": "upload",
-    "target_count": 1,
-    "target_count_known": true,
-    "produced_count": 0,
-    "scheduled_count": 0,
-    "upload_failure_count": 0,
-    "outcome": "no_output",
-    "stage": "cleanup",
-    "stage_entries": {
-      "initialization": 1,
-      "trends": 1,
-      "topic_selection": 2,
-      "vision_preflight": 1,
-      "topic_production": 1,
-      "topic_validation": 1,
-      "script_research": 2,
-      "script_draft": 1,
-      "script_review": 1,
-      "tts": 1,
-      "visuals": 1,
-      "upload": 1,
-      "cleanup": 1
-    },
-    "retry_budgets": {
-      "script_drafts": 4,
-      "visual_repairs": 2,
-      "selection_rounds": 3,
-      "topics_per_video": 6
-    },
-    "topic_attempts": [
-      {
-        "index": 1,
-        "topic": "Mustard Oil Banned in USA",
-        "topic_key": "mustard oil banned in usa",
-        "outcome": "rejected",
-        "stage": "visuals",
-        "failure_category": "no_verified_visual_match"
-      }
-    ],
-    "failures": [
-      {
-        "at": "2026-11-30T23:36:03.105506+00:00",
-        "stage": "visuals",
-        "category": "no_verified_visual_match",
-        "exception_type": "NoVisualMatch"
-      },
-      {
-        "at": "2026-11-30T23:36:03.787588+00:00",
-        "stage": "topic_selection",
-        "category": "no_more_eligible_trending_topics"
-      }
-    ],
-    "retry_events": [
-      {
-        "stage": "topic_selection",
-        "attempt": 1,
-        "limit": 3,
-        "action": "select_fresh_live_candidates"
-      }
-    ],
-    "provider_events": [
-      {
-        "provider": "groq",
-        "status_code": 429,
-        "action": "model_rate_limited",
-        "at": "2026-11-30T23:31:47.433533+00:00",
-        "retry_after_seconds": 39.0
-      },
-      {
-        "provider": "groq",
-        "status_code": 429,
-        "action": "model_rate_limited",
-        "at": "2026-11-30T23:32:20.139413+00:00",
-        "retry_after_seconds": 40.0
-      },
-      {
-        "provider": "mistral",
-        "status_code": 402,
-        "action": "circuit_open",
-        "at": "2026-11-30T23:32:26.787116+00:00",
-        "cooldown_until": "2026-12-01T23:32:26.786521+00:00"
-      },
-      {
-        "provider": "gemini",
-        "status_code": 503,
-        "action": "transient_failure",
-        "at": "2026-11-30T23:32:29.320003+00:00"
-      },
-      {
-        "provider": "gemini",
-        "status_code": 503,
-        "action": "transient_failure",
-        "at": "2026-11-30T23:33:47.023097+00:00"
-      }
-    ],
-    "grounding_repairs": [],
-    "top_up": true,
-    "rate_limited_models": [
-      "groq:openai/gpt-oss-120b",
-      "groq:openai/gpt-oss-20b"
-    ]
-  },
-  {
-    "schema_version": 1,
     "run_id": "20261201-002303-3413",
     "workflow_run_id": "46544572600",
     "workflow_run_attempt": "1",
@@ -4478,5 +4368,32 @@
       "mistral:ministral-8b-latest",
       "mistral:mistral-small-latest"
     ]
+  },
+  {
+    "schema_version": 1,
+    "run_id": "48931095868",
+    "workflow_run_id": "48931095868",
+    "workflow_run_attempt": "1",
+    "started_at": "2026-12-12T04:30:36.365149+00:00",
+    "finished_at": "2026-12-12T04:30:36.365149+00:00",
+    "duration_seconds": 0,
+    "mode": "workflow_fallback",
+    "top_up": true,
+    "target_count": 1,
+    "target_count_known": true,
+    "produced_count": 0,
+    "scheduled_count": 0,
+    "upload_failure_count": 0,
+    "outcome": "superseded",
+    "stage": "preflight",
+    "stage_entries": {
+      "preflight": 1
+    },
+    "retry_budgets": {},
+    "topic_attempts": [],
+    "failures": [],
+    "retry_events": [],
+    "provider_events": [],
+    "preflight_skip_reason": "delayed_schedule_superseded"
   }
 ]
