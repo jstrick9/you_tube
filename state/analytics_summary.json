@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T16:03:55.333629+00:00",
+  "updated": "2026-12-13T02:05:23.363911+00:00",
   "videos_total": 45,
   "videos_7d": 0,
   "views_7d": 0,
@@ -268,7 +268,7 @@
     {
       "title": "Why you are falling through space right now #shorts",
       "id": "UvqHvc4mOXM",
-      "views": 1397,
+      "views": 1399,
       "avg_view_pct": 63.49
     },
     {
@@ -280,8 +280,8 @@
     {
       "title": "When the Catholic Church Banned Heliocentrism #shorts",
       "id": "vBTIN-iRO9k",
-      "views": 1289,
-      "avg_view_pct": 78.83
+      "views": 1290,
+      "avg_view_pct": 78.9
     },
     {
       "title": "Surprising Facts About the Octopus #shorts",
@@ -340,10 +340,10 @@
     }
   },
   "retention_curve_refresh": {
-    "attempted_videos": 36,
+    "attempted_videos": 0,
     "usable_reports_returned": 0,
     "reports_with_segment_metrics": 0,
-    "reports_without_usable_rows": 36,
+    "reports_without_usable_rows": 0,
     "note": "Current-pass query results only. Missing rows are not zeroes; this summary does not distinguish an empty report from a failed per-video query."
   },
   "retention_segments": {
@@ -657,7 +657,7 @@
   },
   "subscribers": {
     "net_90d": 28,
-    "views_90d": 10883,
+    "views_90d": 10886,
     "per_1k_views": 2.57,
     "videos": 36,
     "denominator_basis": "engaged_views",
@@ -668,12 +668,12 @@
   },
   "shorts_monetization": {
     "metric": "engaged_views",
-    "engaged_views_90d": 10883,
+    "engaged_views_90d": 10886,
     "expanded_ypp_threshold": 3000000,
     "current_full_ypp_threshold": 10000000,
     "feb_2027_full_ypp_threshold": 20000000,
-    "expanded_threshold_progress": 0.003628,
-    "current_full_threshold_progress": 0.001088,
+    "expanded_threshold_progress": 0.003629,
+    "current_full_threshold_progress": 0.001089,
     "feb_2027_full_threshold_progress": 0.000544,
     "public_videos": 36,
     "videos_with_metric": 36,
