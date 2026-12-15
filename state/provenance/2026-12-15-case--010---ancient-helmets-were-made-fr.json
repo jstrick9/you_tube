@@ -1,0 +1,165 @@
+{
+  "schema": 1,
+  "recorded_at": "2026-12-15T08:06:59.707587+00:00",
+  "video": {
+    "title": "CASE #010 — Ancient Helmets Were Made from Wild Boar Tusks #shorts",
+    "video_id": "yfSI8D_JGB8",
+    "series": "unsolved",
+    "episode": 10,
+    "duration": 17.006054421768706,
+    "file": "20261215-0745-01-combat-helmet.mp4",
+    "published_at": "2026-12-15T17:14:00+00:00"
+  },
+  "selection": {
+    "topic": "The Evolution of Helmets: From Pig Teeth to Bulletproof Smart Helmets!",
+    "category": "history",
+    "trend_sources": [
+      "youtube_outliers"
+    ],
+    "source_families": [
+      "youtube"
+    ],
+    "trend_score": 0.9854,
+    "wikipedia_spike": null,
+    "angle": "Early human warriors protected their heads using materials ranging from carved wild boar tusks to intricately forged bronze plates.",
+    "why_trending": "YouTube Short: 2,398,961 views in 52.2h (~45,934 views/hour), 57.3x channel subscribers",
+    "viral_score": 9.0,
+    "evidence": [
+      "viral Short now: 2,398,961 views in 52h, 57x its channel's subscribers"
+    ],
+    "signals": [
+      {
+        "source": "youtube_outliers",
+        "source_family": "youtube",
+        "topic": "The Evolution of Helmets: From Pig Teeth to Bulletproof Smart Helmets!",
+        "score": 0.9854,
+        "source_url": "https://www.youtube.com/watch?v=ez6lBH9Od5Q",
+        "captured_at": "2026-12-15T07:46:04+00:00",
+        "context": [
+          "viral Short now: 2,398,961 views in 52h, 57x its channel's subscribers"
+        ],
+        "evidence": {
+          "views": 2398961,
+          "hours": 52.2,
+          "vph": 45934,
+          "breakout": 57.3,
+          "video_id": "ez6lBH9Od5Q",
+          "video_url": "https://www.youtube.com/watch?v=ez6lBH9Od5Q",
+          "published_at": "2026-12-13T03:32:27Z",
+          "channel_title": "Soren Explain",
+          "search_query": "history facts",
+          "duration_seconds": 34,
+          "subscriber_count": 41900,
+          "channel_id": "UCnV6oQ6XZNC5l8stdeNBPRQ",
+          "lane": "history_mystery"
+        }
+      }
+    ],
+    "format": "ranked_escalation",
+    "hook_style": "bold_claim",
+    "turn_experiment_id": "early_turn_v1",
+    "turn_variant": "new_surprise_first"
+  },
+  "early_turn": {
+    "turn_segment_index": 2,
+    "turn_start_seconds": 2.868,
+    "turn_start_runtime_pct": 16.9,
+    "turn_factual_word_count": 10
+  },
+  "grounding": {
+    "primary": {
+      "title": "Combat helmet",
+      "url": "https://en.wikipedia.org/wiki/Combat_helmet"
+    },
+    "corroboration": [
+      {
+        "title": "arXiv — Improving TBI Protection Measures and Standards for Combat Helmets",
+        "url": "http://arxiv.org/abs/2003.07698v1"
+      }
+    ],
+    "claims": [
+      {
+        "says": "The earliest helmets used wild boar tusks.",
+        "evidence": ""
+      },
+      {
+        "says": "These early helmets were used by the Akkadians and Sumerians.",
+        "evidence": "Helmets are known to have been worn by the Akkadians and Sumerians in the 23rd century BCE,"
+      },
+      {
+        "says": "Later helmets were made from bronze plates and forged steel.",
+        "evidence": "Initially constructed from leather and brass, and then bronze and iron during the Bronze and Iron Ages, they soon came to be made entirely from forged steel in many societies after about 950."
+      },
+      {
+        "says": "The materials used in helmets evolved as weapons did.",
+        "evidence": "Their materials and construction became more advanced as weapons did."
+      },
+      {
+        "says": "So ancient warriors valued head protection highly.",
+        "evidence": ""
+      }
+    ]
+  },
+  "script": {
+    "title": "Ancient Helmets Were Made from Wild Boar Tusks",
+    "segments": [
+      "The earliest helmets used wild boar tusks.",
+      "These early helmets were used by the Akkadians and Sumerians.",
+      "Later helmets were made from bronze plates and forged steel.",
+      "The materials used in helmets evolved as weapons did.",
+      "So ancient warriors valued head protection highly."
+    ],
+    "asides": [],
+    "commentary_ratio": 0.0
+  },
+  "review": {
+    "score": 8,
+    "coherence": 8.0,
+    "trend_alignment": 9.0,
+    "trend_alignment_reason": "The script clearly delivers the specific angle of early human warriors using materials like wild boar tusks and bronze plates for head protection.",
+    "turn_strength": 8.0,
+    "turn_strength_status": "scored",
+    "turn_strength_reason": "The second segment immediately escalates by introducing the Akkadians and Sumerians as users of these early helmets, following the assigned treatment.",
+    "reviewer": "cloudflare:@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+    "independent": true,
+    "issues": []
+  },
+  "pipeline": {
+    "llm": "cloudflare:@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+    "tts_engine": "edge-tts",
+    "voice": "en-US-AndrewNeural",
+    "run_id": "20261215-0745"
+  },
+  "originality": {
+    "sketch": [
+      "0453da557cf3133c",
+      "0b3ba98d64707f36",
+      "1dcc667991067219",
+      "1ee3b99118286661",
+      "2ba1a234e3985b26",
+      "2bbbff71eecb6d72",
+      "43a764c57f6614f8",
+      "56c7246ee7ffa06b",
+      "5ae3f10ca0b0bd40",
+      "5b6969c2a9622369",
+      "5bfbea934ba6745e",
+      "6028c7056370cffc",
+      "6888d222f7010d42",
+      "8915c0cd7c7624bc",
+      "8b5b3b209727ef8c",
+      "9bea4a8dc4a9cb04",
+      "a067e5cd6bdfcca7",
+      "a3cbf85f26b7adef",
+      "b5695d9dc4b39888",
+      "d86a9a11054bf604",
+      "e1f3556c3c6dc256",
+      "e83454d3728a6efa",
+      "ec7617778f3b9f0d",
+      "f2d8d2211791647b",
+      "f745a7f2d23077e7",
+      "f995e8a2caa96150",
+      "febd16345c1a48f4"
+    ],
+    "max_similarity_to_prior": 0.0
+  }
+}

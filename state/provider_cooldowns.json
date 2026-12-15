@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "providers": {
-    "gemini": {
-      "reason": "quota_exhausted",
+    "mistral": {
+      "reason": "rate_limited",
       "status_code": 429,
-      "recorded_at": "2026-12-13T02:12:59.506379+00:00",
-      "blocked_until": "2026-12-14T02:12:59.506379+00:00"
+      "recorded_at": "2026-12-15T07:54:25.077780+00:00",
+      "blocked_until": "2026-12-15T08:14:25.077780+00:00"
     }
   },
   "failures_5xx": {}
