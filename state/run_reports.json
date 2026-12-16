@@ -1,337 +1,6 @@
 [
   {
     "schema_version": 1,
-    "run_id": "20261205-044455-3416",
-    "workflow_run_id": "47480167617",
-    "workflow_run_attempt": "1",
-    "started_at": "2026-12-05T04:44:55.576156+00:00",
-    "finished_at": "2026-12-05T05:01:41.027456+00:00",
-    "duration_seconds": 1005.451,
-    "mode": "upload",
-    "target_count": 3,
-    "target_count_known": true,
-    "produced_count": 0,
-    "scheduled_count": 0,
-    "upload_failure_count": 0,
-    "outcome": "no_output",
-    "stage": "cleanup",
-    "stage_entries": {
-      "initialization": 1,
-      "trends": 1,
-      "topic_selection": 3,
-      "vision_preflight": 1,
-      "topic_production": 1,
-      "topic_validation": 10,
-      "script_research": 20,
-      "script_draft": 6,
-      "script_review": 1,
-      "tts": 1,
-      "visuals": 1,
-      "upload": 1,
-      "cleanup": 1
-    },
-    "retry_budgets": {
-      "script_drafts": 4,
-      "visual_repairs": 2,
-      "selection_rounds": 3,
-      "topics_per_video": 6
-    },
-    "topic_attempts": [
-      {
-        "index": 1,
-        "topic": "Geminid Meteor Shower 2026",
-        "topic_key": "geminid meteor shower 2026",
-        "outcome": "rejected",
-        "stage": "script_research",
-        "failure_category": "script_or_grounding_rejected"
-      },
-      {
-        "index": 1,
-        "topic": "TOMORROW! MOON MEETS VENUS DECEMBER 5!",
-        "topic_key": "tomorrow moon meets venus december 5",
-        "outcome": "rejected",
-        "stage": "script_research",
-        "failure_category": "script_or_grounding_rejected"
-      },
-      {
-        "index": 1,
-        "topic": "5 Pygmy Hippo Secrets They're Hiding From You",
-        "topic_key": "5 pygmy hippo secrets theyre hiding from you",
-        "outcome": "rejected",
-        "stage": "visuals",
-        "failure_category": "no_verified_visual_match"
-      },
-      {
-        "index": 1,
-        "topic": "The Psychological Horror Hidden Inside The Panopticon",
-        "topic_key": "the psychological horror hidden inside the panopticon",
-        "outcome": "rejected",
-        "stage": "script_draft",
-        "failure_category": "script_or_grounding_rejected"
-      },
-      {
-        "index": 1,
-        "topic": "This is not just a jump.This is a History Space Se Earth Tak 41.42 km Ka Sabse Bada Jump!",
-        "topic_key": "this is not just a jumpthis is a history space se earth tak 4142 km ka sabse bada jump",
-        "outcome": "rejected",
-        "stage": "script_research",
-        "failure_category": "script_or_grounding_rejected"
-      },
-      {
-        "index": 1,
-        "topic": "How Big Is the Sun? Incredible Solar System Facts!",
-        "topic_key": "how big is the sun incredible solar system facts",
-        "outcome": "rejected",
-        "stage": "script_draft",
-        "failure_category": "script_or_grounding_rejected"
-      },
-      {
-        "index": 2,
-        "topic": "Why Do Honey Bees Die After Stinging Humans?",
-        "topic_key": "why do honey bees die after stinging humans",
-        "outcome": "rejected",
-        "stage": "script_research",
-        "failure_category": "script_or_grounding_rejected"
-      },
-      {
-        "index": 2,
-        "topic": "How long would we survive without the Sun?",
-        "topic_key": "how long would we survive without the sun",
-        "outcome": "rejected",
-        "stage": "script_draft",
-        "failure_category": "script_or_grounding_rejected"
-      },
-      {
-        "index": 2,
-        "topic": "What's Inside a Camel's Hump? Fun Animal Facts for Kids",
-        "topic_key": "whats inside a camels hump fun animal facts for kids",
-        "outcome": "rejected",
-        "stage": "script_draft",
-        "failure_category": "script_or_grounding_rejected"
-      },
-      {
-        "index": 2,
-        "topic": "Lava-va Touch Panna Enna Aagum? 1200C Heat!",
-        "topic_key": "lavava touch panna enna aagum 1200c heat",
-        "outcome": "rejected",
-        "stage": "script_draft",
-        "failure_category": "script_or_grounding_rejected"
-      }
-    ],
-    "failures": [
-      {
-        "at": "2026-12-05T04:46:03.986313+00:00",
-        "stage": "script_research",
-        "category": "no_depictable_source_asset"
-      },
-      {
-        "at": "2026-12-05T04:46:03.986448+00:00",
-        "stage": "script_research",
-        "category": "script_or_grounding_rejected"
-      },
-      {
-        "at": "2026-12-05T04:46:17.387072+00:00",
-        "stage": "script_research",
-        "category": "source_subject_mismatch"
-      },
-      {
-        "at": "2026-12-05T04:46:17.387192+00:00",
-        "stage": "script_research",
-        "category": "script_or_grounding_rejected"
-      },
-      {
-        "at": "2026-12-05T04:52:24.024576+00:00",
-        "stage": "visuals",
-        "category": "no_verified_visual_match",
-        "exception_type": "NoVisualMatch"
-      },
-      {
-        "at": "2026-12-05T04:54:15.596333+00:00",
-        "stage": "script_draft",
-        "category": "script_or_review_gate",
-        "exception_type": "LLMError",
-        "attempt": 1
-      },
-      {
-        "at": "2026-12-05T04:54:15.596595+00:00",
-        "stage": "script_research",
-        "category": "script_or_grounding_rejected"
-      },
-      {
-        "at": "2026-12-05T04:55:00.682989+00:00",
-        "stage": "script_research",
-        "category": "source_subject_mismatch"
-      },
-      {
-        "at": "2026-12-05T04:55:00.683129+00:00",
-        "stage": "script_research",
-        "category": "script_or_grounding_rejected"
-      },
-      {
-        "at": "2026-12-05T04:56:15.744160+00:00",
-        "stage": "script_draft",
-        "category": "script_or_review_gate",
-        "exception_type": "LLMError",
-        "attempt": 1
-      },
-      {
-        "at": "2026-12-05T04:56:15.744315+00:00",
-        "stage": "script_research",
-        "category": "script_or_grounding_rejected"
-      },
-      {
-        "at": "2026-12-05T04:56:15.744416+00:00",
-        "stage": "topic_selection",
-        "category": "topic_attempt_budget_exhausted",
-        "attempt": 6
-      },
-      {
-        "at": "2026-12-05T04:57:00.158269+00:00",
-        "stage": "script_research",
-        "category": "source_subject_mismatch"
-      },
-      {
-        "at": "2026-12-05T04:57:00.158406+00:00",
-        "stage": "script_research",
-        "category": "script_or_grounding_rejected"
-      },
-      {
-        "at": "2026-12-05T04:58:08.680093+00:00",
-        "stage": "script_draft",
-        "category": "script_or_review_gate",
-        "exception_type": "LLMError",
-        "attempt": 1
-      },
-      {
-        "at": "2026-12-05T04:58:08.680238+00:00",
-        "stage": "script_research",
-        "category": "script_or_grounding_rejected"
-      },
-      {
-        "at": "2026-12-05T04:59:26.220890+00:00",
-        "stage": "script_draft",
-        "category": "script_or_review_gate",
-        "exception_type": "LLMError",
-        "attempt": 1
-      },
-      {
-        "at": "2026-12-05T04:59:26.221031+00:00",
-        "stage": "script_research",
-        "category": "script_or_grounding_rejected"
-      },
-      {
-        "at": "2026-12-05T05:01:41.020063+00:00",
-        "stage": "script_draft",
-        "category": "script_or_review_gate",
-        "exception_type": "LLMError",
-        "attempt": 1
-      },
-      {
-        "at": "2026-12-05T05:01:41.020205+00:00",
-        "stage": "script_research",
-        "category": "script_or_grounding_rejected"
-      },
-      {
-        "at": "2026-12-05T05:01:41.020293+00:00",
-        "stage": "topic_selection",
-        "category": "selection_round_budget_exhausted"
-      },
-      {
-        "at": "2026-12-05T05:01:41.020314+00:00",
-        "stage": "topic_selection",
-        "category": "selection_round_budget_exhausted"
-      }
-    ],
-    "retry_events": [
-      {
-        "stage": "topic_selection",
-        "attempt": 1,
-        "limit": 3,
-        "action": "select_fresh_live_candidates"
-      },
-      {
-        "stage": "topic_selection",
-        "attempt": 2,
-        "limit": 3,
-        "action": "select_fresh_live_candidates"
-      }
-    ],
-    "provider_events": [
-      {
-        "provider": "groq",
-        "status_code": 429,
-        "action": "model_rate_limited",
-        "at": "2026-12-05T04:45:14.937163+00:00",
-        "retry_after_seconds": 29.0
-      },
-      {
-        "provider": "groq",
-        "status_code": 429,
-        "action": "model_rate_limited",
-        "at": "2026-12-05T04:45:21.418243+00:00",
-        "retry_after_seconds": 28.0
-      },
-      {
-        "provider": "groq",
-        "status_code": 429,
-        "action": "model_rate_limited",
-        "at": "2026-12-05T04:47:05.904646+00:00",
-        "retry_after_seconds": 47.0
-      },
-      {
-        "provider": "gemini",
-        "status_code": 503,
-        "action": "transient_failure",
-        "at": "2026-12-05T04:47:10.210956+00:00"
-      },
-      {
-        "provider": "gemini",
-        "status_code": null,
-        "action": "transient_network_failure",
-        "at": "2026-12-05T04:48:40.266936+00:00"
-      },
-      {
-        "provider": "mistral",
-        "status_code": 429,
-        "action": "model_rate_limited",
-        "at": "2026-12-05T04:48:46.687133+00:00"
-      },
-      {
-        "provider": "gemini",
-        "status_code": 503,
-        "action": "transient_failure",
-        "at": "2026-12-05T04:51:07.151429+00:00"
-      },
-      {
-        "provider": "gemini",
-        "status_code": 503,
-        "action": "transient_failure",
-        "at": "2026-12-05T04:51:23.504278+00:00"
-      },
-      {
-        "provider": "pollinations",
-        "status_code": 413,
-        "action": "model_request_too_large",
-        "at": "2026-12-05T04:54:15.451387+00:00"
-      },
-      {
-        "provider": "pollinations",
-        "status_code": 413,
-        "action": "model_request_too_large",
-        "at": "2026-12-05T04:54:15.595935+00:00"
-      }
-    ],
-    "grounding_repairs": [],
-    "top_up": true,
-    "rate_limited_models": [
-      "groq:openai/gpt-oss-120b",
-      "groq:openai/gpt-oss-20b",
-      "groq:qwen/qwen3.8-27b",
-      "mistral:mistral-small-latest"
-    ]
-  },
-  {
-    "schema_version": 1,
     "run_id": "20261205-073230-3878",
     "workflow_run_id": "47494469376",
     "workflow_run_attempt": "1",
@@ -4313,5 +3982,97 @@
     "retry_events": [],
     "provider_events": [],
     "preflight_skip_reason": "delayed_schedule_superseded"
+  },
+  {
+    "schema_version": 1,
+    "run_id": "20261216-195757-3330",
+    "workflow_run_id": "49890711942",
+    "workflow_run_attempt": "1",
+    "started_at": "2026-12-16T19:57:57.067729+00:00",
+    "finished_at": "2026-12-16T19:59:16.157459+00:00",
+    "duration_seconds": 79.09,
+    "mode": "upload",
+    "target_count": 1,
+    "target_count_known": true,
+    "produced_count": 0,
+    "scheduled_count": 0,
+    "upload_failure_count": 0,
+    "outcome": "no_output",
+    "stage": "cleanup",
+    "stage_entries": {
+      "initialization": 1,
+      "trends": 1,
+      "topic_selection": 2,
+      "vision_preflight": 1,
+      "topic_production": 1,
+      "topic_validation": 1,
+      "script_research": 2,
+      "upload": 1,
+      "cleanup": 1
+    },
+    "retry_budgets": {
+      "script_drafts": 4,
+      "visual_repairs": 2,
+      "selection_rounds": 3,
+      "topics_per_video": 6
+    },
+    "topic_attempts": [
+      {
+        "index": 1,
+        "topic": "Registan Mein Barf Ugane Ka Purana Science!",
+        "topic_key": "registan mein barf ugane ka purana science",
+        "outcome": "rejected",
+        "stage": "script_research",
+        "failure_category": "script_or_grounding_rejected"
+      }
+    ],
+    "failures": [
+      {
+        "at": "2026-12-16T19:58:29.774094+00:00",
+        "stage": "script_research",
+        "category": "source_subject_mismatch"
+      },
+      {
+        "at": "2026-12-16T19:58:29.774202+00:00",
+        "stage": "script_research",
+        "category": "script_or_grounding_rejected"
+      },
+      {
+        "at": "2026-12-16T19:59:16.153647+00:00",
+        "stage": "topic_selection",
+        "category": "no_more_eligible_trending_topics"
+      }
+    ],
+    "retry_events": [
+      {
+        "stage": "topic_selection",
+        "attempt": 1,
+        "limit": 3,
+        "action": "select_fresh_live_candidates"
+      }
+    ],
+    "provider_events": [
+      {
+        "provider": "groq",
+        "status_code": 429,
+        "action": "model_rate_limited",
+        "at": "2026-12-16T19:58:13.649615+00:00",
+        "retry_after_seconds": 16.0
+      },
+      {
+        "provider": "groq",
+        "status_code": 429,
+        "action": "model_rate_limited",
+        "at": "2026-12-16T19:58:20.826254+00:00",
+        "retry_after_seconds": 20.0
+      }
+    ],
+    "grounding_repairs": [],
+    "top_up": true,
+    "rate_limited_models": [
+      "groq:openai/gpt-oss-120b",
+      "groq:openai/gpt-oss-20b",
+      "groq:qwen/qwen3.8-27b"
+    ]
   }
 ]
