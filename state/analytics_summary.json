@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-16T04:47:57.366988+00:00",
+  "updated": "2026-12-16T12:52:21.514635+00:00",
   "videos_total": 46,
   "videos_7d": 1,
-  "views_7d": 68,
+  "views_7d": 76,
   "learned_this_run": 0,
   "strategy": {
     "category": {
@@ -26,7 +26,7 @@
         },
         {
           "arm": "nature",
-          "mean": 0.487,
+          "mean": 0.488,
           "n": 7
         },
         {
@@ -102,7 +102,7 @@
         },
         {
           "arm": "plot_twist",
-          "mean": 0.411,
+          "mean": 0.412,
           "n": 2
         }
       ]
@@ -246,7 +246,7 @@
         },
         {
           "arm": "challenge",
-          "mean": 0.412,
+          "mean": 0.413,
           "n": 2
         }
       ]
@@ -340,10 +340,10 @@
     }
   },
   "retention_curve_refresh": {
-    "attempted_videos": 0,
+    "attempted_videos": 35,
     "usable_reports_returned": 0,
     "reports_with_segment_metrics": 0,
-    "reports_without_usable_rows": 0,
+    "reports_without_usable_rows": 35,
     "note": "Current-pass query results only. Missing rows are not zeroes; this summary does not distinguish an empty report from a failed per-video query."
   },
   "retention_segments": {
@@ -660,7 +660,7 @@
   },
   "subscribers": {
     "net_90d": 28,
-    "views_90d": 27955,
+    "views_90d": 27965,
     "per_1k_views": 1.0,
     "videos": 37,
     "denominator_basis": "public_views_fallback",
