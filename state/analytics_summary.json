@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-15T20:52:46.684742+00:00",
+  "updated": "2026-12-16T04:47:57.366988+00:00",
   "videos_total": 46,
   "videos_7d": 1,
-  "views_7d": 21,
+  "views_7d": 68,
   "learned_this_run": 0,
   "strategy": {
     "category": {
@@ -67,7 +67,7 @@
         },
         {
           "arm": "dumbest_decision",
-          "mean": 0.52,
+          "mean": 0.519,
           "n": 1
         },
         {
@@ -87,7 +87,7 @@
         },
         {
           "arm": "ranked_escalation",
-          "mean": 0.484,
+          "mean": 0.485,
           "n": 1
         },
         {
@@ -280,7 +280,7 @@
     {
       "title": "When the Catholic Church Banned Heliocentrism #shorts",
       "id": "vBTIN-iRO9k",
-      "views": 1293,
+      "views": 1294,
       "avg_view_pct": 78.96
     },
     {
@@ -340,10 +340,10 @@
     }
   },
   "retention_curve_refresh": {
-    "attempted_videos": 36,
-    "usable_reports_returned": 1,
+    "attempted_videos": 0,
+    "usable_reports_returned": 0,
     "reports_with_segment_metrics": 0,
-    "reports_without_usable_rows": 35,
+    "reports_without_usable_rows": 0,
     "note": "Current-pass query results only. Missing rows are not zeroes; this summary does not distinguish an empty report from a failed per-video query."
   },
   "retention_segments": {
@@ -660,7 +660,7 @@
   },
   "subscribers": {
     "net_90d": 28,
-    "views_90d": 27907,
+    "views_90d": 27955,
     "per_1k_views": 1.0,
     "videos": 37,
     "denominator_basis": "public_views_fallback",

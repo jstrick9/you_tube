@@ -1,90 +1,93 @@
 {
   "schema_version": 2,
-  "updated": "2026-12-15T07:46:02+00:00",
-  "sample": 131,
+  "updated": "2026-12-16T04:48:05+00:00",
+  "sample": 132,
   "hook_style": {
-    "bold_claim": 0.5642,
-    "question": 0.2179,
-    "number_first": 0.1748,
-    "you_statement": 0.0342,
-    "disbelief": 0.0089
+    "bold_claim": 0.4818,
+    "question": 0.4102,
+    "number_first": 0.0389,
+    "you_statement": 0.0375,
+    "disbelief": 0.0316
   },
   "title_hook_style": {
-    "bold_claim": 0.5642,
-    "question": 0.2179,
-    "number_first": 0.1748,
-    "you_statement": 0.0342,
-    "disbelief": 0.0089
+    "bold_claim": 0.4818,
+    "question": 0.4102,
+    "number_first": 0.0389,
+    "you_statement": 0.0375,
+    "disbelief": 0.0316
   },
   "videos": {
-    "number_first": 5,
-    "bold_claim": 79,
-    "question": 40,
-    "you_statement": 3,
-    "disbelief": 4
+    "question": 46,
+    "bold_claim": 71,
+    "you_statement": 2,
+    "disbelief": 7,
+    "number_first": 6
   },
-  "duration_sample": 131,
+  "duration_sample": 132,
   "duration_bands": {
-    "over_60s": 0.6218,
-    "21_40s": 0.2383,
-    "41_60s": 0.0873,
-    "le_20s": 0.0526
+    "over_60s": 0.4758,
+    "21_40s": 0.3143,
+    "le_20s": 0.1217,
+    "41_60s": 0.0882
   },
   "by_lane": {
     "history_mystery": {
-      "sample": 48,
+      "sample": 47,
       "hook_style": {
-        "bold_claim": 0.6847,
-        "question": 0.3128,
-        "number_first": 0.0025
+        "bold_claim": 0.558,
+        "question": 0.3486,
+        "disbelief": 0.0615,
+        "number_first": 0.0319
       },
       "title_hook_style": {
-        "bold_claim": 0.6847,
-        "question": 0.3128,
-        "number_first": 0.0025
+        "bold_claim": 0.558,
+        "question": 0.3486,
+        "disbelief": 0.0615,
+        "number_first": 0.0319
       },
       "videos": {
-        "question": 15,
-        "bold_claim": 32,
+        "question": 16,
+        "bold_claim": 26,
+        "disbelief": 4,
         "number_first": 1
       },
-      "duration_sample": 48,
+      "duration_sample": 47,
       "duration_bands": {
-        "over_60s": 0.4345,
-        "21_40s": 0.3054,
-        "41_60s": 0.2251,
-        "le_20s": 0.035
+        "over_60s": 0.6164,
+        "21_40s": 0.2432,
+        "41_60s": 0.1198,
+        "le_20s": 0.0206
       }
     },
     "science_nature": {
-      "sample": 83,
+      "sample": 85,
       "hook_style": {
-        "bold_claim": 0.5297,
-        "number_first": 0.2241,
-        "question": 0.1907,
-        "you_statement": 0.044,
-        "disbelief": 0.0114
+        "bold_claim": 0.4522,
+        "question": 0.4341,
+        "you_statement": 0.052,
+        "number_first": 0.0417,
+        "disbelief": 0.02
       },
       "title_hook_style": {
-        "bold_claim": 0.5297,
-        "number_first": 0.2241,
-        "question": 0.1907,
-        "you_statement": 0.044,
-        "disbelief": 0.0114
+        "bold_claim": 0.4522,
+        "question": 0.4341,
+        "you_statement": 0.052,
+        "number_first": 0.0417,
+        "disbelief": 0.02
       },
       "videos": {
-        "number_first": 4,
-        "bold_claim": 47,
-        "question": 25,
-        "you_statement": 3,
-        "disbelief": 4
+        "question": 30,
+        "bold_claim": 45,
+        "you_statement": 2,
+        "disbelief": 3,
+        "number_first": 5
       },
-      "duration_sample": 83,
+      "duration_sample": 85,
       "duration_bands": {
-        "over_60s": 0.6754,
-        "21_40s": 0.2191,
-        "le_20s": 0.0576,
-        "41_60s": 0.0479
+        "over_60s": 0.4213,
+        "21_40s": 0.3418,
+        "le_20s": 0.1609,
+        "41_60s": 0.076
       }
     }
   },
