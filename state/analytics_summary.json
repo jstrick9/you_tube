@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T16:42:32.563485+00:00",
+  "updated": "2026-12-17T23:06:14.294985+00:00",
   "videos_total": 46,
   "videos_7d": 1,
   "views_7d": 92,
@@ -16,7 +16,7 @@
         },
         {
           "arm": "mysteries",
-          "mean": 0.493,
+          "mean": 0.494,
           "n": 1
         },
         {
@@ -97,7 +97,7 @@
         },
         {
           "arm": "backstory",
-          "mean": 0.447,
+          "mean": 0.448,
           "n": 5
         },
         {
@@ -281,7 +281,7 @@
       "title": "When the Catholic Church Banned Heliocentrism #shorts",
       "id": "vBTIN-iRO9k",
       "views": 1297,
-      "avg_view_pct": 78.84
+      "avg_view_pct": 78.77
     },
     {
       "title": "Surprising Facts About the Octopus #shorts",
@@ -340,16 +340,16 @@
     }
   },
   "retention_curve_refresh": {
-    "attempted_videos": 35,
+    "attempted_videos": 0,
     "usable_reports_returned": 0,
     "reports_with_segment_metrics": 0,
-    "reports_without_usable_rows": 35,
+    "reports_without_usable_rows": 0,
     "note": "Current-pass query results only. Missing rows are not zeroes; this summary does not distinguish an empty report from a failed per-video query."
   },
   "retention_segments": {
     "status": "not_available_yet",
     "videos_with_segment_data": 0,
-    "matured_videos_eligible": 36,
+    "matured_videos_eligible": 37,
     "video_coverage": 0.0,
     "segment_metric_rows_reported": 0,
     "segment_rows_in_curve": 0,
@@ -408,19 +408,19 @@
       },
       "new_surprise_first": {
         "assigned_videos": 1,
-        "matured_videos": 0,
-        "turn_score_n": 0,
-        "turn_score_coverage": 0.0,
-        "turn_reason_n": 0,
-        "turn_reason_coverage": 0.0,
+        "matured_videos": 1,
+        "turn_score_n": 1,
+        "turn_score_coverage": 1.0,
+        "turn_reason_n": 1,
+        "turn_reason_coverage": 1.0,
         "turn_telemetry_status_counts": {
-          "scored": 0,
+          "scored": 1,
           "missing": 0,
           "malformed": 0
         },
-        "median_turn_strength": null,
-        "retention_n": 0,
-        "median_average_view_percentage": null,
+        "median_turn_strength": 8.0,
+        "retention_n": 1,
+        "median_average_view_percentage": 56.9,
         "over_internal_average_view_target": 0,
         "turn_start_n": 1,
         "median_turn_start_runtime_pct": 16.9,
@@ -437,19 +437,19 @@
     },
     "all_variants": {
       "assigned_videos": 3,
-      "matured_videos": 2,
-      "turn_score_n": 2,
+      "matured_videos": 3,
+      "turn_score_n": 3,
       "turn_score_coverage": 1.0,
-      "turn_reason_n": 2,
+      "turn_reason_n": 3,
       "turn_reason_coverage": 1.0,
       "turn_telemetry_status_counts": {
-        "scored": 2,
+        "scored": 3,
         "missing": 0,
         "malformed": 0
       },
-      "median_turn_strength": 9.0,
-      "retention_n": 2,
-      "median_average_view_percentage": 73.69,
+      "median_turn_strength": 8.0,
+      "retention_n": 3,
+      "median_average_view_percentage": 68.69,
       "over_internal_average_view_target": 1,
       "turn_start_n": 3,
       "median_turn_start_runtime_pct": 16.8,
@@ -467,12 +467,12 @@
     "interpretation": "Small samples and different trending topics, lanes, and posting times can affect outcomes. Treat these summaries as exploratory; no treatment is auto-selected and no score or retention metric adds a publication veto."
   },
   "average_view_target": {
-    "n": 35,
+    "n": 36,
     "gate_pct": 70.0,
     "metric": "average_view_percentage",
     "passing": 11,
-    "pass_rate": 0.314,
-    "median_avg_view_pct": 59.75,
+    "pass_rate": 0.306,
+    "median_avg_view_pct": 59.59,
     "learning_qualified": {
       "minimum_sample_views": 50,
       "sample_basis": "engaged_views_90d; public views are used only when engaged views are unavailable",
@@ -481,19 +481,19 @@
       "pass_rate": 0.3,
       "median_avg_view_pct": 59.59
     },
-    "provisional_n": 5,
-    "provisional_below_target": 3,
-    "verdict": "11/35 measured videos clear the internal 70% average-view target (median 60%). This is average watch percentage, not the share of viewers who reached the end. 30/35 meet the configured ≥50-view learning sample; 5 low- or unknown-sample reading(s) are provisional."
+    "provisional_n": 6,
+    "provisional_below_target": 4,
+    "verdict": "11/36 measured videos clear the internal 70% average-view target (median 60%). This is average watch percentage, not the share of viewers who reached the end. 30/36 meet the configured ≥50-view learning sample; 6 low- or unknown-sample reading(s) are provisional."
   },
   "average_view_watchlist": {
     "gate_pct": 70.0,
     "minimum_sample_views": 50,
-    "evaluated": 35,
-    "below_target": 24,
+    "evaluated": 36,
+    "below_target": 25,
     "qualified_evaluated": 30,
     "qualified_below_target": 21,
-    "provisional_evaluated": 5,
-    "provisional_below_target": 3,
+    "provisional_evaluated": 6,
+    "provisional_below_target": 4,
     "shown": 10,
     "videos": [
       {
@@ -522,7 +522,7 @@
         "hook_style": "you_statement",
         "duration_seconds": 33.3,
         "avg_view_pct": 38.45,
-        "views": 334,
+        "views": 335,
         "engaged_views_90d": 61,
         "sample_size": 61,
         "sample_basis": "engaged_views_90d",
@@ -660,28 +660,28 @@
   },
   "subscribers": {
     "net_90d": 28,
-    "views_90d": 27987,
-    "per_1k_views": 1.0,
+    "views_90d": 10908,
+    "per_1k_views": 2.57,
     "videos": 37,
-    "denominator_basis": "public_views_fallback",
-    "videos_with_engaged_views": 36,
-    "complete_engaged_view_coverage": false,
+    "denominator_basis": "engaged_views",
+    "videos_with_engaged_views": 37,
+    "complete_engaged_view_coverage": true,
     "days_to_500": 1607.1,
     "days_to_1000": 3214.3
   },
   "shorts_monetization": {
     "metric": "engaged_views",
-    "engaged_views_90d": 10893,
+    "engaged_views_90d": 10908,
     "expanded_ypp_threshold": 3000000,
     "current_full_ypp_threshold": 10000000,
     "feb_2027_full_ypp_threshold": 20000000,
-    "expanded_threshold_progress": 0.003631,
-    "current_full_threshold_progress": 0.001089,
+    "expanded_threshold_progress": 0.003636,
+    "current_full_threshold_progress": 0.001091,
     "feb_2027_full_threshold_progress": 0.000545,
     "public_videos": 37,
-    "videos_with_metric": 36,
-    "coverage": 0.973,
-    "complete": false,
+    "videos_with_metric": 37,
+    "coverage": 1.0,
+    "complete": true,
     "note": "Partial if coverage is below 100%; only YouTube Analytics engagedViews count toward this proxy."
   },
   "originality": {
