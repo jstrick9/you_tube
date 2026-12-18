@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T16:22:44.356876+00:00",
+  "updated": "2026-12-18T23:06:46.664895+00:00",
   "videos_total": 46,
   "videos_7d": 1,
   "views_7d": 92,
@@ -62,7 +62,7 @@
         },
         {
           "arm": "guess_reveal",
-          "mean": 0.521,
+          "mean": 0.52,
           "n": 1
         },
         {
@@ -280,7 +280,7 @@
     {
       "title": "When the Catholic Church Banned Heliocentrism #shorts",
       "id": "vBTIN-iRO9k",
-      "views": 1297,
+      "views": 1299,
       "avg_view_pct": 78.77
     },
     {
@@ -340,10 +340,10 @@
     }
   },
   "retention_curve_refresh": {
-    "attempted_videos": 1,
+    "attempted_videos": 35,
     "usable_reports_returned": 0,
     "reports_with_segment_metrics": 0,
-    "reports_without_usable_rows": 1,
+    "reports_without_usable_rows": 35,
     "note": "Current-pass query results only. Missing rows are not zeroes; this summary does not distinguish an empty report from a failed per-video query."
   },
   "retention_segments": {
@@ -420,7 +420,7 @@
         },
         "median_turn_strength": 8.0,
         "retention_n": 1,
-        "median_average_view_percentage": 56.9,
+        "median_average_view_percentage": 67.57,
         "over_internal_average_view_target": 0,
         "turn_start_n": 1,
         "median_turn_start_runtime_pct": 16.9,
@@ -472,7 +472,7 @@
     "metric": "average_view_percentage",
     "passing": 11,
     "pass_rate": 0.306,
-    "median_avg_view_pct": 59.59,
+    "median_avg_view_pct": 60.37,
     "learning_qualified": {
       "minimum_sample_views": 50,
       "sample_basis": "engaged_views_90d; public views are used only when engaged views are unavailable",
@@ -660,7 +660,7 @@
   },
   "subscribers": {
     "net_90d": 28,
-    "views_90d": 10908,
+    "views_90d": 10913,
     "per_1k_views": 2.57,
     "videos": 37,
     "denominator_basis": "engaged_views",
@@ -671,13 +671,13 @@
   },
   "shorts_monetization": {
     "metric": "engaged_views",
-    "engaged_views_90d": 10908,
+    "engaged_views_90d": 10913,
     "expanded_ypp_threshold": 3000000,
     "current_full_ypp_threshold": 10000000,
     "feb_2027_full_ypp_threshold": 20000000,
-    "expanded_threshold_progress": 0.003636,
+    "expanded_threshold_progress": 0.003638,
     "current_full_threshold_progress": 0.001091,
-    "feb_2027_full_threshold_progress": 0.000545,
+    "feb_2027_full_threshold_progress": 0.000546,
     "public_videos": 37,
     "videos_with_metric": 37,
     "coverage": 1.0,
