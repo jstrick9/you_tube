@@ -1,10 +1,12 @@
 {
   "schema_version": 1,
-  "providers": {},
-  "failures_5xx": {
-    "gemini": {
-      "count": 1,
-      "last_at": "2026-12-20T15:45:00.444855+00:00"
+  "providers": {
+    "mistral": {
+      "reason": "rate_limited",
+      "status_code": 429,
+      "recorded_at": "2026-12-20T16:22:29.296484+00:00",
+      "blocked_until": "2026-12-20T16:42:29.296484+00:00"
     }
-  }
+  },
+  "failures_5xx": {}
 }
