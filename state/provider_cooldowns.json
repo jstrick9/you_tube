@@ -7,7 +7,18 @@
       "recorded_at": "2026-12-19T02:45:00.845378+00:00",
       "blocked_until": "2026-12-20T02:45:00.845378+00:00",
       "retry_after_seconds": 44.0
+    },
+    "mistral": {
+      "reason": "rate_limited",
+      "status_code": 429,
+      "recorded_at": "2026-12-20T02:28:11.837837+00:00",
+      "blocked_until": "2026-12-20T02:48:11.837837+00:00"
     }
   },
-  "failures_5xx": {}
+  "failures_5xx": {
+    "gemini": {
+      "count": 1,
+      "last_at": "2026-12-20T02:25:53.005462+00:00"
+    }
+  }
 }
