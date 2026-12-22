@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-22T07:55:59.540781+00:00",
+  "updated": "2026-12-22T17:36:57.220792+00:00",
   "videos_total": 46,
-  "videos_7d": 1,
-  "views_7d": 92,
+  "videos_7d": 0,
+  "views_7d": 0,
   "learned_this_run": 0,
   "strategy": {
     "category": {
@@ -62,7 +62,7 @@
         },
         {
           "arm": "guess_reveal",
-          "mean": 0.52,
+          "mean": 0.519,
           "n": 1
         },
         {
@@ -97,7 +97,7 @@
         },
         {
           "arm": "backstory",
-          "mean": 0.449,
+          "mean": 0.45,
           "n": 5
         },
         {
@@ -340,10 +340,10 @@
     }
   },
   "retention_curve_refresh": {
-    "attempted_videos": 36,
+    "attempted_videos": 0,
     "usable_reports_returned": 0,
     "reports_with_segment_metrics": 0,
-    "reports_without_usable_rows": 36,
+    "reports_without_usable_rows": 0,
     "note": "Current-pass query results only. Missing rows are not zeroes; this summary does not distinguish an empty report from a failed per-video query."
   },
   "retention_segments": {
