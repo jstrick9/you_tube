@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T23:58:37.866303+00:00",
+  "updated": "2026-12-23T07:49:30.379758+00:00",
   "videos_total": 46,
   "videos_7d": 0,
   "views_7d": 0,
@@ -102,7 +102,7 @@
         },
         {
           "arm": "plot_twist",
-          "mean": 0.417,
+          "mean": 0.418,
           "n": 2
         }
       ]
@@ -246,7 +246,7 @@
         },
         {
           "arm": "challenge",
-          "mean": 0.418,
+          "mean": 0.419,
           "n": 2
         }
       ]
@@ -280,14 +280,14 @@
     {
       "title": "When the Catholic Church Banned Heliocentrism #shorts",
       "id": "vBTIN-iRO9k",
-      "views": 1301,
-      "avg_view_pct": 78.8
+      "views": 1302,
+      "avg_view_pct": 66.12
     },
     {
       "title": "Surprising Facts About the Octopus #shorts",
       "id": "jnlRW0Ca1o8",
       "views": 1283,
-      "avg_view_pct": 51.93
+      "avg_view_pct": 51.97999999999999
     },
     {
       "title": "The Long Development of Ant-Man #shorts",
@@ -311,7 +311,7 @@
       "title": "The Surprising History of Barbie and Mattel #shorts",
       "id": "kM3myuf1c-Y",
       "views": 1188,
-      "avg_view_pct": 41.76
+      "avg_view_pct": 39.64
     }
   ],
   "rejected": [],
@@ -340,10 +340,10 @@
     }
   },
   "retention_curve_refresh": {
-    "attempted_videos": 37,
+    "attempted_videos": 0,
     "usable_reports_returned": 0,
     "reports_with_segment_metrics": 0,
-    "reports_without_usable_rows": 37,
+    "reports_without_usable_rows": 0,
     "note": "Current-pass query results only. Missing rows are not zeroes; this summary does not distinguish an empty report from a failed per-video query."
   },
   "retention_segments": {
@@ -467,33 +467,33 @@
     "interpretation": "Small samples and different trending topics, lanes, and posting times can affect outcomes. Treat these summaries as exploratory; no treatment is auto-selected and no score or retention metric adds a publication veto."
   },
   "average_view_target": {
-    "n": 36,
+    "n": 37,
     "gate_pct": 70.0,
     "metric": "average_view_percentage",
-    "passing": 11,
-    "pass_rate": 0.306,
-    "median_avg_view_pct": 60.37,
+    "passing": 10,
+    "pass_rate": 0.27,
+    "median_avg_view_pct": 59.75,
     "learning_qualified": {
       "minimum_sample_views": 50,
       "sample_basis": "engaged_views_90d; public views are used only when engaged views are unavailable",
       "n": 30,
-      "passing": 9,
-      "pass_rate": 0.3,
+      "passing": 8,
+      "pass_rate": 0.267,
       "median_avg_view_pct": 59.59
     },
-    "provisional_n": 6,
-    "provisional_below_target": 4,
-    "verdict": "11/36 measured videos clear the internal 70% average-view target (median 60%). This is average watch percentage, not the share of viewers who reached the end. 30/36 meet the configured ≥50-view learning sample; 6 low- or unknown-sample reading(s) are provisional."
+    "provisional_n": 7,
+    "provisional_below_target": 5,
+    "verdict": "10/37 measured videos clear the internal 70% average-view target (median 60%). This is average watch percentage, not the share of viewers who reached the end. 30/37 meet the configured ≥50-view learning sample; 7 low- or unknown-sample reading(s) are provisional."
   },
   "average_view_watchlist": {
     "gate_pct": 70.0,
     "minimum_sample_views": 50,
-    "evaluated": 36,
-    "below_target": 25,
+    "evaluated": 37,
+    "below_target": 27,
     "qualified_evaluated": 30,
-    "qualified_below_target": 21,
-    "provisional_evaluated": 6,
-    "provisional_below_target": 4,
+    "qualified_below_target": 22,
+    "provisional_evaluated": 7,
+    "provisional_below_target": 5,
     "shown": 10,
     "videos": [
       {
@@ -529,6 +529,22 @@
         "sample_qualified": true
       },
       {
+        "id": "kM3myuf1c-Y",
+        "title": "The Surprising History of Barbie and Mattel #shorts",
+        "topic": "a 1963 Barbie outfit \"Barbie Baby-Sits\" came with a bathroom scale set at 50 kg (110 pounds). To scale Barbie is 1.75 m (5'9\"), so this is underweight. It also included a book titled How to Lose Weight which advised \"Don't eat!\"",
+        "created_at": "2026-09-24T18:04:55.259364+00:00",
+        "category": "culture",
+        "format": "myth_vs_fact",
+        "hook_style": "question",
+        "duration_seconds": 35.8,
+        "avg_view_pct": 39.64,
+        "views": 1188,
+        "engaged_views_90d": 381,
+        "sample_size": 381,
+        "sample_basis": "engaged_views_90d",
+        "sample_qualified": true
+      },
+      {
         "id": "OyHMkwqEOKo",
         "title": "Can you win chess by losing everything? #shorts",
         "topic": "In losing chess, a chess variant where the goal is to lose by getting your pieces captured or getting stalemated, it is known that 13 of white's 20 opening moves lead to a forced win for black.",
@@ -541,22 +557,6 @@
         "views": 1161,
         "engaged_views_90d": 382,
         "sample_size": 382,
-        "sample_basis": "engaged_views_90d",
-        "sample_qualified": true
-      },
-      {
-        "id": "kM3myuf1c-Y",
-        "title": "The Surprising History of Barbie and Mattel #shorts",
-        "topic": "a 1963 Barbie outfit \"Barbie Baby-Sits\" came with a bathroom scale set at 50 kg (110 pounds). To scale Barbie is 1.75 m (5'9\"), so this is underweight. It also included a book titled How to Lose Weight which advised \"Don't eat!\"",
-        "created_at": "2026-09-24T18:04:55.259364+00:00",
-        "category": "culture",
-        "format": "myth_vs_fact",
-        "hook_style": "question",
-        "duration_seconds": 35.8,
-        "avg_view_pct": 41.76,
-        "views": 1188,
-        "engaged_views_90d": 606,
-        "sample_size": 606,
         "sample_basis": "engaged_views_90d",
         "sample_qualified": true
       },
@@ -617,10 +617,10 @@
         "format": "by_the_numbers",
         "hook_style": "you_statement",
         "duration_seconds": 30.6,
-        "avg_view_pct": 51.93,
+        "avg_view_pct": 51.98,
         "views": 1283,
-        "engaged_views_90d": 468,
-        "sample_size": 468,
+        "engaged_views_90d": 467,
+        "sample_size": 467,
         "sample_basis": "engaged_views_90d",
         "sample_qualified": true
       },
@@ -660,24 +660,24 @@
   },
   "subscribers": {
     "net_90d": 28,
-    "views_90d": 10920,
-    "per_1k_views": 2.56,
-    "videos": 37,
+    "views_90d": 10524,
+    "per_1k_views": 2.66,
+    "videos": 36,
     "denominator_basis": "engaged_views",
-    "videos_with_engaged_views": 37,
+    "videos_with_engaged_views": 36,
     "complete_engaged_view_coverage": true,
     "days_to_500": 1607.1,
     "days_to_1000": 3214.3
   },
   "shorts_monetization": {
     "metric": "engaged_views",
-    "engaged_views_90d": 10920,
+    "engaged_views_90d": 10537,
     "expanded_ypp_threshold": 3000000,
     "current_full_ypp_threshold": 10000000,
     "feb_2027_full_ypp_threshold": 20000000,
-    "expanded_threshold_progress": 0.00364,
-    "current_full_threshold_progress": 0.001092,
-    "feb_2027_full_threshold_progress": 0.000546,
+    "expanded_threshold_progress": 0.003512,
+    "current_full_threshold_progress": 0.001054,
+    "feb_2027_full_threshold_progress": 0.000527,
     "public_videos": 37,
     "videos_with_metric": 37,
     "coverage": 1.0,
