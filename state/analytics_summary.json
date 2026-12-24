@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T17:27:17.450185+00:00",
+  "updated": "2026-12-23T23:52:52.961403+00:00",
   "videos_total": 46,
   "videos_7d": 0,
   "views_7d": 0,
@@ -31,7 +31,7 @@
         },
         {
           "arm": "history",
-          "mean": 0.486,
+          "mean": 0.487,
           "n": 5
         },
         {
@@ -340,10 +340,10 @@
     }
   },
   "retention_curve_refresh": {
-    "attempted_videos": 37,
+    "attempted_videos": 0,
     "usable_reports_returned": 0,
     "reports_with_segment_metrics": 0,
-    "reports_without_usable_rows": 37,
+    "reports_without_usable_rows": 0,
     "note": "Current-pass query results only. Missing rows are not zeroes; this summary does not distinguish an empty report from a failed per-video query."
   },
   "retention_segments": {
@@ -659,15 +659,15 @@
     ]
   },
   "subscribers": {
-    "net_90d": 28,
-    "views_90d": 10524,
-    "per_1k_views": 2.66,
-    "videos": 36,
+    "net_90d": 25,
+    "views_90d": 9216,
+    "per_1k_views": 2.71,
+    "videos": 33,
     "denominator_basis": "engaged_views",
-    "videos_with_engaged_views": 36,
+    "videos_with_engaged_views": 33,
     "complete_engaged_view_coverage": true,
-    "days_to_500": 1607.1,
-    "days_to_1000": 3214.3
+    "days_to_500": 1800.0,
+    "days_to_1000": 3600.0
   },
   "shorts_monetization": {
     "metric": "engaged_views",
