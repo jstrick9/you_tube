@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T23:52:52.961403+00:00",
+  "updated": "2026-12-24T07:51:20.243711+00:00",
   "videos_total": 46,
   "videos_7d": 0,
   "views_7d": 0,
@@ -57,7 +57,7 @@
       "arms": [
         {
           "arm": "scale_shock",
-          "mean": 0.53,
+          "mean": 0.529,
           "n": 3
         },
         {
@@ -67,7 +67,7 @@
         },
         {
           "arm": "dumbest_decision",
-          "mean": 0.518,
+          "mean": 0.517,
           "n": 1
         },
         {
@@ -102,7 +102,7 @@
         },
         {
           "arm": "plot_twist",
-          "mean": 0.418,
+          "mean": 0.419,
           "n": 2
         }
       ]
@@ -246,7 +246,7 @@
         },
         {
           "arm": "challenge",
-          "mean": 0.419,
+          "mean": 0.42,
           "n": 2
         }
       ]
@@ -281,13 +281,13 @@
       "title": "When the Catholic Church Banned Heliocentrism #shorts",
       "id": "vBTIN-iRO9k",
       "views": 1304,
-      "avg_view_pct": 66.12
+      "avg_view_pct": 68.53
     },
     {
       "title": "Surprising Facts About the Octopus #shorts",
       "id": "jnlRW0Ca1o8",
       "views": 1283,
-      "avg_view_pct": 51.97999999999999
+      "avg_view_pct": 34.3
     },
     {
       "title": "The Long Development of Ant-Man #shorts",
@@ -311,39 +311,39 @@
       "title": "The Surprising History of Barbie and Mattel #shorts",
       "id": "kM3myuf1c-Y",
       "views": 1188,
-      "avg_view_pct": 39.64
+      "avg_view_pct": 48.61
     }
   ],
   "rejected": [],
   "retention": {
-    "videos": 27,
+    "videos": 26,
     "where": "hook",
     "verdict": "Largest relative watch-ratio drop: 20% of the opening level between 10% and 20% of runtime (opening). This is a ratio-curve change, not a percentage of viewers. Median average view percentage is 60% against the internal 70% target.",
     "avg_curve": [
-      1.4099,
-      1.3133,
-      1.0291,
-      0.8413,
-      0.7218,
-      0.651,
-      0.5907,
-      0.5505,
-      0.5142,
-      0.4884,
-      0.4308
+      1.4235,
+      1.324,
+      1.0432,
+      0.8555,
+      0.736,
+      0.6647,
+      0.6028,
+      0.5621,
+      0.5256,
+      0.5004,
+      0.4442
     ],
-    "median_avg_view_pct": 59.59,
+    "median_avg_view_pct": 60.28,
     "worst_drop": {
-      "size_of_opening_ratio": 0.2015,
+      "size_of_opening_ratio": 0.1972,
       "from_pct": 10,
       "to_pct": 20
     }
   },
   "retention_curve_refresh": {
-    "attempted_videos": 0,
+    "attempted_videos": 37,
     "usable_reports_returned": 0,
     "reports_with_segment_metrics": 0,
-    "reports_without_usable_rows": 0,
+    "reports_without_usable_rows": 37,
     "note": "Current-pass query results only. Missing rows are not zeroes; this summary does not distinguish an empty report from a failed per-video query."
   },
   "retention_segments": {
@@ -472,28 +472,28 @@
     "metric": "average_view_percentage",
     "passing": 10,
     "pass_rate": 0.27,
-    "median_avg_view_pct": 59.75,
+    "median_avg_view_pct": 60.28,
     "learning_qualified": {
       "minimum_sample_views": 50,
       "sample_basis": "engaged_views_90d; public views are used only when engaged views are unavailable",
-      "n": 30,
+      "n": 29,
       "passing": 8,
-      "pass_rate": 0.267,
-      "median_avg_view_pct": 59.59
+      "pass_rate": 0.276,
+      "median_avg_view_pct": 60.28
     },
-    "provisional_n": 7,
-    "provisional_below_target": 5,
-    "verdict": "10/37 measured videos clear the internal 70% average-view target (median 60%). This is average watch percentage, not the share of viewers who reached the end. 30/37 meet the configured ≥50-view learning sample; 7 low- or unknown-sample reading(s) are provisional."
+    "provisional_n": 8,
+    "provisional_below_target": 6,
+    "verdict": "10/37 measured videos clear the internal 70% average-view target (median 60%). This is average watch percentage, not the share of viewers who reached the end. 29/37 meet the configured ≥50-view learning sample; 8 low- or unknown-sample reading(s) are provisional."
   },
   "average_view_watchlist": {
     "gate_pct": 70.0,
     "minimum_sample_views": 50,
     "evaluated": 37,
     "below_target": 27,
-    "qualified_evaluated": 30,
-    "qualified_below_target": 22,
-    "provisional_evaluated": 7,
-    "provisional_below_target": 5,
+    "qualified_evaluated": 29,
+    "qualified_below_target": 21,
+    "provisional_evaluated": 8,
+    "provisional_below_target": 6,
     "shown": 10,
     "videos": [
       {
@@ -505,10 +505,26 @@
         "format": "backstory",
         "hook_style": "bold_claim",
         "duration_seconds": 45.6,
-        "avg_view_pct": 30.05,
+        "avg_view_pct": 29.78,
         "views": 1129,
-        "engaged_views_90d": 497,
-        "sample_size": 497,
+        "engaged_views_90d": 449,
+        "sample_size": 449,
+        "sample_basis": "engaged_views_90d",
+        "sample_qualified": true
+      },
+      {
+        "id": "jnlRW0Ca1o8",
+        "title": "Surprising Facts About the Octopus #shorts",
+        "topic": "Octopus",
+        "created_at": "2026-09-24T18:04:58.142709+00:00",
+        "category": "science",
+        "format": "by_the_numbers",
+        "hook_style": "you_statement",
+        "duration_seconds": 30.6,
+        "avg_view_pct": 34.3,
+        "views": 1283,
+        "engaged_views_90d": 95,
+        "sample_size": 95,
         "sample_basis": "engaged_views_90d",
         "sample_qualified": true
       },
@@ -525,22 +541,6 @@
         "views": 335,
         "engaged_views_90d": 62,
         "sample_size": 62,
-        "sample_basis": "engaged_views_90d",
-        "sample_qualified": true
-      },
-      {
-        "id": "kM3myuf1c-Y",
-        "title": "The Surprising History of Barbie and Mattel #shorts",
-        "topic": "a 1963 Barbie outfit \"Barbie Baby-Sits\" came with a bathroom scale set at 50 kg (110 pounds). To scale Barbie is 1.75 m (5'9\"), so this is underweight. It also included a book titled How to Lose Weight which advised \"Don't eat!\"",
-        "created_at": "2026-09-24T18:04:55.259364+00:00",
-        "category": "culture",
-        "format": "myth_vs_fact",
-        "hook_style": "question",
-        "duration_seconds": 35.8,
-        "avg_view_pct": 39.64,
-        "views": 1188,
-        "engaged_views_90d": 381,
-        "sample_size": 381,
         "sample_basis": "engaged_views_90d",
         "sample_qualified": true
       },
@@ -609,22 +609,6 @@
         "sample_qualified": true
       },
       {
-        "id": "jnlRW0Ca1o8",
-        "title": "Surprising Facts About the Octopus #shorts",
-        "topic": "Octopus",
-        "created_at": "2026-09-24T18:04:58.142709+00:00",
-        "category": "science",
-        "format": "by_the_numbers",
-        "hook_style": "you_statement",
-        "duration_seconds": 30.6,
-        "avg_view_pct": 51.98,
-        "views": 1283,
-        "engaged_views_90d": 467,
-        "sample_size": 467,
-        "sample_basis": "engaged_views_90d",
-        "sample_qualified": true
-      },
-      {
         "id": "lUA-2zrFHGc",
         "title": "The Only Governor Of Two Different States #shorts",
         "topic": "Sam Houston is the only person in US history to serve as the governor of two different states (Tennessee and Texas), and he also served as the President of the Republic of Texas.",
@@ -655,13 +639,29 @@
         "sample_size": 120,
         "sample_basis": "engaged_views_90d",
         "sample_qualified": true
+      },
+      {
+        "id": "Mh57dHFzYa0",
+        "title": "How Helicopter Linemen Work on Live Power Lines #shorts",
+        "topic": "HOW Do Helicopter Linemen Work on Live Power Lines?",
+        "created_at": "2026-10-02T16:53:17.029702+00:00",
+        "category": "technology",
+        "format": "sounds_fake",
+        "hook_style": "you_statement",
+        "duration_seconds": 29.0,
+        "avg_view_pct": 53.89,
+        "views": 1039,
+        "engaged_views_90d": 436,
+        "sample_size": 436,
+        "sample_basis": "engaged_views_90d",
+        "sample_qualified": true
       }
     ]
   },
   "subscribers": {
     "net_90d": 25,
-    "views_90d": 9216,
-    "per_1k_views": 2.71,
+    "views_90d": 9131,
+    "per_1k_views": 2.74,
     "videos": 33,
     "denominator_basis": "engaged_views",
     "videos_with_engaged_views": 33,
@@ -671,13 +671,13 @@
   },
   "shorts_monetization": {
     "metric": "engaged_views",
-    "engaged_views_90d": 10537,
+    "engaged_views_90d": 9430,
     "expanded_ypp_threshold": 3000000,
     "current_full_ypp_threshold": 10000000,
     "feb_2027_full_ypp_threshold": 20000000,
-    "expanded_threshold_progress": 0.003512,
-    "current_full_threshold_progress": 0.001054,
-    "feb_2027_full_threshold_progress": 0.000527,
+    "expanded_threshold_progress": 0.003143,
+    "current_full_threshold_progress": 0.000943,
+    "feb_2027_full_threshold_progress": 0.000472,
     "public_videos": 37,
     "videos_with_metric": 37,
     "coverage": 1.0,
