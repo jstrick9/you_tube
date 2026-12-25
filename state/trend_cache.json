@@ -1,120 +1,178 @@
 {
-  "yt_outliers_date": "2026-12-24",
+  "yt_outliers_date": "2026-12-25",
   "yt_outliers": [
+    {
+      "topic": "South Africa क सवरटकरनस Cave म करब 18 लख सल परन एक ऐस Human Ancestor Fossil मल",
+      "source": "youtube_outliers",
+      "is_fact": true,
+      "lane": "science_nature",
+      "hook": "bold_claim",
+      "score": 1.0,
+      "context": [
+        "viral Short now: 4,541,976 views in 36h, 1005x its channel's subscribers"
+      ],
+      "source_url": "https://www.youtube.com/watch?v=7s2yRKwK-vM",
+      "video_id": "7s2yRKwK-vM",
+      "published_at": "2026-12-23T15:29:13Z",
+      "channel_title": "Crafter Ankit",
+      "evidence": {
+        "views": 4541976,
+        "hours": 36.0,
+        "vph": 126329,
+        "breakout": 1004.9,
+        "video_id": "7s2yRKwK-vM",
+        "video_url": "https://www.youtube.com/watch?v=7s2yRKwK-vM",
+        "published_at": "2026-12-23T15:29:13Z",
+        "channel_title": "Crafter Ankit",
+        "search_query": "science facts",
+        "duration_seconds": 37,
+        "subscriber_count": 4520,
+        "channel_id": "UCu_8X1i8Lm51BzhnyEzK3cA"
+      }
+    },
+    {
+      "topic": "This fish is wearing her boyfriend",
+      "source": "youtube_outliers",
+      "is_fact": true,
+      "lane": "science_nature",
+      "hook": "bold_claim",
+      "score": 0.9976,
+      "context": [
+        "viral Short now: 3,295,669 views in 43h, 1334x its channel's subscribers"
+      ],
+      "source_url": "https://www.youtube.com/watch?v=Co4CZrOetMk",
+      "video_id": "Co4CZrOetMk",
+      "published_at": "2026-12-23T08:06:45Z",
+      "channel_title": "We Explain Stuff",
+      "evidence": {
+        "views": 3295669,
+        "hours": 43.3,
+        "vph": 76063,
+        "breakout": 1334.3,
+        "video_id": "Co4CZrOetMk",
+        "video_url": "https://www.youtube.com/watch?v=Co4CZrOetMk",
+        "published_at": "2026-12-23T08:06:45Z",
+        "channel_title": "We Explain Stuff",
+        "search_query": "ocean facts",
+        "duration_seconds": 50,
+        "subscriber_count": 2470,
+        "channel_id": "UCBCNaGqiXUoNAk58Enbqlzg"
+      }
+    },
     {
       "topic": "Marvel's Biggest Unsolved Mystery Why Thor was Crying",
       "source": "youtube_outliers",
       "is_fact": true,
       "lane": "history_mystery",
       "hook": "bold_claim",
-      "score": 1.0,
+      "score": 0.9951,
       "context": [
-        "viral Short now: 1,670,768 views in 31h, 827x its channel's subscribers"
+        "viral Short now: 2,026,756 views in 41h, 984x its channel's subscribers"
       ],
       "source_url": "https://www.youtube.com/watch?v=qaAkxZod1To",
       "video_id": "qaAkxZod1To",
       "published_at": "2026-12-23T10:00:02Z",
       "channel_title": "Dc Edits",
       "evidence": {
-        "views": 1670768,
-        "hours": 31.4,
-        "vph": 53293,
-        "breakout": 827.1,
+        "views": 2026756,
+        "hours": 41.4,
+        "vph": 48908,
+        "breakout": 983.9,
         "video_id": "qaAkxZod1To",
         "video_url": "https://www.youtube.com/watch?v=qaAkxZod1To",
         "published_at": "2026-12-23T10:00:02Z",
         "channel_title": "Dc Edits",
         "search_query": "unsolved mystery",
         "duration_seconds": 13,
-        "subscriber_count": 2020,
+        "subscriber_count": 2060,
         "channel_id": "UCa5sCNdQn9rJ8Y2-BiSRQhg"
       }
     },
     {
-      "topic": "How to Design a Blue Whale Bigger Than a Dinosaur",
+      "topic": "24 दसबर क दखग 2026 क सबस बड सपरमन!",
+      "source": "youtube_outliers",
+      "is_fact": true,
+      "lane": "science_nature",
+      "hook": "number_first",
+      "score": 0.9927,
+      "context": [
+        "viral Short now: 1,703,365 views in 40h, 372x its channel's subscribers"
+      ],
+      "source_url": "https://www.youtube.com/watch?v=KwZnSAD57U4",
+      "video_id": "KwZnSAD57U4",
+      "published_at": "2026-12-23T11:38:45Z",
+      "channel_title": "Myths With Suman",
+      "evidence": {
+        "views": 1703365,
+        "hours": 39.8,
+        "vph": 42804,
+        "breakout": 371.9,
+        "video_id": "KwZnSAD57U4",
+        "video_url": "https://www.youtube.com/watch?v=KwZnSAD57U4",
+        "published_at": "2026-12-23T11:38:45Z",
+        "channel_title": "Myths With Suman",
+        "search_query": "space facts",
+        "duration_seconds": 72,
+        "subscriber_count": 4580,
+        "channel_id": "UCsa3UM_JeEWkXe2e5h4fWEg"
+      }
+    },
+    {
+      "topic": "How Are Railway Tracks Welded Without Joints?",
       "source": "youtube_outliers",
       "is_fact": true,
       "lane": "science_nature",
       "hook": "question",
-      "score": 0.9975,
+      "score": 0.9902,
       "context": [
-        "viral Short now: 1,708,230 views in 53h, 1203x its channel's subscribers"
+        "viral Short now: 858,964 views in 39h, 1080x its channel's subscribers"
       ],
-      "source_url": "https://www.youtube.com/watch?v=4KtFHOFQus4",
-      "video_id": "4KtFHOFQus4",
-      "published_at": "2026-12-22T12:49:45Z",
-      "channel_title": "nature engineering",
+      "source_url": "https://www.youtube.com/watch?v=6zK5RokTs34",
+      "video_id": "6zK5RokTs34",
+      "published_at": "2026-12-23T12:04:40Z",
+      "channel_title": "FactoMine3D",
       "evidence": {
-        "views": 1708230,
-        "hours": 52.5,
-        "vph": 32524,
-        "breakout": 1203.0,
-        "video_id": "4KtFHOFQus4",
-        "video_url": "https://www.youtube.com/watch?v=4KtFHOFQus4",
-        "published_at": "2026-12-22T12:49:45Z",
-        "channel_title": "nature engineering",
-        "search_query": "ocean facts",
-        "duration_seconds": 86,
-        "subscriber_count": 1420,
-        "channel_id": "UCj7hnudq16IcNy7j4YLtpdg"
+        "views": 858964,
+        "hours": 39.4,
+        "vph": 21822,
+        "breakout": 1080.5,
+        "video_id": "6zK5RokTs34",
+        "video_url": "https://www.youtube.com/watch?v=6zK5RokTs34",
+        "published_at": "2026-12-23T12:04:40Z",
+        "channel_title": "FactoMine3D",
+        "search_query": "science facts",
+        "duration_seconds": 169,
+        "subscriber_count": 795,
+        "channel_id": "UCbET9N1xO6WOjEA_uPb24yg"
       }
     },
     {
-      "topic": "These Animals Can Eat Grass. You Can't.",
+      "topic": "SCARIEST ANIMAL VOICES",
       "source": "youtube_outliers",
       "is_fact": true,
       "lane": "science_nature",
-      "hook": "you_statement",
-      "score": 0.995,
+      "hook": "bold_claim",
+      "score": 0.9878,
       "context": [
-        "viral Short now: 1,580,124 views in 68h, 693x its channel's subscribers"
+        "viral Short now: 3,427,270 views in 44h, 66x its channel's subscribers"
       ],
-      "source_url": "https://www.youtube.com/watch?v=KMnQmZh_MmY",
-      "video_id": "KMnQmZh_MmY",
-      "published_at": "2026-12-21T21:00:36Z",
-      "channel_title": "Bureau Of Beasts",
+      "source_url": "https://www.youtube.com/watch?v=D4PjS8Zkv5Q",
+      "video_id": "D4PjS8Zkv5Q",
+      "published_at": "2026-12-23T07:30:15Z",
+      "channel_title": "HIMFUN",
       "evidence": {
-        "views": 1580124,
-        "hours": 68.3,
-        "vph": 23121,
-        "breakout": 693.0,
-        "video_id": "KMnQmZh_MmY",
-        "video_url": "https://www.youtube.com/watch?v=KMnQmZh_MmY",
-        "published_at": "2026-12-21T21:00:36Z",
-        "channel_title": "Bureau Of Beasts",
+        "views": 3427270,
+        "hours": 43.9,
+        "vph": 78005,
+        "breakout": 65.7,
+        "video_id": "D4PjS8Zkv5Q",
+        "video_url": "https://www.youtube.com/watch?v=D4PjS8Zkv5Q",
+        "published_at": "2026-12-23T07:30:15Z",
+        "channel_title": "HIMFUN",
         "search_query": "animal facts",
-        "duration_seconds": 26,
-        "subscriber_count": 2280,
-        "channel_id": "UCHN6C7i6NQT5fTTX-M8cRiw"
-      }
-    },
-    {
-      "topic": "Why Does the Danube River Disappear?",
-      "source": "youtube_outliers",
-      "is_fact": true,
-      "lane": "history_mystery",
-      "hook": "question",
-      "score": 0.9926,
-      "context": [
-        "viral Short now: 520,613 views in 22h, 1017x its channel's subscribers"
-      ],
-      "source_url": "https://www.youtube.com/watch?v=ukL7wTqU6Xk",
-      "video_id": "ukL7wTqU6Xk",
-      "published_at": "2026-12-23T19:00:24Z",
-      "channel_title": "Masticka",
-      "evidence": {
-        "views": 520613,
-        "hours": 22.3,
-        "vph": 23299,
-        "breakout": 1016.8,
-        "video_id": "ukL7wTqU6Xk",
-        "video_url": "https://www.youtube.com/watch?v=ukL7wTqU6Xk",
-        "published_at": "2026-12-23T19:00:24Z",
-        "channel_title": "Masticka",
-        "search_query": "did you know history",
-        "duration_seconds": 99,
-        "subscriber_count": 512,
-        "channel_id": "UCLXDvrHML0y_TDNRV4FEsaA"
+        "duration_seconds": 67,
+        "subscriber_count": 52200,
+        "channel_id": "UCv0hdLvt22Uqyiy62F3wcfA"
       }
     },
     {
@@ -123,85 +181,27 @@
       "is_fact": true,
       "lane": "science_nature",
       "hook": "bold_claim",
-      "score": 0.9901,
+      "score": 0.9853,
       "context": [
-        "viral Short now: 678,127 views in 34h, 616x its channel's subscribers"
+        "viral Short now: 777,292 views in 44h, 653x its channel's subscribers"
       ],
       "source_url": "https://www.youtube.com/watch?v=kT7SfnJ3hMg",
       "video_id": "kT7SfnJ3hMg",
       "published_at": "2026-12-23T07:30:15Z",
       "channel_title": "Zara Socho",
       "evidence": {
-        "views": 678127,
-        "hours": 33.8,
-        "vph": 20035,
-        "breakout": 616.5,
+        "views": 777292,
+        "hours": 43.9,
+        "vph": 17691,
+        "breakout": 653.2,
         "video_id": "kT7SfnJ3hMg",
         "video_url": "https://www.youtube.com/watch?v=kT7SfnJ3hMg",
         "published_at": "2026-12-23T07:30:15Z",
         "channel_title": "Zara Socho",
         "search_query": "science facts",
         "duration_seconds": 80,
-        "subscriber_count": 1100,
+        "subscriber_count": 1190,
         "channel_id": "UCMpyq9qnJbqCqqVRVgvZ_GA"
-      }
-    },
-    {
-      "topic": "आदमनव न पहल बर खज हर मटर! Green Peas Discovery",
-      "source": "youtube_outliers",
-      "is_fact": true,
-      "lane": "history_mystery",
-      "hook": "bold_claim",
-      "score": 0.9877,
-      "context": [
-        "viral Short now: 5,665,836 views in 54h, 29x its channel's subscribers"
-      ],
-      "source_url": "https://www.youtube.com/watch?v=zhfusSpxbbE",
-      "video_id": "zhfusSpxbbE",
-      "published_at": "2026-12-22T10:54:52Z",
-      "channel_title": "Dev X History Facts",
-      "evidence": {
-        "views": 5665836,
-        "hours": 54.4,
-        "vph": 104081,
-        "breakout": 28.6,
-        "video_id": "zhfusSpxbbE",
-        "video_url": "https://www.youtube.com/watch?v=zhfusSpxbbE",
-        "published_at": "2026-12-22T10:54:52Z",
-        "channel_title": "Dev X History Facts",
-        "search_query": "history facts",
-        "duration_seconds": 116,
-        "subscriber_count": 198000,
-        "channel_id": "UCieGIJov9WiAi63X6wXRjlg"
-      }
-    },
-    {
-      "topic": "Don't Miss The Rare Supermoon On December 23",
-      "source": "youtube_outliers",
-      "is_fact": true,
-      "lane": "science_nature",
-      "hook": "bold_claim",
-      "score": 0.9852,
-      "context": [
-        "viral Short now: 2,909,841 views in 62h, 97x its channel's subscribers"
-      ],
-      "source_url": "https://www.youtube.com/watch?v=bdgux8UwDjw",
-      "video_id": "bdgux8UwDjw",
-      "published_at": "2026-12-22T03:16:10Z",
-      "channel_title": "Sahan Explains",
-      "evidence": {
-        "views": 2909841,
-        "hours": 62.1,
-        "vph": 46871,
-        "breakout": 96.7,
-        "video_id": "bdgux8UwDjw",
-        "video_url": "https://www.youtube.com/watch?v=bdgux8UwDjw",
-        "published_at": "2026-12-22T03:16:10Z",
-        "channel_title": "Sahan Explains",
-        "search_query": "space facts",
-        "duration_seconds": 17,
-        "subscriber_count": 30100,
-        "channel_id": "UCHU0RIluGthwZ5nqUpv-ELQ"
       }
     },
     {
@@ -210,26 +210,26 @@
       "is_fact": true,
       "lane": "science_nature",
       "hook": "question",
-      "score": 0.9827,
+      "score": 0.9829,
       "context": [
-        "viral Short now: 713,451 views in 54h, 2820x its channel's subscribers"
+        "viral Short now: 845,926 views in 64h, 2858x its channel's subscribers"
       ],
       "source_url": "https://www.youtube.com/watch?v=ko3OAd3PIR8",
       "video_id": "ko3OAd3PIR8",
       "published_at": "2026-12-22T11:18:56Z",
       "channel_title": "Baushnikov",
       "evidence": {
-        "views": 713451,
-        "hours": 54.0,
-        "vph": 13203,
-        "breakout": 2820.0,
+        "views": 845926,
+        "hours": 64.1,
+        "vph": 13192,
+        "breakout": 2857.9,
         "video_id": "ko3OAd3PIR8",
         "video_url": "https://www.youtube.com/watch?v=ko3OAd3PIR8",
         "published_at": "2026-12-22T11:18:56Z",
         "channel_title": "Baushnikov",
         "search_query": "ocean facts",
         "duration_seconds": 40,
-        "subscriber_count": 253,
+        "subscriber_count": 296,
         "channel_id": "UCQuO6_5d7u0csatNuKzsvkg"
       }
     },
@@ -239,27 +239,85 @@
       "is_fact": true,
       "lane": "science_nature",
       "hook": "question",
-      "score": 0.9802,
+      "score": 0.9804,
       "context": [
-        "viral Short now: 791,305 views in 49h, 375x its channel's subscribers"
+        "viral Short now: 887,223 views in 59h, 400x its channel's subscribers"
       ],
       "source_url": "https://www.youtube.com/watch?v=LkRFg7dCWEQ",
       "video_id": "LkRFg7dCWEQ",
       "published_at": "2026-12-22T16:44:01Z",
       "channel_title": "Born As Legends",
       "evidence": {
-        "views": 791305,
-        "hours": 48.6,
-        "vph": 16276,
-        "breakout": 375.0,
+        "views": 887223,
+        "hours": 58.7,
+        "vph": 15113,
+        "breakout": 399.6,
         "video_id": "LkRFg7dCWEQ",
         "video_url": "https://www.youtube.com/watch?v=LkRFg7dCWEQ",
         "published_at": "2026-12-22T16:44:01Z",
         "channel_title": "Born As Legends",
-        "search_query": "space facts",
+        "search_query": "science facts",
         "duration_seconds": 87,
-        "subscriber_count": 2110,
+        "subscriber_count": 2220,
         "channel_id": "UCqA_MBkDfJMe2C2G-iwRjVw"
+      }
+    },
+    {
+      "topic": "Supermoon on 24 december 2026",
+      "source": "youtube_outliers",
+      "is_fact": true,
+      "lane": "science_nature",
+      "hook": "bold_claim",
+      "score": 0.978,
+      "context": [
+        "viral Short now: 636,131 views in 33h, 171x its channel's subscribers"
+      ],
+      "source_url": "https://www.youtube.com/watch?v=RH4o4x9huMY",
+      "video_id": "RH4o4x9huMY",
+      "published_at": "2026-12-23T18:43:22Z",
+      "channel_title": "ISHANT CHOUDHARY",
+      "evidence": {
+        "views": 636131,
+        "hours": 32.7,
+        "vph": 19443,
+        "breakout": 171.0,
+        "video_id": "RH4o4x9huMY",
+        "video_url": "https://www.youtube.com/watch?v=RH4o4x9huMY",
+        "published_at": "2026-12-23T18:43:22Z",
+        "channel_title": "ISHANT CHOUDHARY",
+        "search_query": "space facts",
+        "duration_seconds": 58,
+        "subscriber_count": 3720,
+        "channel_id": "UCefDxmd_B6oyIyN3zQP3gyA"
+      }
+    },
+    {
+      "topic": "How Was the Elevator Invented?",
+      "source": "youtube_outliers",
+      "is_fact": true,
+      "lane": "science_nature",
+      "hook": "question",
+      "score": 0.9755,
+      "context": [
+        "viral Short now: 426,088 views in 38h, 645x its channel's subscribers"
+      ],
+      "source_url": "https://www.youtube.com/watch?v=27dblLSLhp0",
+      "video_id": "27dblLSLhp0",
+      "published_at": "2026-12-23T13:30:29Z",
+      "channel_title": "THE EXPLAINING",
+      "evidence": {
+        "views": 426088,
+        "hours": 37.9,
+        "vph": 11233,
+        "breakout": 644.6,
+        "video_id": "27dblLSLhp0",
+        "video_url": "https://www.youtube.com/watch?v=27dblLSLhp0",
+        "published_at": "2026-12-23T13:30:29Z",
+        "channel_title": "THE EXPLAINING",
+        "search_query": "science facts",
+        "duration_seconds": 78,
+        "subscriber_count": 661,
+        "channel_id": "UCDnnK4z9GQHq-5oiPTxIidg"
       }
     },
     {
@@ -268,26 +326,26 @@
       "is_fact": true,
       "lane": "history_mystery",
       "hook": "bold_claim",
-      "score": 0.9778,
+      "score": 0.973,
       "context": [
-        "viral Short now: 528,241 views in 51h, 752x its channel's subscribers"
+        "viral Short now: 561,625 views in 61h, 726x its channel's subscribers"
       ],
       "source_url": "https://www.youtube.com/watch?v=7aQc5Vo85L4",
       "video_id": "7aQc5Vo85L4",
       "published_at": "2026-12-22T14:00:27Z",
       "channel_title": "States Before Humans",
       "evidence": {
-        "views": 528241,
-        "hours": 51.3,
-        "vph": 10288,
-        "breakout": 752.5,
+        "views": 561625,
+        "hours": 61.4,
+        "vph": 9142,
+        "breakout": 725.6,
         "video_id": "7aQc5Vo85L4",
         "video_url": "https://www.youtube.com/watch?v=7aQc5Vo85L4",
         "published_at": "2026-12-22T14:00:27Z",
         "channel_title": "States Before Humans",
         "search_query": "history facts",
         "duration_seconds": 63,
-        "subscriber_count": 702,
+        "subscriber_count": 774,
         "channel_id": "UCXc95fWDze6VzIFAc3KLuFw"
       }
     },
@@ -297,143 +355,27 @@
       "is_fact": true,
       "lane": "science_nature",
       "hook": "question",
-      "score": 0.9753,
+      "score": 0.9706,
       "context": [
-        "viral Short now: 529,263 views in 52h, 1231x its channel's subscribers"
+        "viral Short now: 541,416 views in 62h, 1230x its channel's subscribers"
       ],
       "source_url": "https://www.youtube.com/watch?v=_KXDq9jFhBQ",
       "video_id": "_KXDq9jFhBQ",
       "published_at": "2026-12-22T13:30:31Z",
       "channel_title": "Voice Of Prakash",
       "evidence": {
-        "views": 529263,
-        "hours": 51.8,
-        "vph": 10209,
-        "breakout": 1230.8,
+        "views": 541416,
+        "hours": 61.9,
+        "vph": 8742,
+        "breakout": 1230.5,
         "video_id": "_KXDq9jFhBQ",
         "video_url": "https://www.youtube.com/watch?v=_KXDq9jFhBQ",
         "published_at": "2026-12-22T13:30:31Z",
         "channel_title": "Voice Of Prakash",
         "search_query": "animal facts",
         "duration_seconds": 35,
-        "subscriber_count": 430,
+        "subscriber_count": 440,
         "channel_id": "UCLClJ0VF1Aij1x3m8QMnRmw"
-      }
-    },
-    {
-      "topic": "What If Every Mythological Creature Went To War",
-      "source": "youtube_outliers",
-      "is_fact": true,
-      "lane": "history_mystery",
-      "hook": "question",
-      "score": 0.9729,
-      "context": [
-        "viral Short now: 419,450 views in 39h, 874x its channel's subscribers"
-      ],
-      "source_url": "https://www.youtube.com/watch?v=ErtfbZgw9rc",
-      "video_id": "ErtfbZgw9rc",
-      "published_at": "2026-12-23T02:30:11Z",
-      "channel_title": "storyxon07",
-      "evidence": {
-        "views": 419450,
-        "hours": 38.8,
-        "vph": 10797,
-        "breakout": 873.9,
-        "video_id": "ErtfbZgw9rc",
-        "video_url": "https://www.youtube.com/watch?v=ErtfbZgw9rc",
-        "published_at": "2026-12-23T02:30:11Z",
-        "channel_title": "storyxon07",
-        "search_query": "history facts",
-        "duration_seconds": 121,
-        "subscriber_count": 480,
-        "channel_id": "UC2VzmOQJ0rXocAwh422D4KQ"
-      }
-    },
-    {
-      "topic": "Ek Chhoti Si Laparwahi Aur Bada Haadsa!",
-      "source": "youtube_outliers",
-      "is_fact": true,
-      "lane": "science_nature",
-      "hook": "bold_claim",
-      "score": 0.9704,
-      "context": [
-        "viral Short now: 644,395 views in 60h, 379x its channel's subscribers"
-      ],
-      "source_url": "https://www.youtube.com/watch?v=-yD37P67DEU",
-      "video_id": "-yD37P67DEU",
-      "published_at": "2026-12-22T05:28:00Z",
-      "channel_title": "𝕍𝕝𝕠𝕘𝕚𝕗𝕪 𝔸𝕟𝕔𝕙@𝕝 𝕃𝕚𝕗𝕖 💖",
-      "evidence": {
-        "views": 644395,
-        "hours": 59.9,
-        "vph": 10761,
-        "breakout": 379.1,
-        "video_id": "-yD37P67DEU",
-        "video_url": "https://www.youtube.com/watch?v=-yD37P67DEU",
-        "published_at": "2026-12-22T05:28:00Z",
-        "channel_title": "𝕍𝕝𝕠𝕘𝕚𝕗𝕪 𝔸𝕟𝕔𝕙@𝕝 𝕃𝕚𝕗𝕖 💖",
-        "search_query": "science facts",
-        "duration_seconds": 108,
-        "subscriber_count": 1700,
-        "channel_id": "UCoVOe9axmcve8Ygkn6HZSdQ"
-      }
-    },
-    {
-      "topic": "Why Whales Don't Swim Like Fish",
-      "source": "youtube_outliers",
-      "is_fact": true,
-      "lane": "science_nature",
-      "hook": "question",
-      "score": 0.9679,
-      "context": [
-        "viral Short now: 632,151 views in 67h, 465x its channel's subscribers"
-      ],
-      "source_url": "https://www.youtube.com/watch?v=l2fDJNYyq0U",
-      "video_id": "l2fDJNYyq0U",
-      "published_at": "2026-12-21T21:59:14Z",
-      "channel_title": "Bee Curious",
-      "evidence": {
-        "views": 632151,
-        "hours": 67.4,
-        "vph": 9384,
-        "breakout": 464.8,
-        "video_id": "l2fDJNYyq0U",
-        "video_url": "https://www.youtube.com/watch?v=l2fDJNYyq0U",
-        "published_at": "2026-12-21T21:59:14Z",
-        "channel_title": "Bee Curious",
-        "search_query": "animal facts",
-        "duration_seconds": 26,
-        "subscriber_count": 1360,
-        "channel_id": "UC-DGgiusPWLD422TLRkms5w"
-      }
-    },
-    {
-      "topic": "अगर धरत क 2 सरज हत त कय हत? Space Facts What If Earth Had Two Suns?",
-      "source": "youtube_outliers",
-      "is_fact": true,
-      "lane": "science_nature",
-      "hook": "question",
-      "score": 0.9654,
-      "context": [
-        "viral Short now: 296,420 views in 26h, 393x its channel's subscribers"
-      ],
-      "source_url": "https://www.youtube.com/watch?v=F--Y-EalFE4",
-      "video_id": "F--Y-EalFE4",
-      "published_at": "2026-12-23T15:49:49Z",
-      "channel_title": "The_motive🥲",
-      "evidence": {
-        "views": 296420,
-        "hours": 25.5,
-        "vph": 11615,
-        "breakout": 393.1,
-        "video_id": "F--Y-EalFE4",
-        "video_url": "https://www.youtube.com/watch?v=F--Y-EalFE4",
-        "published_at": "2026-12-23T15:49:49Z",
-        "channel_title": "The_motive🥲",
-        "search_query": "space facts",
-        "duration_seconds": 93,
-        "subscriber_count": 754,
-        "channel_id": "UCIX-L8ZBkL6MUIhEeows6AQ"
       }
     },
     {
@@ -442,85 +384,85 @@
       "is_fact": true,
       "lane": "science_nature",
       "hook": "bold_claim",
-      "score": 0.963,
+      "score": 0.9681,
       "context": [
-        "viral Short now: 420,179 views in 49h, 849x its channel's subscribers"
+        "viral Short now: 507,727 views in 59h, 814x its channel's subscribers"
       ],
       "source_url": "https://www.youtube.com/watch?v=Sk-koUxPNwY",
       "video_id": "Sk-koUxPNwY",
       "published_at": "2026-12-22T16:01:46Z",
       "channel_title": "Racco3D",
       "evidence": {
-        "views": 420179,
-        "hours": 49.3,
-        "vph": 8519,
-        "breakout": 848.8,
+        "views": 507727,
+        "hours": 59.4,
+        "vph": 8546,
+        "breakout": 813.7,
         "video_id": "Sk-koUxPNwY",
         "video_url": "https://www.youtube.com/watch?v=Sk-koUxPNwY",
         "published_at": "2026-12-22T16:01:46Z",
         "channel_title": "Racco3D",
         "search_query": "animal facts",
         "duration_seconds": 49,
-        "subscriber_count": 495,
+        "subscriber_count": 624,
         "channel_id": "UCsOiGoOyxwtP-xzelLoRPfw"
       }
     },
     {
-      "topic": "Train Fans",
-      "source": "youtube_outliers",
-      "is_fact": true,
-      "lane": "history_mystery",
-      "hook": "bold_claim",
-      "score": 0.9605,
-      "context": [
-        "viral Short now: 694,076 views in 62h, 239x its channel's subscribers"
-      ],
-      "source_url": "https://www.youtube.com/watch?v=R_vAMUJ8Uus",
-      "video_id": "R_vAMUJ8Uus",
-      "published_at": "2026-12-22T03:00:35Z",
-      "channel_title": "Friend Facto Pranto",
-      "evidence": {
-        "views": 694076,
-        "hours": 62.3,
-        "vph": 11133,
-        "breakout": 239.3,
-        "video_id": "R_vAMUJ8Uus",
-        "video_url": "https://www.youtube.com/watch?v=R_vAMUJ8Uus",
-        "published_at": "2026-12-22T03:00:35Z",
-        "channel_title": "Friend Facto Pranto",
-        "search_query": "history facts",
-        "duration_seconds": 43,
-        "subscriber_count": 2900,
-        "channel_id": "UC4ZX35DuVGzHJni_X_-3Jqg"
-      }
-    },
-    {
-      "topic": "The Bird That Outsmarts Snakes With a Secret Door",
+      "topic": "Ek Chhoti Si Laparwahi Aur Bada Haadsa!",
       "source": "youtube_outliers",
       "is_fact": true,
       "lane": "science_nature",
       "hook": "bold_claim",
-      "score": 0.9581,
+      "score": 0.9657,
       "context": [
-        "viral Short now: 488,108 views in 68h, 965x its channel's subscribers"
+        "viral Short now: 695,601 views in 70h, 382x its channel's subscribers"
       ],
-      "source_url": "https://www.youtube.com/watch?v=Aqm9eDesCHw",
-      "video_id": "Aqm9eDesCHw",
-      "published_at": "2026-12-21T21:40:47Z",
-      "channel_title": "NextGen Tech 67",
+      "source_url": "https://www.youtube.com/watch?v=-yD37P67DEU",
+      "video_id": "-yD37P67DEU",
+      "published_at": "2026-12-22T05:28:00Z",
+      "channel_title": "𝕍𝕝𝕠𝕘𝕚𝕗𝕪 𝔸𝕟𝕔𝕙@𝕝 𝕃𝕚𝕗𝕖 💖",
       "evidence": {
-        "views": 488108,
-        "hours": 67.7,
-        "vph": 7213,
-        "breakout": 964.6,
-        "video_id": "Aqm9eDesCHw",
-        "video_url": "https://www.youtube.com/watch?v=Aqm9eDesCHw",
-        "published_at": "2026-12-21T21:40:47Z",
-        "channel_title": "NextGen Tech 67",
-        "search_query": "animal facts",
-        "duration_seconds": 42,
-        "subscriber_count": 506,
-        "channel_id": "UC00BjKtpVi86l2Mv0mDgl7g"
+        "views": 695601,
+        "hours": 70.0,
+        "vph": 9941,
+        "breakout": 382.2,
+        "video_id": "-yD37P67DEU",
+        "video_url": "https://www.youtube.com/watch?v=-yD37P67DEU",
+        "published_at": "2026-12-22T05:28:00Z",
+        "channel_title": "𝕍𝕝𝕠𝕘𝕚𝕗𝕪 𝔸𝕟𝕔𝕙@𝕝 𝕃𝕚𝕗𝕖 💖",
+        "search_query": "science facts",
+        "duration_seconds": 108,
+        "subscriber_count": 1820,
+        "channel_id": "UCoVOe9axmcve8Ygkn6HZSdQ"
+      }
+    },
+    {
+      "topic": "अगर धरत क 2 सरज हत त कय हत? Space Facts What If Earth Had Two Suns?",
+      "source": "youtube_outliers",
+      "is_fact": true,
+      "lane": "science_nature",
+      "hook": "question",
+      "score": 0.9632,
+      "context": [
+        "viral Short now: 322,857 views in 36h, 395x its channel's subscribers"
+      ],
+      "source_url": "https://www.youtube.com/watch?v=F--Y-EalFE4",
+      "video_id": "F--Y-EalFE4",
+      "published_at": "2026-12-23T15:49:49Z",
+      "channel_title": "The_motive🥲",
+      "evidence": {
+        "views": 322857,
+        "hours": 35.6,
+        "vph": 9066,
+        "breakout": 394.7,
+        "video_id": "F--Y-EalFE4",
+        "video_url": "https://www.youtube.com/watch?v=F--Y-EalFE4",
+        "published_at": "2026-12-23T15:49:49Z",
+        "channel_title": "The_motive🥲",
+        "search_query": "space facts",
+        "duration_seconds": 93,
+        "subscriber_count": 818,
+        "channel_id": "UCIX-L8ZBkL6MUIhEeows6AQ"
       }
     },
     {
@@ -529,27 +471,56 @@
       "is_fact": true,
       "lane": "science_nature",
       "hook": "bold_claim",
-      "score": 0.9556,
+      "score": 0.9608,
       "context": [
-        "viral Short now: 395,158 views in 45h, 338x its channel's subscribers"
+        "viral Short now: 482,390 views in 55h, 328x its channel's subscribers"
       ],
       "source_url": "https://www.youtube.com/watch?v=GBj1Jd3QPX4",
       "video_id": "GBj1Jd3QPX4",
       "published_at": "2026-12-22T20:35:33Z",
       "channel_title": "G-Wills",
       "evidence": {
-        "views": 395158,
-        "hours": 44.8,
-        "vph": 8829,
-        "breakout": 337.7,
+        "views": 482390,
+        "hours": 54.8,
+        "vph": 8795,
+        "breakout": 328.2,
         "video_id": "GBj1Jd3QPX4",
         "video_url": "https://www.youtube.com/watch?v=GBj1Jd3QPX4",
         "published_at": "2026-12-22T20:35:33Z",
         "channel_title": "G-Wills",
         "search_query": "animal facts",
         "duration_seconds": 130,
-        "subscriber_count": 1170,
+        "subscriber_count": 1470,
         "channel_id": "UC2W-5aTwd2Hb8mmTZrv049g"
+      }
+    },
+    {
+      "topic": "December 23, 2026: 3 Rare Sky Events Tonight",
+      "source": "youtube_outliers",
+      "is_fact": true,
+      "lane": "science_nature",
+      "hook": "bold_claim",
+      "score": 0.9583,
+      "context": [
+        "viral Short now: 1,347,399 views in 49h, 45x its channel's subscribers"
+      ],
+      "source_url": "https://www.youtube.com/watch?v=i6OJua2bQoQ",
+      "video_id": "i6OJua2bQoQ",
+      "published_at": "2026-12-23T02:53:06Z",
+      "channel_title": "Sahan Explains",
+      "evidence": {
+        "views": 1347399,
+        "hours": 48.6,
+        "vph": 27750,
+        "breakout": 44.6,
+        "video_id": "i6OJua2bQoQ",
+        "video_url": "https://www.youtube.com/watch?v=i6OJua2bQoQ",
+        "published_at": "2026-12-23T02:53:06Z",
+        "channel_title": "Sahan Explains",
+        "search_query": "science facts",
+        "duration_seconds": 18,
+        "subscriber_count": 30200,
+        "channel_id": "UCHU0RIluGthwZ5nqUpv-ELQ"
       }
     },
     {
@@ -558,143 +529,27 @@
       "is_fact": true,
       "lane": "science_nature",
       "hook": "bold_claim",
-      "score": 0.9531,
+      "score": 0.9559,
       "context": [
-        "viral Short now: 2,833,846 views in 50h, 14x its channel's subscribers"
+        "viral Short now: 2,907,837 views in 60h, 14x its channel's subscribers"
       ],
       "source_url": "https://www.youtube.com/watch?v=zpjJIM3wrg8",
       "video_id": "zpjJIM3wrg8",
       "published_at": "2026-12-22T15:25:04Z",
       "channel_title": "Mr. Smirk 😏",
       "evidence": {
-        "views": 2833846,
-        "hours": 49.9,
-        "vph": 56752,
-        "breakout": 13.6,
+        "views": 2907837,
+        "hours": 60.0,
+        "vph": 48446,
+        "breakout": 13.8,
         "video_id": "zpjJIM3wrg8",
         "video_url": "https://www.youtube.com/watch?v=zpjJIM3wrg8",
         "published_at": "2026-12-22T15:25:04Z",
         "channel_title": "Mr. Smirk 😏",
         "search_query": "science facts",
         "duration_seconds": 64,
-        "subscriber_count": 208000,
+        "subscriber_count": 210000,
         "channel_id": "UC-zCk8OdhjbeyS1DWdvqplQ"
-      }
-    },
-    {
-      "topic": "The barrel",
-      "source": "youtube_outliers",
-      "is_fact": true,
-      "lane": "science_nature",
-      "hook": "bold_claim",
-      "score": 0.9506,
-      "context": [
-        "viral Short now: 2,995,313 views in 60h, 14x its channel's subscribers"
-      ],
-      "source_url": "https://www.youtube.com/watch?v=myunivI4c2Q",
-      "video_id": "myunivI4c2Q",
-      "published_at": "2026-12-22T05:41:41Z",
-      "channel_title": "Mr. Smirk 😏",
-      "evidence": {
-        "views": 2995313,
-        "hours": 59.7,
-        "vph": 50209,
-        "breakout": 14.4,
-        "video_id": "myunivI4c2Q",
-        "video_url": "https://www.youtube.com/watch?v=myunivI4c2Q",
-        "published_at": "2026-12-22T05:41:41Z",
-        "channel_title": "Mr. Smirk 😏",
-        "search_query": "science facts",
-        "duration_seconds": 67,
-        "subscriber_count": 208000,
-        "channel_id": "UC-zCk8OdhjbeyS1DWdvqplQ"
-      }
-    },
-    {
-      "topic": "How Do We Turn Ocean Water Into Drinking Water?",
-      "source": "youtube_outliers",
-      "is_fact": true,
-      "lane": "science_nature",
-      "hook": "question",
-      "score": 0.9482,
-      "context": [
-        "viral Short now: 1,346,282 views in 62h, 57x its channel's subscribers"
-      ],
-      "source_url": "https://www.youtube.com/watch?v=0dytQYzzOlk",
-      "video_id": "0dytQYzzOlk",
-      "published_at": "2026-12-22T03:00:08Z",
-      "channel_title": "Deep Cut Explained",
-      "evidence": {
-        "views": 1346282,
-        "hours": 62.3,
-        "vph": 21593,
-        "breakout": 56.6,
-        "video_id": "0dytQYzzOlk",
-        "video_url": "https://www.youtube.com/watch?v=0dytQYzzOlk",
-        "published_at": "2026-12-22T03:00:08Z",
-        "channel_title": "Deep Cut Explained",
-        "search_query": "ocean facts",
-        "duration_seconds": 69,
-        "subscriber_count": 23800,
-        "channel_id": "UClC45blfNIEUzHSuYeKyrWQ"
-      }
-    },
-    {
-      "topic": "Can You Build This Animal?",
-      "source": "youtube_outliers",
-      "is_fact": true,
-      "lane": "science_nature",
-      "hook": "question",
-      "score": 0.9457,
-      "context": [
-        "viral Short now: 329,659 views in 65h, 461x its channel's subscribers"
-      ],
-      "source_url": "https://www.youtube.com/watch?v=mq1JVtPRCi4",
-      "video_id": "mq1JVtPRCi4",
-      "published_at": "2026-12-22T00:12:48Z",
-      "channel_title": "Story Craft-27",
-      "evidence": {
-        "views": 329659,
-        "hours": 65.1,
-        "vph": 5061,
-        "breakout": 461.1,
-        "video_id": "mq1JVtPRCi4",
-        "video_url": "https://www.youtube.com/watch?v=mq1JVtPRCi4",
-        "published_at": "2026-12-22T00:12:48Z",
-        "channel_title": "Story Craft-27",
-        "search_query": "animal facts",
-        "duration_seconds": 68,
-        "subscriber_count": 715,
-        "channel_id": "UCHNacaW0Nmycy18TiN9WOTg"
-      }
-    },
-    {
-      "topic": "Papa Ne Chhoda, Phir Bhi Cycle Kyun Nahi Giri?",
-      "source": "youtube_outliers",
-      "is_fact": true,
-      "lane": "science_nature",
-      "hook": "question",
-      "score": 0.9433,
-      "context": [
-        "viral Short now: 195,182 views in 32h, 768x its channel's subscribers"
-      ],
-      "source_url": "https://www.youtube.com/watch?v=q3xiXVnv6RI",
-      "video_id": "q3xiXVnv6RI",
-      "published_at": "2026-12-23T09:38:20Z",
-      "channel_title": "Thinking Factor",
-      "evidence": {
-        "views": 195182,
-        "hours": 31.7,
-        "vph": 6155,
-        "breakout": 768.4,
-        "video_id": "q3xiXVnv6RI",
-        "video_url": "https://www.youtube.com/watch?v=q3xiXVnv6RI",
-        "published_at": "2026-12-23T09:38:20Z",
-        "channel_title": "Thinking Factor",
-        "search_query": "science facts",
-        "duration_seconds": 57,
-        "subscriber_count": 254,
-        "channel_id": "UCXgQgJXAT8ky4PH3X-i0iCA"
       }
     },
     {
@@ -703,114 +558,114 @@
       "is_fact": true,
       "lane": "science_nature",
       "hook": "bold_claim",
-      "score": 0.9408,
+      "score": 0.9534,
       "context": [
-        "viral Short now: 439,512 views in 15h, 14x its channel's subscribers"
+        "viral Short now: 828,705 views in 26h, 25x its channel's subscribers"
       ],
       "source_url": "https://www.youtube.com/watch?v=pxwPaRP77sE",
       "video_id": "pxwPaRP77sE",
       "published_at": "2026-12-24T01:51:19Z",
       "channel_title": "TheRandomKnowledge",
       "evidence": {
-        "views": 439512,
-        "hours": 15.5,
-        "vph": 28363,
-        "breakout": 13.6,
+        "views": 828705,
+        "hours": 25.6,
+        "vph": 32390,
+        "breakout": 25.3,
         "video_id": "pxwPaRP77sE",
         "video_url": "https://www.youtube.com/watch?v=pxwPaRP77sE",
         "published_at": "2026-12-24T01:51:19Z",
         "channel_title": "TheRandomKnowledge",
         "search_query": "animal facts",
         "duration_seconds": 48,
-        "subscriber_count": 32400,
+        "subscriber_count": 32800,
         "channel_id": "UCZDaYGD_N2fXt5mmkIvbPYA"
       }
     },
     {
-      "topic": "Duniya Ka Sabse Unluckiest Bear! Joey Ki Ajeeb Kahani",
+      "topic": "The barrel",
       "source": "youtube_outliers",
       "is_fact": true,
       "lane": "science_nature",
       "hook": "bold_claim",
-      "score": 0.9383,
+      "score": 0.951,
       "context": [
-        "viral Short now: 525,969 views in 56h, 88x its channel's subscribers"
+        "viral Short now: 3,031,272 views in 70h, 14x its channel's subscribers"
       ],
-      "source_url": "https://www.youtube.com/watch?v=KY33xtLmEMY",
-      "video_id": "KY33xtLmEMY",
-      "published_at": "2026-12-22T09:45:11Z",
-      "channel_title": "FactWhirl",
+      "source_url": "https://www.youtube.com/watch?v=myunivI4c2Q",
+      "video_id": "myunivI4c2Q",
+      "published_at": "2026-12-22T05:41:41Z",
+      "channel_title": "Mr. Smirk 😏",
       "evidence": {
-        "views": 525969,
-        "hours": 55.6,
-        "vph": 9460,
-        "breakout": 87.5,
-        "video_id": "KY33xtLmEMY",
-        "video_url": "https://www.youtube.com/watch?v=KY33xtLmEMY",
-        "published_at": "2026-12-22T09:45:11Z",
-        "channel_title": "FactWhirl",
-        "search_query": "animal facts",
-        "duration_seconds": 57,
-        "subscriber_count": 6010,
-        "channel_id": "UC_gjTv7ylu8ez8fF3q7UuMA"
+        "views": 3031272,
+        "hours": 69.7,
+        "vph": 43462,
+        "breakout": 14.4,
+        "video_id": "myunivI4c2Q",
+        "video_url": "https://www.youtube.com/watch?v=myunivI4c2Q",
+        "published_at": "2026-12-22T05:41:41Z",
+        "channel_title": "Mr. Smirk 😏",
+        "search_query": "science facts",
+        "duration_seconds": 67,
+        "subscriber_count": 210000,
+        "channel_id": "UC-zCk8OdhjbeyS1DWdvqplQ"
       }
     },
     {
-      "topic": "Don't Miss the Last Supermoon of 2026!",
+      "topic": "Fakta kejam dibalik sirip hiu",
       "source": "youtube_outliers",
       "is_fact": true,
       "lane": "science_nature",
       "hook": "bold_claim",
-      "score": 0.9358,
+      "score": 0.9485,
       "context": [
-        "viral Short now: 1,300,169 views in 53h, 15x its channel's subscribers"
+        "viral Short now: 1,307,688 views in 40h, 22x its channel's subscribers"
       ],
-      "source_url": "https://www.youtube.com/watch?v=4QER1mvmixs",
-      "video_id": "4QER1mvmixs",
-      "published_at": "2026-12-22T12:00:34Z",
-      "channel_title": "VOICEKABI",
+      "source_url": "https://www.youtube.com/watch?v=ncbTGflIN74",
+      "video_id": "ncbTGflIN74",
+      "published_at": "2026-12-23T11:30:05Z",
+      "channel_title": "Faunain",
       "evidence": {
-        "views": 1300169,
-        "hours": 53.3,
-        "vph": 24374,
-        "breakout": 15.1,
-        "video_id": "4QER1mvmixs",
-        "video_url": "https://www.youtube.com/watch?v=4QER1mvmixs",
-        "published_at": "2026-12-22T12:00:34Z",
-        "channel_title": "VOICEKABI",
-        "search_query": "space facts",
-        "duration_seconds": 32,
-        "subscriber_count": 86300,
-        "channel_id": "UCslSbAwYmR6y_R_Kp_1YRYA"
-      }
-    },
-    {
-      "topic": "America Just Found A Brand-New Animal",
-      "source": "youtube_outliers",
-      "is_fact": true,
-      "lane": "science_nature",
-      "hook": "bold_claim",
-      "score": 0.9334,
-      "context": [
-        "viral Short now: 336,562 views in 53h, 135x its channel's subscribers"
-      ],
-      "source_url": "https://www.youtube.com/watch?v=YJtlBmdURn4",
-      "video_id": "YJtlBmdURn4",
-      "published_at": "2026-12-22T12:00:18Z",
-      "channel_title": "RealFactz Yt",
-      "evidence": {
-        "views": 336562,
-        "hours": 53.3,
-        "vph": 6309,
-        "breakout": 134.6,
-        "video_id": "YJtlBmdURn4",
-        "video_url": "https://www.youtube.com/watch?v=YJtlBmdURn4",
-        "published_at": "2026-12-22T12:00:18Z",
-        "channel_title": "RealFactz Yt",
+        "views": 1307688,
+        "hours": 39.9,
+        "vph": 32742,
+        "breakout": 21.6,
+        "video_id": "ncbTGflIN74",
+        "video_url": "https://www.youtube.com/watch?v=ncbTGflIN74",
+        "published_at": "2026-12-23T11:30:05Z",
+        "channel_title": "Faunain",
         "search_query": "animal facts",
         "duration_seconds": 39,
-        "subscriber_count": 2500,
-        "channel_id": "UCG4g697DlJL8sojzcxujvlA"
+        "subscriber_count": 60600,
+        "channel_id": "UCFDWafSTnbiIOVqzoQEJjgw"
+      }
+    },
+    {
+      "topic": "What’s the joke?!",
+      "source": "youtube_outliers",
+      "is_fact": true,
+      "lane": "science_nature",
+      "hook": "question",
+      "score": 0.946,
+      "context": [
+        "viral Short now: 1,082,694 views in 17h, 5x its channel's subscribers"
+      ],
+      "source_url": "https://www.youtube.com/watch?v=gLZEXqYCA9c",
+      "video_id": "gLZEXqYCA9c",
+      "published_at": "2026-12-24T10:14:57Z",
+      "channel_title": "Mr. Smirk 😏",
+      "evidence": {
+        "views": 1082694,
+        "hours": 17.2,
+        "vph": 62979,
+        "breakout": 5.2,
+        "video_id": "gLZEXqYCA9c",
+        "video_url": "https://www.youtube.com/watch?v=gLZEXqYCA9c",
+        "published_at": "2026-12-24T10:14:57Z",
+        "channel_title": "Mr. Smirk 😏",
+        "search_query": "science facts",
+        "duration_seconds": 69,
+        "subscriber_count": 210000,
+        "channel_id": "UC-zCk8OdhjbeyS1DWdvqplQ"
       }
     },
     {
@@ -819,27 +674,143 @@
       "is_fact": true,
       "lane": "history_mystery",
       "hook": "bold_claim",
-      "score": 0.9309,
+      "score": 0.9436,
       "context": [
-        "viral Short now: 245,924 views in 48h, 189x its channel's subscribers"
+        "viral Short now: 336,248 views in 58h, 255x its channel's subscribers"
       ],
       "source_url": "https://www.youtube.com/watch?v=9eYMN5joCoU",
       "video_id": "9eYMN5joCoU",
       "published_at": "2026-12-22T17:00:28Z",
       "channel_title": "Backfire Toons",
       "evidence": {
-        "views": 245924,
-        "hours": 48.3,
-        "vph": 5087,
-        "breakout": 189.2,
+        "views": 336248,
+        "hours": 58.4,
+        "vph": 5754,
+        "breakout": 254.7,
         "video_id": "9eYMN5joCoU",
         "video_url": "https://www.youtube.com/watch?v=9eYMN5joCoU",
         "published_at": "2026-12-22T17:00:28Z",
         "channel_title": "Backfire Toons",
         "search_query": "history facts",
         "duration_seconds": 80,
-        "subscriber_count": 1300,
+        "subscriber_count": 1320,
         "channel_id": "UCcGL-WBawyJcW6SSY_EerOw"
+      }
+    },
+    {
+      "topic": "Duniya Ka Sabse Unluckiest Bear! Joey Ki Ajeeb Kahani",
+      "source": "youtube_outliers",
+      "is_fact": true,
+      "lane": "science_nature",
+      "hook": "bold_claim",
+      "score": 0.9411,
+      "context": [
+        "viral Short now: 549,994 views in 66h, 91x its channel's subscribers"
+      ],
+      "source_url": "https://www.youtube.com/watch?v=KY33xtLmEMY",
+      "video_id": "KY33xtLmEMY",
+      "published_at": "2026-12-22T09:45:11Z",
+      "channel_title": "FactWhirl",
+      "evidence": {
+        "views": 549994,
+        "hours": 65.7,
+        "vph": 8373,
+        "breakout": 91.4,
+        "video_id": "KY33xtLmEMY",
+        "video_url": "https://www.youtube.com/watch?v=KY33xtLmEMY",
+        "published_at": "2026-12-22T09:45:11Z",
+        "channel_title": "FactWhirl",
+        "search_query": "animal facts",
+        "duration_seconds": 57,
+        "subscriber_count": 6020,
+        "channel_id": "UC_gjTv7ylu8ez8fF3q7UuMA"
+      }
+    },
+    {
+      "topic": "Papa Ne Chhoda, Phir Bhi Cycle Kyun Nahi Giri?",
+      "source": "youtube_outliers",
+      "is_fact": true,
+      "lane": "science_nature",
+      "hook": "question",
+      "score": 0.9387,
+      "context": [
+        "viral Short now: 207,604 views in 42h, 824x its channel's subscribers"
+      ],
+      "source_url": "https://www.youtube.com/watch?v=q3xiXVnv6RI",
+      "video_id": "q3xiXVnv6RI",
+      "published_at": "2026-12-23T09:38:20Z",
+      "channel_title": "Thinking Factor",
+      "evidence": {
+        "views": 207604,
+        "hours": 41.8,
+        "vph": 4966,
+        "breakout": 823.8,
+        "video_id": "q3xiXVnv6RI",
+        "video_url": "https://www.youtube.com/watch?v=q3xiXVnv6RI",
+        "published_at": "2026-12-23T09:38:20Z",
+        "channel_title": "Thinking Factor",
+        "search_query": "science facts",
+        "duration_seconds": 57,
+        "subscriber_count": 252,
+        "channel_id": "UCXgQgJXAT8ky4PH3X-i0iCA"
+      }
+    },
+    {
+      "topic": "Don't Miss the Last Supermoon of 2026!",
+      "source": "youtube_outliers",
+      "is_fact": true,
+      "lane": "science_nature",
+      "hook": "bold_claim",
+      "score": 0.9362,
+      "context": [
+        "viral Short now: 1,313,455 views in 63h, 15x its channel's subscribers"
+      ],
+      "source_url": "https://www.youtube.com/watch?v=4QER1mvmixs",
+      "video_id": "4QER1mvmixs",
+      "published_at": "2026-12-22T12:00:34Z",
+      "channel_title": "VOICEKABI",
+      "evidence": {
+        "views": 1313455,
+        "hours": 63.4,
+        "vph": 20707,
+        "breakout": 15.2,
+        "video_id": "4QER1mvmixs",
+        "video_url": "https://www.youtube.com/watch?v=4QER1mvmixs",
+        "published_at": "2026-12-22T12:00:34Z",
+        "channel_title": "VOICEKABI",
+        "search_query": "science facts",
+        "duration_seconds": 32,
+        "subscriber_count": 86400,
+        "channel_id": "UCslSbAwYmR6y_R_Kp_1YRYA"
+      }
+    },
+    {
+      "topic": "He Went to Check an Antenna and Found 30 Men in the Ocean",
+      "source": "youtube_outliers",
+      "is_fact": true,
+      "lane": "history_mystery",
+      "hook": "bold_claim",
+      "score": 0.9338,
+      "context": [
+        "viral Short now: 224,100 views in 54h, 740x its channel's subscribers"
+      ],
+      "source_url": "https://www.youtube.com/watch?v=Hz7TgY7o_bY",
+      "video_id": "Hz7TgY7o_bY",
+      "published_at": "2026-12-22T21:53:33Z",
+      "channel_title": "American Warships",
+      "evidence": {
+        "views": 224100,
+        "hours": 53.5,
+        "vph": 4185,
+        "breakout": 739.6,
+        "video_id": "Hz7TgY7o_bY",
+        "video_url": "https://www.youtube.com/watch?v=Hz7TgY7o_bY",
+        "published_at": "2026-12-22T21:53:33Z",
+        "channel_title": "American Warships",
+        "search_query": "history facts",
+        "duration_seconds": 57,
+        "subscriber_count": 303,
+        "channel_id": "UC6GdIlhx7M32V9dxxgfLLpg"
       }
     },
     {
@@ -848,85 +819,27 @@
       "is_fact": true,
       "lane": "science_nature",
       "hook": "number_first",
-      "score": 0.9284,
+      "score": 0.9313,
       "context": [
-        "viral Short now: 224,488 views in 51h, 445x its channel's subscribers"
+        "viral Short now: 225,657 views in 61h, 446x its channel's subscribers"
       ],
       "source_url": "https://www.youtube.com/watch?v=36_mz78lA64",
       "video_id": "36_mz78lA64",
       "published_at": "2026-12-22T14:40:59Z",
       "channel_title": "RAAZ ORBIT",
       "evidence": {
-        "views": 224488,
-        "hours": 50.7,
-        "vph": 4431,
-        "breakout": 445.4,
+        "views": 225657,
+        "hours": 60.8,
+        "vph": 3714,
+        "breakout": 446.0,
         "video_id": "36_mz78lA64",
         "video_url": "https://www.youtube.com/watch?v=36_mz78lA64",
         "published_at": "2026-12-22T14:40:59Z",
         "channel_title": "RAAZ ORBIT",
         "search_query": "space facts",
         "duration_seconds": 22,
-        "subscriber_count": 504,
+        "subscriber_count": 506,
         "channel_id": "UCU3tQg2-0OgBOqu5MYI3fLQ"
-      }
-    },
-    {
-      "topic": "Get the SpongeBob reference ?!",
-      "source": "youtube_outliers",
-      "is_fact": true,
-      "lane": "science_nature",
-      "hook": "question",
-      "score": 0.926,
-      "context": [
-        "viral Short now: 854,040 views in 21h, 4x its channel's subscribers"
-      ],
-      "source_url": "https://www.youtube.com/watch?v=yZ8s9bVcWtI",
-      "video_id": "yZ8s9bVcWtI",
-      "published_at": "2026-12-23T20:30:17Z",
-      "channel_title": "Mr. Smirk 😏",
-      "evidence": {
-        "views": 854040,
-        "hours": 20.8,
-        "vph": 40968,
-        "breakout": 4.1,
-        "video_id": "yZ8s9bVcWtI",
-        "video_url": "https://www.youtube.com/watch?v=yZ8s9bVcWtI",
-        "published_at": "2026-12-23T20:30:17Z",
-        "channel_title": "Mr. Smirk 😏",
-        "search_query": "science facts",
-        "duration_seconds": 62,
-        "subscriber_count": 208000,
-        "channel_id": "UC-zCk8OdhjbeyS1DWdvqplQ"
-      }
-    },
-    {
-      "topic": "What Happens If You Stop Eating Food for 1 Year? 382 Days Without Food!",
-      "source": "youtube_outliers",
-      "is_fact": true,
-      "lane": "science_nature",
-      "hook": "question",
-      "score": 0.9235,
-      "context": [
-        "viral Short now: 316,006 views in 60h, 150x its channel's subscribers"
-      ],
-      "source_url": "https://www.youtube.com/watch?v=C0Ig5WLYpd0",
-      "video_id": "C0Ig5WLYpd0",
-      "published_at": "2026-12-22T05:42:36Z",
-      "channel_title": "Karan Parmar",
-      "evidence": {
-        "views": 316006,
-        "hours": 59.6,
-        "vph": 5298,
-        "breakout": 149.8,
-        "video_id": "C0Ig5WLYpd0",
-        "video_url": "https://www.youtube.com/watch?v=C0Ig5WLYpd0",
-        "published_at": "2026-12-22T05:42:36Z",
-        "channel_title": "Karan Parmar",
-        "search_query": "science facts",
-        "duration_seconds": 50,
-        "subscriber_count": 2110,
-        "channel_id": "UCMKU3gMATRYp5vnIkmImpJA"
       }
     },
     {
@@ -935,56 +848,172 @@
       "is_fact": true,
       "lane": "science_nature",
       "hook": "bold_claim",
-      "score": 0.921,
+      "score": 0.9289,
       "context": [
-        "viral Short now: 480,316 views in 14h, 4x its channel's subscribers"
+        "viral Short now: 713,054 views in 24h, 6x its channel's subscribers"
       ],
       "source_url": "https://www.youtube.com/watch?v=xPGNH5wXWCs",
       "video_id": "xPGNH5wXWCs",
       "published_at": "2026-12-24T03:08:02Z",
       "channel_title": "Hampi Dampi Vlog",
       "evidence": {
-        "views": 480316,
-        "hours": 14.2,
-        "vph": 33783,
-        "breakout": 4.1,
+        "views": 713054,
+        "hours": 24.3,
+        "vph": 29336,
+        "breakout": 6.0,
         "video_id": "xPGNH5wXWCs",
         "video_url": "https://www.youtube.com/watch?v=xPGNH5wXWCs",
         "published_at": "2026-12-24T03:08:02Z",
         "channel_title": "Hampi Dampi Vlog",
         "search_query": "ocean facts",
         "duration_seconds": 128,
-        "subscriber_count": 117000,
+        "subscriber_count": 118000,
         "channel_id": "UC3uiH149Ui_Oafv-RSz5FAA"
       }
     },
     {
-      "topic": "INDIA BEATS THE WORLD!",
+      "topic": "Credit Razor Le Gaya!",
       "source": "youtube_outliers",
       "is_fact": true,
       "lane": "science_nature",
       "hook": "bold_claim",
-      "score": 0.9185,
+      "score": 0.9264,
       "context": [
-        "viral Short now: 336,469 views in 63h, 109x its channel's subscribers"
+        "viral Short now: 180,100 views in 44h, 1429x its channel's subscribers"
       ],
-      "source_url": "https://www.youtube.com/watch?v=Jx68KzPL47o",
-      "video_id": "Jx68KzPL47o",
-      "published_at": "2026-12-22T02:30:10Z",
-      "channel_title": "SRK Saurabh",
+      "source_url": "https://www.youtube.com/watch?v=nulEqO2TqmE",
+      "video_id": "nulEqO2TqmE",
+      "published_at": "2026-12-23T07:31:09Z",
+      "channel_title": "Quriosa",
       "evidence": {
-        "views": 336469,
-        "hours": 62.8,
-        "vph": 5354,
-        "breakout": 108.9,
-        "video_id": "Jx68KzPL47o",
-        "video_url": "https://www.youtube.com/watch?v=Jx68KzPL47o",
-        "published_at": "2026-12-22T02:30:10Z",
-        "channel_title": "SRK Saurabh",
+        "views": 180100,
+        "hours": 43.9,
+        "vph": 4101,
+        "breakout": 1429.4,
+        "video_id": "nulEqO2TqmE",
+        "video_url": "https://www.youtube.com/watch?v=nulEqO2TqmE",
+        "published_at": "2026-12-23T07:31:09Z",
+        "channel_title": "Quriosa",
         "search_query": "science facts",
-        "duration_seconds": 44,
-        "subscriber_count": 3090,
-        "channel_id": "UC3WwBc-_dxR3Cb8lgtwEf6A"
+        "duration_seconds": 36,
+        "subscriber_count": 126,
+        "channel_id": "UCUqBiQvxGVZ0S8jFPfWpbTQ"
+      }
+    },
+    {
+      "topic": "How Long Can Animals Survive Without Food?",
+      "source": "youtube_outliers",
+      "is_fact": true,
+      "lane": "science_nature",
+      "hook": "question",
+      "score": 0.924,
+      "context": [
+        "viral Short now: 632,542 views in 49h, 25x its channel's subscribers"
+      ],
+      "source_url": "https://www.youtube.com/watch?v=NwTAQm1u0Zk",
+      "video_id": "NwTAQm1u0Zk",
+      "published_at": "2026-12-23T02:49:41Z",
+      "channel_title": "Sumanjit react",
+      "evidence": {
+        "views": 632542,
+        "hours": 48.6,
+        "vph": 13012,
+        "breakout": 24.9,
+        "video_id": "NwTAQm1u0Zk",
+        "video_url": "https://www.youtube.com/watch?v=NwTAQm1u0Zk",
+        "published_at": "2026-12-23T02:49:41Z",
+        "channel_title": "Sumanjit react",
+        "search_query": "animal facts",
+        "duration_seconds": 71,
+        "subscriber_count": 25400,
+        "channel_id": "UC44eU0YjedWYge0bB6apjVA"
+      }
+    },
+    {
+      "topic": "Get the SpongeBob reference ?!",
+      "source": "youtube_outliers",
+      "is_fact": true,
+      "lane": "science_nature",
+      "hook": "question",
+      "score": 0.9215,
+      "context": [
+        "viral Short now: 953,094 views in 31h, 5x its channel's subscribers"
+      ],
+      "source_url": "https://www.youtube.com/watch?v=yZ8s9bVcWtI",
+      "video_id": "yZ8s9bVcWtI",
+      "published_at": "2026-12-23T20:30:17Z",
+      "channel_title": "Mr. Smirk 😏",
+      "evidence": {
+        "views": 953094,
+        "hours": 30.9,
+        "vph": 30809,
+        "breakout": 4.5,
+        "video_id": "yZ8s9bVcWtI",
+        "video_url": "https://www.youtube.com/watch?v=yZ8s9bVcWtI",
+        "published_at": "2026-12-23T20:30:17Z",
+        "channel_title": "Mr. Smirk 😏",
+        "search_query": "science facts",
+        "duration_seconds": 62,
+        "subscriber_count": 210000,
+        "channel_id": "UC-zCk8OdhjbeyS1DWdvqplQ"
+      }
+    },
+    {
+      "topic": "Best Christmas Moon Ever",
+      "source": "youtube_outliers",
+      "is_fact": true,
+      "lane": "science_nature",
+      "hook": "bold_claim",
+      "score": 0.9191,
+      "context": [
+        "viral Short now: 135,094 views in 32h, 138x its channel's subscribers"
+      ],
+      "source_url": "https://www.youtube.com/watch?v=5JaFI1ud6ZA",
+      "video_id": "5JaFI1ud6ZA",
+      "published_at": "2026-12-23T19:00:09Z",
+      "channel_title": "Pradology",
+      "evidence": {
+        "views": 135094,
+        "hours": 32.4,
+        "vph": 4165,
+        "breakout": 137.6,
+        "video_id": "5JaFI1ud6ZA",
+        "video_url": "https://www.youtube.com/watch?v=5JaFI1ud6ZA",
+        "published_at": "2026-12-23T19:00:09Z",
+        "channel_title": "Pradology",
+        "search_query": "space facts",
+        "duration_seconds": 25,
+        "subscriber_count": 982,
+        "channel_id": "UCHU4Nz3lkjJ69YEjQoGyx_Q"
+      }
+    },
+    {
+      "topic": "Why Are Restaurant Ice Cubes Crystal Clear?",
+      "source": "youtube_outliers",
+      "is_fact": true,
+      "lane": "science_nature",
+      "hook": "question",
+      "score": 0.9166,
+      "context": [
+        "viral Short now: 805,635 views in 37h, 5x its channel's subscribers"
+      ],
+      "source_url": "https://www.youtube.com/watch?v=bGfXien2Tgc",
+      "video_id": "bGfXien2Tgc",
+      "published_at": "2026-12-23T14:34:01Z",
+      "channel_title": "Unseen Web",
+      "evidence": {
+        "views": 805635,
+        "hours": 36.9,
+        "vph": 21849,
+        "breakout": 5.4,
+        "video_id": "bGfXien2Tgc",
+        "video_url": "https://www.youtube.com/watch?v=bGfXien2Tgc",
+        "published_at": "2026-12-23T14:34:01Z",
+        "channel_title": "Unseen Web",
+        "search_query": "science facts",
+        "duration_seconds": 46,
+        "subscriber_count": 148000,
+        "channel_id": "UCJQA23OBqeGSLLVKru55gtQ"
       }
     },
     {
@@ -993,18 +1022,18 @@
       "is_fact": true,
       "lane": "science_nature",
       "hook": "bold_claim",
-      "score": 0.9161,
+      "score": 0.9142,
       "context": [
-        "viral Short now: 1,519,160 views in 25h, 1x its channel's subscribers"
+        "viral Short now: 1,654,227 views in 35h, 1x its channel's subscribers"
       ],
       "source_url": "https://www.youtube.com/watch?v=3gGX1y0cJjM",
       "video_id": "3gGX1y0cJjM",
       "published_at": "2026-12-23T16:37:09Z",
       "channel_title": "GYRUS SULCUS",
       "evidence": {
-        "views": 1519160,
-        "hours": 24.7,
-        "vph": 61424,
+        "views": 1654227,
+        "hours": 34.8,
+        "vph": 47506,
         "breakout": 0.5,
         "video_id": "3gGX1y0cJjM",
         "video_url": "https://www.youtube.com/watch?v=3gGX1y0cJjM",
@@ -1017,32 +1046,61 @@
       }
     },
     {
-      "topic": "What If You Drained the Atlantic Ocean and Drove to London?",
+      "topic": "DON'T MISS DECEMBER 27! A Rare Cosmic Gathering Won't Return Until 2062!",
       "source": "youtube_outliers",
       "is_fact": true,
       "lane": "science_nature",
-      "hook": "question",
-      "score": 0.9136,
+      "hook": "bold_claim",
+      "score": 0.9117,
       "context": [
-        "viral Short now: 209,703 views in 71h, 1719x its channel's subscribers"
+        "viral Short now: 134,985 views in 35h, 97x its channel's subscribers"
       ],
-      "source_url": "https://www.youtube.com/watch?v=4RuTkdiqLWw",
-      "video_id": "4RuTkdiqLWw",
-      "published_at": "2026-12-21T18:00:27Z",
-      "channel_title": "Gary",
+      "source_url": "https://www.youtube.com/watch?v=pfEOVa_6SzU",
+      "video_id": "pfEOVa_6SzU",
+      "published_at": "2026-12-23T16:30:38Z",
+      "channel_title": "MysteryNova",
       "evidence": {
-        "views": 209703,
-        "hours": 71.3,
-        "vph": 2939,
-        "breakout": 1718.9,
-        "video_id": "4RuTkdiqLWw",
-        "video_url": "https://www.youtube.com/watch?v=4RuTkdiqLWw",
-        "published_at": "2026-12-21T18:00:27Z",
-        "channel_title": "Gary",
-        "search_query": "ocean facts",
-        "duration_seconds": 55,
-        "subscriber_count": 122,
-        "channel_id": "UCtdIYpPTih0KSl5j7Pdyxqw"
+        "views": 134985,
+        "hours": 34.9,
+        "vph": 3864,
+        "breakout": 97.1,
+        "video_id": "pfEOVa_6SzU",
+        "video_url": "https://www.youtube.com/watch?v=pfEOVa_6SzU",
+        "published_at": "2026-12-23T16:30:38Z",
+        "channel_title": "MysteryNova",
+        "search_query": "space facts",
+        "duration_seconds": 53,
+        "subscriber_count": 1390,
+        "channel_id": "UCZeUPR7Der_gsQ5R2dV40vg"
+      }
+    },
+    {
+      "topic": "EV Battery म भरत क कमल!",
+      "source": "youtube_outliers",
+      "is_fact": true,
+      "lane": "science_nature",
+      "hook": "bold_claim",
+      "score": 0.9093,
+      "context": [
+        "viral Short now: 767,747 views in 37h, 5x its channel's subscribers"
+      ],
+      "source_url": "https://www.youtube.com/watch?v=6H9HK7lnf2Y",
+      "video_id": "6H9HK7lnf2Y",
+      "published_at": "2026-12-23T13:57:33Z",
+      "channel_title": "Self Study Wala",
+      "evidence": {
+        "views": 767747,
+        "hours": 37.5,
+        "vph": 20483,
+        "breakout": 4.5,
+        "video_id": "6H9HK7lnf2Y",
+        "video_url": "https://www.youtube.com/watch?v=6H9HK7lnf2Y",
+        "published_at": "2026-12-23T13:57:33Z",
+        "channel_title": "Self Study Wala",
+        "search_query": "science facts",
+        "duration_seconds": 178,
+        "subscriber_count": 170000,
+        "channel_id": "UCXcONKj98VS8mYa8HyCIyDg"
       }
     },
     {
@@ -1051,114 +1109,56 @@
       "is_fact": true,
       "lane": "science_nature",
       "hook": "bold_claim",
-      "score": 0.9112,
+      "score": 0.9068,
       "context": [
-        "viral Short now: 173,149 views in 60h, 794x its channel's subscribers"
+        "viral Short now: 174,679 views in 70h, 798x its channel's subscribers"
       ],
       "source_url": "https://www.youtube.com/watch?v=mN3KfFrE2Hc",
       "video_id": "mN3KfFrE2Hc",
       "published_at": "2026-12-22T05:30:03Z",
       "channel_title": "The Deepak Dialogue",
       "evidence": {
-        "views": 173149,
-        "hours": 59.9,
-        "vph": 2893,
-        "breakout": 794.3,
+        "views": 174679,
+        "hours": 69.9,
+        "vph": 2498,
+        "breakout": 797.6,
         "video_id": "mN3KfFrE2Hc",
         "video_url": "https://www.youtube.com/watch?v=mN3KfFrE2Hc",
         "published_at": "2026-12-22T05:30:03Z",
         "channel_title": "The Deepak Dialogue",
         "search_query": "space facts",
         "duration_seconds": 63,
-        "subscriber_count": 218,
+        "subscriber_count": 219,
         "channel_id": "UCLOv_QpEKa0-eNJLxGgPbKw"
       }
     },
     {
-      "topic": "DO YOU KNOW WHY WE CELEBRATE CHRISTMAS ?",
+      "topic": "History of 4 Buddhist Councils The Untold Story of Buddhism",
       "source": "youtube_outliers",
       "is_fact": true,
       "lane": "history_mystery",
-      "hook": "question",
-      "score": 0.9087,
-      "context": [
-        "viral Short now: 193,835 views in 28h, 37x its channel's subscribers"
-      ],
-      "source_url": "https://www.youtube.com/watch?v=4e-8nMvcjck",
-      "video_id": "4e-8nMvcjck",
-      "published_at": "2026-12-23T13:11:21Z",
-      "channel_title": "Late Matcha Studios",
-      "evidence": {
-        "views": 193835,
-        "hours": 28.2,
-        "vph": 6883,
-        "breakout": 36.9,
-        "video_id": "4e-8nMvcjck",
-        "video_url": "https://www.youtube.com/watch?v=4e-8nMvcjck",
-        "published_at": "2026-12-23T13:11:21Z",
-        "channel_title": "Late Matcha Studios",
-        "search_query": "did you know history",
-        "duration_seconds": 174,
-        "subscriber_count": 5250,
-        "channel_id": "UCtt__U912FNewGHtmkRGhOA"
-      }
-    },
-    {
-      "topic": "The Ocean Is Way Deeper Than You Think",
-      "source": "youtube_outliers",
-      "is_fact": true,
-      "lane": "science_nature",
-      "hook": "you_statement",
-      "score": 0.9062,
-      "context": [
-        "viral Short now: 242,660 views in 53h, 69x its channel's subscribers"
-      ],
-      "source_url": "https://www.youtube.com/watch?v=CnKQzqzEi4w",
-      "video_id": "CnKQzqzEi4w",
-      "published_at": "2026-12-22T12:30:37Z",
-      "channel_title": "Kronical",
-      "evidence": {
-        "views": 242660,
-        "hours": 52.8,
-        "vph": 4592,
-        "breakout": 68.5,
-        "video_id": "CnKQzqzEi4w",
-        "video_url": "https://www.youtube.com/watch?v=CnKQzqzEi4w",
-        "published_at": "2026-12-22T12:30:37Z",
-        "channel_title": "Kronical",
-        "search_query": "ocean facts",
-        "duration_seconds": 54,
-        "subscriber_count": 3540,
-        "channel_id": "UCUSfOdqgcpPlQlZcVp6ux2Q"
-      }
-    },
-    {
-      "topic": "Dropping a Coin Down the Deepest Hole on Earth (Real Time)",
-      "source": "youtube_outliers",
-      "is_fact": true,
-      "lane": "science_nature",
       "hook": "bold_claim",
-      "score": 0.9037,
+      "score": 0.9044,
       "context": [
-        "viral Short now: 144,915 views in 51h, 1306x its channel's subscribers"
+        "viral Short now: 129,826 views in 37h, 101x its channel's subscribers"
       ],
-      "source_url": "https://www.youtube.com/watch?v=0K7sEhInMB0",
-      "video_id": "0K7sEhInMB0",
-      "published_at": "2026-12-22T14:37:11Z",
-      "channel_title": "Khurafoon",
+      "source_url": "https://www.youtube.com/watch?v=PYLYj6QRc1c",
+      "video_id": "PYLYj6QRc1c",
+      "published_at": "2026-12-23T14:00:18Z",
+      "channel_title": "raushan yadav",
       "evidence": {
-        "views": 144915,
-        "hours": 50.7,
-        "vph": 2857,
-        "breakout": 1305.5,
-        "video_id": "0K7sEhInMB0",
-        "video_url": "https://www.youtube.com/watch?v=0K7sEhInMB0",
-        "published_at": "2026-12-22T14:37:11Z",
-        "channel_title": "Khurafoon",
-        "search_query": "science facts",
-        "duration_seconds": 66,
-        "subscriber_count": 111,
-        "channel_id": "UCniSTbLFHbei9WhPg4HiinA"
+        "views": 129826,
+        "hours": 37.4,
+        "vph": 3468,
+        "breakout": 100.6,
+        "video_id": "PYLYj6QRc1c",
+        "video_url": "https://www.youtube.com/watch?v=PYLYj6QRc1c",
+        "published_at": "2026-12-23T14:00:18Z",
+        "channel_title": "raushan yadav",
+        "search_query": "history facts",
+        "duration_seconds": 180,
+        "subscriber_count": 1290,
+        "channel_id": "UCftiwpCuWncgCQ-PS0kv98g"
       }
     }
   ]

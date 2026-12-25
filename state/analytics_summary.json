@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T23:48:06.842367+00:00",
+  "updated": "2026-12-25T03:26:17.824541+00:00",
   "videos_total": 46,
   "videos_7d": 0,
   "views_7d": 0,
@@ -46,7 +46,7 @@
         },
         {
           "arm": "culture",
-          "mean": 0.442,
+          "mean": 0.443,
           "n": 3
         }
       ]
@@ -281,19 +281,19 @@
       "title": "When the Catholic Church Banned Heliocentrism #shorts",
       "id": "vBTIN-iRO9k",
       "views": 1304,
-      "avg_view_pct": 68.15
+      "avg_view_pct": 56.8
     },
     {
       "title": "Surprising Facts About the Octopus #shorts",
       "id": "jnlRW0Ca1o8",
       "views": 1283,
-      "avg_view_pct": 34.3
+      "avg_view_pct": 34.19
     },
     {
       "title": "The Long Development of Ant-Man #shorts",
       "id": "tFm3Zuu2kGA",
       "views": 1204,
-      "avg_view_pct": 59.75
+      "avg_view_pct": 99.35
     },
     {
       "title": "How the Largest Animal Ever Eats Tiny Prey #shorts",
@@ -311,39 +311,39 @@
       "title": "The Surprising History of Barbie and Mattel #shorts",
       "id": "kM3myuf1c-Y",
       "views": 1188,
-      "avg_view_pct": 48.61
+      "avg_view_pct": 45.9
     }
   ],
   "rejected": [],
   "retention": {
-    "videos": 26,
+    "videos": 24,
     "where": "hook",
-    "verdict": "Largest relative watch-ratio drop: 20% of the opening level between 10% and 20% of runtime (opening). This is a ratio-curve change, not a percentage of viewers. Median average view percentage is 60% against the internal 70% target.",
+    "verdict": "Largest relative watch-ratio drop: 18% of the opening level between 10% and 20% of runtime (opening). This is a ratio-curve change, not a percentage of viewers. Median average view percentage is 61% against the internal 70% target.",
     "avg_curve": [
-      1.4235,
-      1.324,
-      1.0432,
-      0.8555,
-      0.736,
-      0.6647,
-      0.6028,
-      0.5621,
-      0.5256,
-      0.5004,
-      0.4442
+      1.4459,
+      1.3425,
+      1.0775,
+      0.8879,
+      0.7645,
+      0.6926,
+      0.6289,
+      0.5869,
+      0.5494,
+      0.5241,
+      0.4656
     ],
-    "median_avg_view_pct": 60.28,
+    "median_avg_view_pct": 60.98,
     "worst_drop": {
-      "size_of_opening_ratio": 0.1972,
+      "size_of_opening_ratio": 0.1833,
       "from_pct": 10,
       "to_pct": 20
     }
   },
   "retention_curve_refresh": {
-    "attempted_videos": 37,
+    "attempted_videos": 0,
     "usable_reports_returned": 0,
     "reports_with_segment_metrics": 0,
-    "reports_without_usable_rows": 37,
+    "reports_without_usable_rows": 0,
     "note": "Current-pass query results only. Missing rows are not zeroes; this summary does not distinguish an empty report from a failed per-video query."
   },
   "retention_segments": {
@@ -470,48 +470,32 @@
     "n": 37,
     "gate_pct": 70.0,
     "metric": "average_view_percentage",
-    "passing": 10,
-    "pass_rate": 0.27,
-    "median_avg_view_pct": 60.28,
+    "passing": 11,
+    "pass_rate": 0.297,
+    "median_avg_view_pct": 56.8,
     "learning_qualified": {
       "minimum_sample_views": 50,
       "sample_basis": "engaged_views_90d; public views are used only when engaged views are unavailable",
-      "n": 29,
-      "passing": 8,
-      "pass_rate": 0.276,
-      "median_avg_view_pct": 60.28
+      "n": 27,
+      "passing": 9,
+      "pass_rate": 0.333,
+      "median_avg_view_pct": 60.98
     },
-    "provisional_n": 8,
-    "provisional_below_target": 6,
-    "verdict": "10/37 measured videos clear the internal 70% average-view target (median 60%). This is average watch percentage, not the share of viewers who reached the end. 29/37 meet the configured ≥50-view learning sample; 8 low- or unknown-sample reading(s) are provisional."
+    "provisional_n": 10,
+    "provisional_below_target": 8,
+    "verdict": "11/37 measured videos clear the internal 70% average-view target (median 57%). This is average watch percentage, not the share of viewers who reached the end. 27/37 meet the configured ≥50-view learning sample; 10 low- or unknown-sample reading(s) are provisional."
   },
   "average_view_watchlist": {
     "gate_pct": 70.0,
     "minimum_sample_views": 50,
     "evaluated": 37,
-    "below_target": 27,
-    "qualified_evaluated": 29,
-    "qualified_below_target": 21,
-    "provisional_evaluated": 8,
-    "provisional_below_target": 6,
+    "below_target": 26,
+    "qualified_evaluated": 27,
+    "qualified_below_target": 18,
+    "provisional_evaluated": 10,
+    "provisional_below_target": 8,
     "shown": 10,
     "videos": [
-      {
-        "id": "oTgoKlCkGE0",
-        "title": "How Your Liver Rebuilds Itself #shorts",
-        "topic": "Why is the liver so weirdly regenerative?",
-        "created_at": "2026-09-25T17:00:40.966352+00:00",
-        "category": "science",
-        "format": "backstory",
-        "hook_style": "bold_claim",
-        "duration_seconds": 45.6,
-        "avg_view_pct": 29.78,
-        "views": 1129,
-        "engaged_views_90d": 449,
-        "sample_size": 449,
-        "sample_basis": "engaged_views_90d",
-        "sample_qualified": true
-      },
       {
         "id": "jnlRW0Ca1o8",
         "title": "Surprising Facts About the Octopus #shorts",
@@ -521,10 +505,10 @@
         "format": "by_the_numbers",
         "hook_style": "you_statement",
         "duration_seconds": 30.6,
-        "avg_view_pct": 34.3,
+        "avg_view_pct": 34.19,
         "views": 1283,
-        "engaged_views_90d": 95,
-        "sample_size": 95,
+        "engaged_views_90d": 90,
+        "sample_size": 90,
         "sample_basis": "engaged_views_90d",
         "sample_qualified": true
       },
@@ -553,10 +537,26 @@
         "format": "myth_vs_fact",
         "hook_style": "question",
         "duration_seconds": 31.8,
-        "avg_view_pct": 41.41,
+        "avg_view_pct": 40.59,
         "views": 1161,
-        "engaged_views_90d": 382,
-        "sample_size": 382,
+        "engaged_views_90d": 203,
+        "sample_size": 203,
+        "sample_basis": "engaged_views_90d",
+        "sample_qualified": true
+      },
+      {
+        "id": "laRBRQqcE0E",
+        "title": "Why speaking another language changes you #shorts",
+        "topic": "studies show bilingual people often display different personality traits depending on the language they are speaking, scoring higher in traits like extraversion or agreeableness in one language over another.",
+        "created_at": "2026-09-26T14:37:01.717296+00:00",
+        "category": "science",
+        "format": "timeline",
+        "hook_style": "question",
+        "duration_seconds": 36.5,
+        "avg_view_pct": 43.05,
+        "views": 622,
+        "engaged_views_90d": 135,
+        "sample_size": 135,
         "sample_basis": "engaged_views_90d",
         "sample_qualified": true
       },
@@ -650,7 +650,7 @@
         "hook_style": "you_statement",
         "duration_seconds": 29.0,
         "avg_view_pct": 53.89,
-        "views": 1039,
+        "views": 1040,
         "engaged_views_90d": 436,
         "sample_size": 436,
         "sample_basis": "engaged_views_90d",
@@ -660,8 +660,8 @@
   },
   "subscribers": {
     "net_90d": 22,
-    "views_90d": 7982,
-    "per_1k_views": 2.76,
+    "views_90d": 7500,
+    "per_1k_views": 2.93,
     "videos": 30,
     "denominator_basis": "engaged_views",
     "videos_with_engaged_views": 30,
@@ -671,13 +671,13 @@
   },
   "shorts_monetization": {
     "metric": "engaged_views",
-    "engaged_views_90d": 9431,
+    "engaged_views_90d": 7894,
     "expanded_ypp_threshold": 3000000,
     "current_full_ypp_threshold": 10000000,
     "feb_2027_full_ypp_threshold": 20000000,
-    "expanded_threshold_progress": 0.003144,
-    "current_full_threshold_progress": 0.000943,
-    "feb_2027_full_threshold_progress": 0.000472,
+    "expanded_threshold_progress": 0.002631,
+    "current_full_threshold_progress": 0.000789,
+    "feb_2027_full_threshold_progress": 0.000395,
     "public_videos": 37,
     "videos_with_metric": 37,
     "coverage": 1.0,
