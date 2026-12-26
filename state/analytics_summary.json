@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T03:23:44.733023+00:00",
+  "updated": "2026-12-26T05:42:03.087737+00:00",
   "videos_total": 46,
   "videos_7d": 0,
   "views_7d": 0,
@@ -221,7 +221,7 @@
       "arms": [
         {
           "arm": "poll",
-          "mean": 0.512,
+          "mean": 0.511,
           "n": 4
         },
         {
@@ -340,10 +340,10 @@
     }
   },
   "retention_curve_refresh": {
-    "attempted_videos": 0,
+    "attempted_videos": 37,
     "usable_reports_returned": 0,
     "reports_with_segment_metrics": 0,
-    "reports_without_usable_rows": 0,
+    "reports_without_usable_rows": 37,
     "note": "Current-pass query results only. Missing rows are not zeroes; this summary does not distinguish an empty report from a failed per-video query."
   },
   "retention_segments": {
