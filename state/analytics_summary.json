@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T17:16:54.334495+00:00",
+  "updated": "2026-12-25T23:35:08.010756+00:00",
   "videos_total": 46,
   "videos_7d": 0,
   "views_7d": 0,
@@ -21,7 +21,7 @@
         },
         {
           "arm": "animals",
-          "mean": 0.493,
+          "mean": 0.494,
           "n": 2
         },
         {
@@ -281,7 +281,7 @@
       "title": "When the Catholic Church Banned Heliocentrism #shorts",
       "id": "vBTIN-iRO9k",
       "views": 1305,
-      "avg_view_pct": 56.8
+      "avg_view_pct": 57.57
     },
     {
       "title": "Surprising Facts About the Octopus #shorts",
@@ -340,10 +340,10 @@
     }
   },
   "retention_curve_refresh": {
-    "attempted_videos": 37,
+    "attempted_videos": 0,
     "usable_reports_returned": 0,
     "reports_with_segment_metrics": 0,
-    "reports_without_usable_rows": 37,
+    "reports_without_usable_rows": 0,
     "note": "Current-pass query results only. Missing rows are not zeroes; this summary does not distinguish an empty report from a failed per-video query."
   },
   "retention_segments": {
@@ -472,7 +472,7 @@
     "metric": "average_view_percentage",
     "passing": 11,
     "pass_rate": 0.297,
-    "median_avg_view_pct": 56.8,
+    "median_avg_view_pct": 57.57,
     "learning_qualified": {
       "minimum_sample_views": 50,
       "sample_basis": "engaged_views_90d; public views are used only when engaged views are unavailable",
@@ -483,7 +483,7 @@
     },
     "provisional_n": 10,
     "provisional_below_target": 8,
-    "verdict": "11/37 measured videos clear the internal 70% average-view target (median 57%). This is average watch percentage, not the share of viewers who reached the end. 27/37 meet the configured ≥50-view learning sample; 10 low- or unknown-sample reading(s) are provisional."
+    "verdict": "11/37 measured videos clear the internal 70% average-view target (median 58%). This is average watch percentage, not the share of viewers who reached the end. 27/37 meet the configured ≥50-view learning sample; 10 low- or unknown-sample reading(s) are provisional."
   },
   "average_view_watchlist": {
     "gate_pct": 70.0,
@@ -671,12 +671,12 @@
   },
   "shorts_monetization": {
     "metric": "engaged_views",
-    "engaged_views_90d": 7894,
+    "engaged_views_90d": 7895,
     "expanded_ypp_threshold": 3000000,
     "current_full_ypp_threshold": 10000000,
     "feb_2027_full_ypp_threshold": 20000000,
-    "expanded_threshold_progress": 0.002631,
-    "current_full_threshold_progress": 0.000789,
+    "expanded_threshold_progress": 0.002632,
+    "current_full_threshold_progress": 0.00079,
     "feb_2027_full_threshold_progress": 0.000395,
     "public_videos": 37,
     "videos_with_metric": 37,

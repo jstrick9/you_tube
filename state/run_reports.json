@@ -1,33 +1,6 @@
 [
   {
     "schema_version": 1,
-    "run_id": "50343526405",
-    "workflow_run_id": "50343526405",
-    "workflow_run_attempt": "1",
-    "started_at": "2026-12-18T16:56:00.350697+00:00",
-    "finished_at": "2026-12-18T16:56:00.350697+00:00",
-    "duration_seconds": 0,
-    "mode": "workflow_fallback",
-    "top_up": true,
-    "target_count": 3,
-    "target_count_known": true,
-    "produced_count": 0,
-    "scheduled_count": 0,
-    "upload_failure_count": 0,
-    "outcome": "superseded",
-    "stage": "preflight",
-    "stage_entries": {
-      "preflight": 1
-    },
-    "retry_budgets": {},
-    "topic_attempts": [],
-    "failures": [],
-    "retry_events": [],
-    "provider_events": [],
-    "preflight_skip_reason": "delayed_schedule_superseded"
-  },
-  {
-    "schema_version": 1,
     "run_id": "20261218-230700-3490",
     "workflow_run_id": "50407196834",
     "workflow_run_attempt": "1",
@@ -4346,5 +4319,189 @@
     "retry_events": [],
     "provider_events": [],
     "preflight_skip_reason": "delayed_schedule_superseded"
+  },
+  {
+    "schema_version": 1,
+    "run_id": "20261225-233508-3356",
+    "workflow_run_id": "51864884205",
+    "workflow_run_attempt": "1",
+    "started_at": "2026-12-25T23:35:08.853766+00:00",
+    "finished_at": "2026-12-26T00:03:21.999917+00:00",
+    "duration_seconds": 1693.146,
+    "mode": "upload",
+    "target_count": 2,
+    "target_count_known": true,
+    "produced_count": 0,
+    "scheduled_count": 0,
+    "upload_failure_count": 0,
+    "outcome": "no_output",
+    "stage": "cleanup",
+    "stage_entries": {
+      "initialization": 1,
+      "trends": 1,
+      "topic_selection": 3,
+      "vision_preflight": 1,
+      "topic_production": 1,
+      "topic_validation": 3,
+      "script_research": 6,
+      "script_draft": 1,
+      "script_review": 1,
+      "tts": 1,
+      "visuals": 1,
+      "music": 1,
+      "render_qa": 3,
+      "upload": 1,
+      "cleanup": 1
+    },
+    "retry_budgets": {
+      "script_drafts": 4,
+      "visual_repairs": 2,
+      "selection_rounds": 3,
+      "topics_per_video": 6
+    },
+    "topic_attempts": [
+      {
+        "index": 1,
+        "topic": "December 23, 2026: 3 Rare Sky Events Tonight",
+        "topic_key": "december 23 2026 3 rare sky events tonight",
+        "outcome": "rejected",
+        "stage": "script_research",
+        "failure_category": "script_or_grounding_rejected"
+      },
+      {
+        "index": 1,
+        "topic": "How Are Railway Tracks Welded Without Joints?",
+        "topic_key": "how are railway tracks welded without joints",
+        "outcome": "rejected",
+        "stage": "render_qa",
+        "failure_category": "visual_repair_budget_exhausted"
+      },
+      {
+        "index": 1,
+        "topic": "Best Christmas Moon Ever",
+        "topic_key": "best christmas moon ever",
+        "outcome": "rejected",
+        "stage": "script_research",
+        "failure_category": "script_or_grounding_rejected"
+      }
+    ],
+    "failures": [
+      {
+        "at": "2026-12-25T23:35:37.509024+00:00",
+        "stage": "script_research",
+        "category": "source_subject_mismatch"
+      },
+      {
+        "at": "2026-12-25T23:35:37.509161+00:00",
+        "stage": "script_research",
+        "category": "script_or_grounding_rejected"
+      },
+      {
+        "at": "2026-12-26T00:03:01.934863+00:00",
+        "stage": "render_qa",
+        "category": "visual_repair_budget_exhausted",
+        "attempt": 3
+      },
+      {
+        "at": "2026-12-26T00:03:21.981915+00:00",
+        "stage": "script_research",
+        "category": "trend_angle_unsupported_by_source"
+      },
+      {
+        "at": "2026-12-26T00:03:21.982038+00:00",
+        "stage": "script_research",
+        "category": "script_or_grounding_rejected"
+      },
+      {
+        "at": "2026-12-26T00:03:21.982110+00:00",
+        "stage": "topic_selection",
+        "category": "selection_round_budget_exhausted"
+      },
+      {
+        "at": "2026-12-26T00:03:21.982144+00:00",
+        "stage": "topic_selection",
+        "category": "selection_round_budget_exhausted"
+      }
+    ],
+    "retry_events": [
+      {
+        "stage": "topic_selection",
+        "attempt": 1,
+        "limit": 3,
+        "action": "select_fresh_live_candidates"
+      },
+      {
+        "stage": "visual_repair",
+        "attempt": 1,
+        "limit": 3,
+        "action": "replace_rejected_shots_and_rerender"
+      },
+      {
+        "stage": "visual_repair",
+        "attempt": 2,
+        "limit": 3,
+        "action": "replace_rejected_shots_and_rerender"
+      },
+      {
+        "stage": "topic_selection",
+        "attempt": 2,
+        "limit": 3,
+        "action": "select_fresh_live_candidates"
+      }
+    ],
+    "provider_events": [
+      {
+        "provider": "groq",
+        "status_code": 429,
+        "action": "model_rate_limited",
+        "at": "2026-12-25T23:35:53.973715+00:00",
+        "retry_after_seconds": 12.0
+      },
+      {
+        "provider": "groq",
+        "status_code": 429,
+        "action": "model_rate_limited",
+        "at": "2026-12-25T23:36:00.126656+00:00",
+        "retry_after_seconds": 20.0
+      },
+      {
+        "provider": "groq",
+        "status_code": 429,
+        "action": "model_request_too_large",
+        "at": "2026-12-25T23:36:00.158299+00:00"
+      },
+      {
+        "provider": "gemini",
+        "status_code": 503,
+        "action": "transient_failure",
+        "at": "2026-12-25T23:38:53.050928+00:00"
+      },
+      {
+        "provider": "mistral",
+        "status_code": 429,
+        "action": "circuit_open",
+        "at": "2026-12-25T23:39:35.070528+00:00",
+        "cooldown_until": "2026-12-25T23:59:35.069938+00:00"
+      },
+      {
+        "provider": "gemini",
+        "status_code": 503,
+        "action": "transient_failure",
+        "at": "2026-12-25T23:51:29.889576+00:00"
+      },
+      {
+        "provider": "gemini",
+        "status_code": 503,
+        "action": "transient_failure",
+        "at": "2026-12-26T00:02:49.764621+00:00"
+      }
+    ],
+    "grounding_repairs": [],
+    "top_up": true,
+    "rate_limited_models": [
+      "groq:openai/gpt-oss-120b",
+      "groq:openai/gpt-oss-20b",
+      "mistral:mistral-small-latest"
+    ]
   }
 ]
