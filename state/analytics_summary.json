@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T16:29:59.276959+00:00",
+  "updated": "2026-12-26T23:01:49.472065+00:00",
   "videos_total": 46,
   "videos_7d": 0,
   "views_7d": 0,
@@ -11,7 +11,7 @@
       "arms": [
         {
           "arm": "space",
-          "mean": 0.515,
+          "mean": 0.514,
           "n": 1
         },
         {
@@ -46,7 +46,7 @@
         },
         {
           "arm": "culture",
-          "mean": 0.443,
+          "mean": 0.444,
           "n": 3
         }
       ]
@@ -72,7 +72,7 @@
         },
         {
           "arm": "would_you_survive",
-          "mean": 0.515,
+          "mean": 0.514,
           "n": 1
         },
         {
@@ -281,7 +281,7 @@
       "title": "When the Catholic Church Banned Heliocentrism #shorts",
       "id": "vBTIN-iRO9k",
       "views": 1305,
-      "avg_view_pct": 58.440000000000005
+      "avg_view_pct": 57.57
     },
     {
       "title": "Surprising Facts About the Octopus #shorts",
@@ -340,10 +340,10 @@
     }
   },
   "retention_curve_refresh": {
-    "attempted_videos": 0,
+    "attempted_videos": 37,
     "usable_reports_returned": 0,
     "reports_with_segment_metrics": 0,
-    "reports_without_usable_rows": 0,
+    "reports_without_usable_rows": 37,
     "note": "Current-pass query results only. Missing rows are not zeroes; this summary does not distinguish an empty report from a failed per-video query."
   },
   "retention_segments": {
@@ -472,7 +472,7 @@
     "metric": "average_view_percentage",
     "passing": 11,
     "pass_rate": 0.297,
-    "median_avg_view_pct": 58.44,
+    "median_avg_view_pct": 57.57,
     "learning_qualified": {
       "minimum_sample_views": 50,
       "sample_basis": "engaged_views_90d; public views are used only when engaged views are unavailable",
@@ -617,10 +617,10 @@
         "format": "sounds_fake",
         "hook_style": "you_statement",
         "duration_seconds": 29.0,
-        "avg_view_pct": 53.89,
+        "avg_view_pct": 53.77,
         "views": 1040,
-        "engaged_views_90d": 436,
-        "sample_size": 436,
+        "engaged_views_90d": 437,
+        "sample_size": 437,
         "sample_basis": "engaged_views_90d",
         "sample_qualified": true
       },
@@ -660,7 +660,7 @@
   },
   "subscribers": {
     "net_90d": 21,
-    "views_90d": 5515,
+    "views_90d": 5516,
     "per_1k_views": 3.81,
     "videos": 24,
     "denominator_basis": "engaged_views",
@@ -671,7 +671,7 @@
   },
   "shorts_monetization": {
     "metric": "engaged_views",
-    "engaged_views_90d": 7052,
+    "engaged_views_90d": 7054,
     "expanded_ypp_threshold": 3000000,
     "current_full_ypp_threshold": 10000000,
     "feb_2027_full_ypp_threshold": 20000000,
