@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T07:48:20.348208+00:00",
+  "updated": "2026-12-26T16:29:59.276959+00:00",
   "videos_total": 46,
   "videos_7d": 0,
   "views_7d": 0,
@@ -41,7 +41,7 @@
         },
         {
           "arm": "geography",
-          "mean": 0.456,
+          "mean": 0.457,
           "n": 2
         },
         {
@@ -62,7 +62,7 @@
         },
         {
           "arm": "guess_reveal",
-          "mean": 0.519,
+          "mean": 0.518,
           "n": 1
         },
         {
@@ -87,7 +87,7 @@
         },
         {
           "arm": "ranked_escalation",
-          "mean": 0.486,
+          "mean": 0.487,
           "n": 1
         },
         {
@@ -102,7 +102,7 @@
         },
         {
           "arm": "plot_twist",
-          "mean": 0.42,
+          "mean": 0.421,
           "n": 2
         }
       ]
@@ -246,7 +246,7 @@
         },
         {
           "arm": "challenge",
-          "mean": 0.421,
+          "mean": 0.422,
           "n": 2
         }
       ]
@@ -659,15 +659,15 @@
     ]
   },
   "subscribers": {
-    "net_90d": 22,
-    "views_90d": 6752,
-    "per_1k_views": 3.26,
-    "videos": 27,
+    "net_90d": 21,
+    "views_90d": 5515,
+    "per_1k_views": 3.81,
+    "videos": 24,
     "denominator_basis": "engaged_views",
-    "videos_with_engaged_views": 27,
+    "videos_with_engaged_views": 24,
     "complete_engaged_view_coverage": true,
-    "days_to_500": 2045.5,
-    "days_to_1000": 4090.9
+    "days_to_500": 2142.9,
+    "days_to_1000": 4285.7
   },
   "shorts_monetization": {
     "metric": "engaged_views",
