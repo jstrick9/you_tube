@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T23:35:08.010756+00:00",
+  "updated": "2026-12-26T03:23:44.733023+00:00",
   "videos_total": 46,
   "videos_7d": 0,
   "views_7d": 0,
@@ -281,19 +281,19 @@
       "title": "When the Catholic Church Banned Heliocentrism #shorts",
       "id": "vBTIN-iRO9k",
       "views": 1305,
-      "avg_view_pct": 57.57
+      "avg_view_pct": 58.440000000000005
     },
     {
       "title": "Surprising Facts About the Octopus #shorts",
       "id": "jnlRW0Ca1o8",
       "views": 1283,
-      "avg_view_pct": 34.19
+      "avg_view_pct": 23.79
     },
     {
       "title": "The Long Development of Ant-Man #shorts",
       "id": "tFm3Zuu2kGA",
       "views": 1204,
-      "avg_view_pct": 99.35
+      "avg_view_pct": 39.84
     },
     {
       "title": "How the Largest Animal Ever Eats Tiny Prey #shorts",
@@ -305,7 +305,7 @@
       "title": "Which Substance Has the Highest Melting Point? #shorts",
       "id": "4WkKoRw9r00",
       "views": 1195,
-      "avg_view_pct": 50.39
+      "avg_view_pct": 51.22
     },
     {
       "title": "The Surprising History of Barbie and Mattel #shorts",
@@ -316,25 +316,25 @@
   ],
   "rejected": [],
   "retention": {
-    "videos": 24,
+    "videos": 21,
     "where": "hook",
-    "verdict": "Largest relative watch-ratio drop: 18% of the opening level between 10% and 20% of runtime (opening). This is a ratio-curve change, not a percentage of viewers. Median average view percentage is 61% against the internal 70% target.",
+    "verdict": "Largest relative watch-ratio drop: 16% of the opening level between 10% and 20% of runtime (opening). This is a ratio-curve change, not a percentage of viewers. Median average view percentage is 62% against the internal 70% target.",
     "avg_curve": [
-      1.4459,
-      1.3425,
-      1.0775,
-      0.8879,
-      0.7645,
-      0.6926,
-      0.6289,
-      0.5869,
-      0.5494,
-      0.5241,
-      0.4656
+      1.4801,
+      1.3671,
+      1.1229,
+      0.9336,
+      0.8106,
+      0.7354,
+      0.6694,
+      0.6256,
+      0.5861,
+      0.5595,
+      0.5016
     ],
-    "median_avg_view_pct": 60.98,
+    "median_avg_view_pct": 62.27,
     "worst_drop": {
-      "size_of_opening_ratio": 0.1833,
+      "size_of_opening_ratio": 0.165,
       "from_pct": 10,
       "to_pct": 20
     }
@@ -472,46 +472,30 @@
     "metric": "average_view_percentage",
     "passing": 11,
     "pass_rate": 0.297,
-    "median_avg_view_pct": 57.57,
+    "median_avg_view_pct": 58.44,
     "learning_qualified": {
       "minimum_sample_views": 50,
       "sample_basis": "engaged_views_90d; public views are used only when engaged views are unavailable",
-      "n": 27,
-      "passing": 9,
+      "n": 24,
+      "passing": 8,
       "pass_rate": 0.333,
-      "median_avg_view_pct": 60.98
+      "median_avg_view_pct": 62.27
     },
-    "provisional_n": 10,
-    "provisional_below_target": 8,
-    "verdict": "11/37 measured videos clear the internal 70% average-view target (median 58%). This is average watch percentage, not the share of viewers who reached the end. 27/37 meet the configured ≥50-view learning sample; 10 low- or unknown-sample reading(s) are provisional."
+    "provisional_n": 13,
+    "provisional_below_target": 10,
+    "verdict": "11/37 measured videos clear the internal 70% average-view target (median 58%). This is average watch percentage, not the share of viewers who reached the end. 24/37 meet the configured ≥50-view learning sample; 13 low- or unknown-sample reading(s) are provisional."
   },
   "average_view_watchlist": {
     "gate_pct": 70.0,
     "minimum_sample_views": 50,
     "evaluated": 37,
     "below_target": 26,
-    "qualified_evaluated": 27,
-    "qualified_below_target": 18,
-    "provisional_evaluated": 10,
-    "provisional_below_target": 8,
+    "qualified_evaluated": 24,
+    "qualified_below_target": 16,
+    "provisional_evaluated": 13,
+    "provisional_below_target": 10,
     "shown": 10,
     "videos": [
-      {
-        "id": "jnlRW0Ca1o8",
-        "title": "Surprising Facts About the Octopus #shorts",
-        "topic": "Octopus",
-        "created_at": "2026-09-24T18:04:58.142709+00:00",
-        "category": "science",
-        "format": "by_the_numbers",
-        "hook_style": "you_statement",
-        "duration_seconds": 30.6,
-        "avg_view_pct": 34.19,
-        "views": 1283,
-        "engaged_views_90d": 90,
-        "sample_size": 90,
-        "sample_basis": "engaged_views_90d",
-        "sample_qualified": true
-      },
       {
         "id": "Tm86-6r3k6I",
         "title": "The Strange Origin Story of the Venus Flytrap #shorts",
@@ -525,38 +509,6 @@
         "views": 335,
         "engaged_views_90d": 62,
         "sample_size": 62,
-        "sample_basis": "engaged_views_90d",
-        "sample_qualified": true
-      },
-      {
-        "id": "OyHMkwqEOKo",
-        "title": "Can you win chess by losing everything? #shorts",
-        "topic": "In losing chess, a chess variant where the goal is to lose by getting your pieces captured or getting stalemated, it is known that 13 of white's 20 opening moves lead to a forced win for black.",
-        "created_at": "2026-09-25T17:00:44.383783+00:00",
-        "category": "culture",
-        "format": "myth_vs_fact",
-        "hook_style": "question",
-        "duration_seconds": 31.8,
-        "avg_view_pct": 40.59,
-        "views": 1161,
-        "engaged_views_90d": 203,
-        "sample_size": 203,
-        "sample_basis": "engaged_views_90d",
-        "sample_qualified": true
-      },
-      {
-        "id": "laRBRQqcE0E",
-        "title": "Why speaking another language changes you #shorts",
-        "topic": "studies show bilingual people often display different personality traits depending on the language they are speaking, scoring higher in traits like extraversion or agreeableness in one language over another.",
-        "created_at": "2026-09-26T14:37:01.717296+00:00",
-        "category": "science",
-        "format": "timeline",
-        "hook_style": "question",
-        "duration_seconds": 36.5,
-        "avg_view_pct": 43.05,
-        "views": 622,
-        "engaged_views_90d": 135,
-        "sample_size": 135,
         "sample_basis": "engaged_views_90d",
         "sample_qualified": true
       },
@@ -577,6 +529,22 @@
         "sample_qualified": true
       },
       {
+        "id": "laRBRQqcE0E",
+        "title": "Why speaking another language changes you #shorts",
+        "topic": "studies show bilingual people often display different personality traits depending on the language they are speaking, scoring higher in traits like extraversion or agreeableness in one language over another.",
+        "created_at": "2026-09-26T14:37:01.717296+00:00",
+        "category": "science",
+        "format": "timeline",
+        "hook_style": "question",
+        "duration_seconds": 36.5,
+        "avg_view_pct": 46.21,
+        "views": 622,
+        "engaged_views_90d": 63,
+        "sample_size": 63,
+        "sample_basis": "engaged_views_90d",
+        "sample_qualified": true
+      },
+      {
         "id": "SBETRh-FF_I",
         "title": "Inside the 80 Billion Dollar Grand Inga Dam Project #shorts",
         "topic": "the proposed Grand Inga Dam in the DR Congo would be the largest power plant ever. With a capacity double that of the Three Gorges Dam, the series of seven dams would be the largest clean energy project ever. At an estimated cost of $80 billion the project remains on hold.",
@@ -585,26 +553,10 @@
         "format": "timeline",
         "hook_style": "number_first",
         "duration_seconds": 37.9,
-        "avg_view_pct": 49.16,
+        "avg_view_pct": 49.04,
         "views": 484,
-        "engaged_views_90d": 272,
-        "sample_size": 272,
-        "sample_basis": "engaged_views_90d",
-        "sample_qualified": true
-      },
-      {
-        "id": "4WkKoRw9r00",
-        "title": "Which Substance Has the Highest Melting Point? #shorts",
-        "topic": "there is no current universal agreement on what compound has the highest melting point. At extreme temperatures material composition and structure change. A Ta-Hf-C alloy has been confirmed to melt at 4215 C (7619 F). Other candidates are Tantalum Carbide and a carbonitride compound.",
-        "created_at": "2026-09-27T15:15:47.468680+00:00",
-        "category": "science",
-        "format": "facts3",
-        "hook_style": "you_statement",
-        "duration_seconds": 37.3,
-        "avg_view_pct": 50.39,
-        "views": 1195,
-        "engaged_views_90d": 543,
-        "sample_size": 543,
+        "engaged_views_90d": 256,
+        "sample_size": 256,
         "sample_basis": "engaged_views_90d",
         "sample_qualified": true
       },
@@ -617,10 +569,26 @@
         "format": "facts3",
         "hook_style": "number_first",
         "duration_seconds": 29.7,
-        "avg_view_pct": 52.36,
+        "avg_view_pct": 49.77,
         "views": 917,
-        "engaged_views_90d": 316,
-        "sample_size": 316,
+        "engaged_views_90d": 97,
+        "sample_size": 97,
+        "sample_basis": "engaged_views_90d",
+        "sample_qualified": true
+      },
+      {
+        "id": "4WkKoRw9r00",
+        "title": "Which Substance Has the Highest Melting Point? #shorts",
+        "topic": "there is no current universal agreement on what compound has the highest melting point. At extreme temperatures material composition and structure change. A Ta-Hf-C alloy has been confirmed to melt at 4215 C (7619 F). Other candidates are Tantalum Carbide and a carbonitride compound.",
+        "created_at": "2026-09-27T15:15:47.468680+00:00",
+        "category": "science",
+        "format": "facts3",
+        "hook_style": "you_statement",
+        "duration_seconds": 37.3,
+        "avg_view_pct": 51.22,
+        "views": 1195,
+        "engaged_views_90d": 440,
+        "sample_size": 440,
         "sample_basis": "engaged_views_90d",
         "sample_qualified": true
       },
@@ -655,13 +623,45 @@
         "sample_size": 436,
         "sample_basis": "engaged_views_90d",
         "sample_qualified": true
+      },
+      {
+        "id": "1ed_FohPwqs",
+        "title": "How the Largest Animal Ever Eats Tiny Prey #shorts",
+        "topic": "How Blue Whales Feed",
+        "created_at": "2026-10-01T17:15:58.611792+00:00",
+        "category": "animals",
+        "format": "scale_shock",
+        "hook_style": "question",
+        "duration_seconds": 23.0,
+        "avg_view_pct": 54.56,
+        "views": 1204,
+        "engaged_views_90d": 432,
+        "sample_size": 432,
+        "sample_basis": "engaged_views_90d",
+        "sample_qualified": true
+      },
+      {
+        "id": "j1f2p7A4P48",
+        "title": "Why Did Aztec Swords Use Volcanic Glass Blades? #shorts",
+        "topic": "Why FEATHER Swords? Aztec",
+        "created_at": "2026-10-01T17:16:03.564535+00:00",
+        "category": "history",
+        "format": "myth_buster",
+        "hook_style": "question",
+        "duration_seconds": 26.8,
+        "avg_view_pct": 54.71,
+        "views": 304,
+        "engaged_views_90d": 92,
+        "sample_size": 92,
+        "sample_basis": "engaged_views_90d",
+        "sample_qualified": true
       }
     ]
   },
   "subscribers": {
     "net_90d": 22,
-    "views_90d": 6871,
-    "per_1k_views": 3.2,
+    "views_90d": 6752,
+    "per_1k_views": 3.26,
     "videos": 27,
     "denominator_basis": "engaged_views",
     "videos_with_engaged_views": 27,
@@ -671,13 +671,13 @@
   },
   "shorts_monetization": {
     "metric": "engaged_views",
-    "engaged_views_90d": 7895,
+    "engaged_views_90d": 7052,
     "expanded_ypp_threshold": 3000000,
     "current_full_ypp_threshold": 10000000,
     "feb_2027_full_ypp_threshold": 20000000,
-    "expanded_threshold_progress": 0.002632,
-    "current_full_threshold_progress": 0.00079,
-    "feb_2027_full_threshold_progress": 0.000395,
+    "expanded_threshold_progress": 0.002351,
+    "current_full_threshold_progress": 0.000705,
+    "feb_2027_full_threshold_progress": 0.000353,
     "public_videos": 37,
     "videos_with_metric": 37,
     "coverage": 1.0,
