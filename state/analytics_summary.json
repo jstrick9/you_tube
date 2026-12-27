@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T23:01:49.472065+00:00",
+  "updated": "2026-12-27T02:53:02.585541+00:00",
   "videos_total": 46,
   "videos_7d": 0,
   "views_7d": 0,
@@ -281,7 +281,7 @@
       "title": "When the Catholic Church Banned Heliocentrism #shorts",
       "id": "vBTIN-iRO9k",
       "views": 1305,
-      "avg_view_pct": 57.57
+      "avg_view_pct": 53.42
     },
     {
       "title": "Surprising Facts About the Octopus #shorts",
@@ -293,7 +293,7 @@
       "title": "The Long Development of Ant-Man #shorts",
       "id": "tFm3Zuu2kGA",
       "views": 1204,
-      "avg_view_pct": 39.84
+      "avg_view_pct": 52.44
     },
     {
       "title": "How the Largest Animal Ever Eats Tiny Prey #shorts",
@@ -305,45 +305,45 @@
       "title": "Which Substance Has the Highest Melting Point? #shorts",
       "id": "4WkKoRw9r00",
       "views": 1195,
-      "avg_view_pct": 51.22
+      "avg_view_pct": 64.58
     },
     {
       "title": "The Surprising History of Barbie and Mattel #shorts",
       "id": "kM3myuf1c-Y",
       "views": 1188,
-      "avg_view_pct": 45.9
+      "avg_view_pct": 57.66
     }
   ],
   "rejected": [],
   "retention": {
-    "videos": 21,
+    "videos": 17,
     "where": "hook",
-    "verdict": "Largest relative watch-ratio drop: 16% of the opening level between 10% and 20% of runtime (opening). This is a ratio-curve change, not a percentage of viewers. Median average view percentage is 62% against the internal 70% target.",
+    "verdict": "Largest relative watch-ratio drop: 14% of the opening level between 10% and 20% of runtime (opening). This is a ratio-curve change, not a percentage of viewers. Median average view percentage is 68% against the internal 70% target.",
     "avg_curve": [
-      1.4801,
-      1.3671,
-      1.1229,
-      0.9336,
-      0.8106,
-      0.7354,
-      0.6694,
-      0.6256,
-      0.5861,
-      0.5595,
-      0.5016
+      1.5417,
+      1.4151,
+      1.1968,
+      1.0004,
+      0.8677,
+      0.7875,
+      0.7164,
+      0.6698,
+      0.6279,
+      0.6007,
+      0.5605
     ],
-    "median_avg_view_pct": 62.27,
+    "median_avg_view_pct": 67.84,
     "worst_drop": {
-      "size_of_opening_ratio": 0.165,
+      "size_of_opening_ratio": 0.1416,
       "from_pct": 10,
       "to_pct": 20
     }
   },
   "retention_curve_refresh": {
-    "attempted_videos": 37,
+    "attempted_videos": 0,
     "usable_reports_returned": 0,
     "reports_with_segment_metrics": 0,
-    "reports_without_usable_rows": 37,
+    "reports_without_usable_rows": 0,
     "note": "Current-pass query results only. Missing rows are not zeroes; this summary does not distinguish an empty report from a failed per-video query."
   },
   "retention_segments": {
@@ -467,33 +467,33 @@
     "interpretation": "Small samples and different trending topics, lanes, and posting times can affect outcomes. Treat these summaries as exploratory; no treatment is auto-selected and no score or retention metric adds a publication veto."
   },
   "average_view_target": {
-    "n": 37,
+    "n": 36,
     "gate_pct": 70.0,
     "metric": "average_view_percentage",
-    "passing": 11,
-    "pass_rate": 0.297,
-    "median_avg_view_pct": 57.57,
+    "passing": 12,
+    "pass_rate": 0.333,
+    "median_avg_view_pct": 64.06,
     "learning_qualified": {
       "minimum_sample_views": 50,
       "sample_basis": "engaged_views_90d; public views are used only when engaged views are unavailable",
-      "n": 24,
+      "n": 20,
       "passing": 8,
-      "pass_rate": 0.333,
-      "median_avg_view_pct": 62.27
+      "pass_rate": 0.4,
+      "median_avg_view_pct": 67.84
     },
-    "provisional_n": 13,
-    "provisional_below_target": 10,
-    "verdict": "11/37 measured videos clear the internal 70% average-view target (median 58%). This is average watch percentage, not the share of viewers who reached the end. 24/37 meet the configured ≥50-view learning sample; 13 low- or unknown-sample reading(s) are provisional."
+    "provisional_n": 16,
+    "provisional_below_target": 12,
+    "verdict": "12/36 measured videos clear the internal 70% average-view target (median 64%). This is average watch percentage, not the share of viewers who reached the end. 20/36 meet the configured ≥50-view learning sample; 16 low- or unknown-sample reading(s) are provisional."
   },
   "average_view_watchlist": {
     "gate_pct": 70.0,
     "minimum_sample_views": 50,
-    "evaluated": 37,
-    "below_target": 26,
-    "qualified_evaluated": 24,
-    "qualified_below_target": 16,
-    "provisional_evaluated": 13,
-    "provisional_below_target": 10,
+    "evaluated": 36,
+    "below_target": 24,
+    "qualified_evaluated": 20,
+    "qualified_below_target": 12,
+    "provisional_evaluated": 16,
+    "provisional_below_target": 12,
     "shown": 10,
     "videos": [
       {
@@ -521,26 +521,10 @@
         "format": "backstory",
         "hook_style": "question",
         "duration_seconds": 38.4,
-        "avg_view_pct": 45.75,
+        "avg_view_pct": 43.7,
         "views": 975,
-        "engaged_views_90d": 541,
-        "sample_size": 541,
-        "sample_basis": "engaged_views_90d",
-        "sample_qualified": true
-      },
-      {
-        "id": "laRBRQqcE0E",
-        "title": "Why speaking another language changes you #shorts",
-        "topic": "studies show bilingual people often display different personality traits depending on the language they are speaking, scoring higher in traits like extraversion or agreeableness in one language over another.",
-        "created_at": "2026-09-26T14:37:01.717296+00:00",
-        "category": "science",
-        "format": "timeline",
-        "hook_style": "question",
-        "duration_seconds": 36.5,
-        "avg_view_pct": 46.21,
-        "views": 622,
-        "engaged_views_90d": 63,
-        "sample_size": 63,
+        "engaged_views_90d": 497,
+        "sample_size": 497,
         "sample_basis": "engaged_views_90d",
         "sample_qualified": true
       },
@@ -553,42 +537,10 @@
         "format": "timeline",
         "hook_style": "number_first",
         "duration_seconds": 37.9,
-        "avg_view_pct": 49.04,
+        "avg_view_pct": 48.91,
         "views": 484,
-        "engaged_views_90d": 256,
-        "sample_size": 256,
-        "sample_basis": "engaged_views_90d",
-        "sample_qualified": true
-      },
-      {
-        "id": "lUA-2zrFHGc",
-        "title": "The Only Governor Of Two Different States #shorts",
-        "topic": "Sam Houston is the only person in US history to serve as the governor of two different states (Tennessee and Texas), and he also served as the President of the Republic of Texas.",
-        "created_at": "2026-09-26T14:37:04.673832+00:00",
-        "category": "history",
-        "format": "facts3",
-        "hook_style": "number_first",
-        "duration_seconds": 29.7,
-        "avg_view_pct": 49.77,
-        "views": 917,
-        "engaged_views_90d": 97,
-        "sample_size": 97,
-        "sample_basis": "engaged_views_90d",
-        "sample_qualified": true
-      },
-      {
-        "id": "4WkKoRw9r00",
-        "title": "Which Substance Has the Highest Melting Point? #shorts",
-        "topic": "there is no current universal agreement on what compound has the highest melting point. At extreme temperatures material composition and structure change. A Ta-Hf-C alloy has been confirmed to melt at 4215 C (7619 F). Other candidates are Tantalum Carbide and a carbonitride compound.",
-        "created_at": "2026-09-27T15:15:47.468680+00:00",
-        "category": "science",
-        "format": "facts3",
-        "hook_style": "you_statement",
-        "duration_seconds": 37.3,
-        "avg_view_pct": 51.22,
-        "views": 1195,
-        "engaged_views_90d": 440,
-        "sample_size": 440,
+        "engaged_views_90d": 200,
+        "sample_size": 200,
         "sample_basis": "engaged_views_90d",
         "sample_qualified": true
       },
@@ -655,6 +607,54 @@
         "sample_size": 92,
         "sample_basis": "engaged_views_90d",
         "sample_qualified": true
+      },
+      {
+        "id": "Lx22fpNof2w",
+        "title": "FIELD #002 — The Crickets With the Strongest Bite on Earth #shorts",
+        "topic": "How Can a Fly Keep Moving Without Its Head?",
+        "created_at": "2026-10-06T18:33:28.796197+00:00",
+        "category": "animals",
+        "format": "ranked_escalation",
+        "hook_style": "bold_claim",
+        "duration_seconds": 19.9,
+        "avg_view_pct": 60.98,
+        "views": 953,
+        "engaged_views_90d": 367,
+        "sample_size": 367,
+        "sample_basis": "engaged_views_90d",
+        "sample_qualified": true
+      },
+      {
+        "id": "UvqHvc4mOXM",
+        "title": "Why you are falling through space right now #shorts",
+        "topic": "You’re Falling Through Space Without Ever Hitting Earth",
+        "created_at": "2026-10-01T17:16:00.914460+00:00",
+        "category": "space",
+        "format": "would_you_survive",
+        "hook_style": "question",
+        "duration_seconds": 34.7,
+        "avg_view_pct": 63.55,
+        "views": 1399,
+        "engaged_views_90d": 641,
+        "sample_size": 641,
+        "sample_basis": "engaged_views_90d",
+        "sample_qualified": true
+      },
+      {
+        "id": "A_pMdr1HGgE",
+        "title": "Why half of Earth's heat is radioactive decay #shorts",
+        "topic": "half of Earth’s internal heat does not come from the residual heat left over from the planet's formation, but from the continuous radioactive decay of isotopes like Uranium, Thorium, and Potassium in the crust and mantle.",
+        "created_at": "2026-10-02T16:53:14.114059+00:00",
+        "category": "science",
+        "format": "scale_shock",
+        "hook_style": "question",
+        "duration_seconds": 32.2,
+        "avg_view_pct": 67.0,
+        "views": 489,
+        "engaged_views_90d": 141,
+        "sample_size": 141,
+        "sample_basis": "engaged_views_90d",
+        "sample_qualified": true
       }
     ]
   },
@@ -671,13 +671,13 @@
   },
   "shorts_monetization": {
     "metric": "engaged_views",
-    "engaged_views_90d": 7054,
+    "engaged_views_90d": 6313,
     "expanded_ypp_threshold": 3000000,
     "current_full_ypp_threshold": 10000000,
     "feb_2027_full_ypp_threshold": 20000000,
-    "expanded_threshold_progress": 0.002351,
-    "current_full_threshold_progress": 0.000705,
-    "feb_2027_full_threshold_progress": 0.000353,
+    "expanded_threshold_progress": 0.002104,
+    "current_full_threshold_progress": 0.000631,
+    "feb_2027_full_threshold_progress": 0.000316,
     "public_videos": 37,
     "videos_with_metric": 37,
     "coverage": 1.0,
