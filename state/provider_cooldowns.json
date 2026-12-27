@@ -4,20 +4,14 @@
     "mistral": {
       "reason": "rate_limited",
       "status_code": 429,
-      "recorded_at": "2026-12-27T17:03:52.144220+00:00",
-      "blocked_until": "2026-12-27T17:23:52.144220+00:00"
-    },
-    "gemini": {
-      "reason": "repeated_http_5xx",
-      "status_code": 503,
-      "recorded_at": "2026-12-27T17:04:16.902286+00:00",
-      "blocked_until": "2026-12-27T17:14:16.902286+00:00"
+      "recorded_at": "2026-12-27T23:20:26.191866+00:00",
+      "blocked_until": "2026-12-27T23:40:26.191866+00:00"
     }
   },
   "failures_5xx": {
     "gemini": {
-      "count": 3,
-      "last_at": "2026-12-27T17:04:16.902265+00:00"
+      "count": 1,
+      "last_at": "2026-12-27T23:18:28.373846+00:00"
     }
   }
 }
