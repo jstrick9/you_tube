@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T08:50:09.250459+00:00",
+  "updated": "2026-12-28T20:59:56.838462+00:00",
   "videos_total": 46,
   "videos_7d": 0,
   "views_7d": 0,
@@ -26,7 +26,7 @@
         },
         {
           "arm": "nature",
-          "mean": 0.488,
+          "mean": 0.489,
           "n": 7
         },
         {
@@ -41,12 +41,12 @@
         },
         {
           "arm": "geography",
-          "mean": 0.457,
+          "mean": 0.458,
           "n": 2
         },
         {
           "arm": "culture",
-          "mean": 0.444,
+          "mean": 0.445,
           "n": 3
         }
       ]
@@ -67,7 +67,7 @@
         },
         {
           "arm": "dumbest_decision",
-          "mean": 0.517,
+          "mean": 0.516,
           "n": 1
         },
         {
@@ -102,7 +102,7 @@
         },
         {
           "arm": "plot_twist",
-          "mean": 0.422,
+          "mean": 0.423,
           "n": 2
         }
       ]
@@ -280,8 +280,8 @@
     {
       "title": "When the Catholic Church Banned Heliocentrism #shorts",
       "id": "vBTIN-iRO9k",
-      "views": 1306,
-      "avg_view_pct": 54.66
+      "views": 1307,
+      "avg_view_pct": 53.64
     },
     {
       "title": "Surprising Facts About the Octopus #shorts",
@@ -340,10 +340,10 @@
     }
   },
   "retention_curve_refresh": {
-    "attempted_videos": 0,
+    "attempted_videos": 37,
     "usable_reports_returned": 0,
     "reports_with_segment_metrics": 0,
-    "reports_without_usable_rows": 0,
+    "reports_without_usable_rows": 37,
     "note": "Current-pass query results only. Missing rows are not zeroes; this summary does not distinguish an empty report from a failed per-video query."
   },
   "retention_segments": {
@@ -602,7 +602,7 @@
         "hook_style": "question",
         "duration_seconds": 32.2,
         "avg_view_pct": 67.0,
-        "views": 491,
+        "views": 492,
         "engaged_views_90d": 141,
         "sample_size": 141,
         "sample_basis": "engaged_views_90d",
@@ -671,12 +671,12 @@
   },
   "shorts_monetization": {
     "metric": "engaged_views",
-    "engaged_views_90d": 5595,
+    "engaged_views_90d": 5596,
     "expanded_ypp_threshold": 3000000,
     "current_full_ypp_threshold": 10000000,
     "feb_2027_full_ypp_threshold": 20000000,
     "expanded_threshold_progress": 0.001865,
-    "current_full_threshold_progress": 0.000559,
+    "current_full_threshold_progress": 0.00056,
     "feb_2027_full_threshold_progress": 0.00028,
     "public_videos": 37,
     "videos_with_metric": 37,
