@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T23:17:29.457380+00:00",
+  "updated": "2026-12-28T03:20:33.719079+00:00",
   "videos_total": 46,
   "videos_7d": 0,
   "views_7d": 0,
@@ -281,7 +281,7 @@
       "title": "When the Catholic Church Banned Heliocentrism #shorts",
       "id": "vBTIN-iRO9k",
       "views": 1306,
-      "avg_view_pct": 53.42
+      "avg_view_pct": 54.66
     },
     {
       "title": "Surprising Facts About the Octopus #shorts",
@@ -293,7 +293,7 @@
       "title": "The Long Development of Ant-Man #shorts",
       "id": "tFm3Zuu2kGA",
       "views": 1204,
-      "avg_view_pct": 52.44
+      "avg_view_pct": 89.49
     },
     {
       "title": "How the Largest Animal Ever Eats Tiny Prey #shorts",
@@ -305,7 +305,7 @@
       "title": "Which Substance Has the Highest Melting Point? #shorts",
       "id": "4WkKoRw9r00",
       "views": 1195,
-      "avg_view_pct": 64.58
+      "avg_view_pct": 65.85
     },
     {
       "title": "The Surprising History of Barbie and Mattel #shorts",
@@ -316,27 +316,27 @@
   ],
   "rejected": [],
   "retention": {
-    "videos": 17,
-    "where": "hook",
-    "verdict": "Largest relative watch-ratio drop: 14% of the opening level between 10% and 20% of runtime (opening). This is a ratio-curve change, not a percentage of viewers. Median average view percentage is 68% against the internal 70% target.",
+    "videos": 14,
+    "where": "middle",
+    "verdict": "Largest relative watch-ratio drop: 13% of the opening level between 20% and 30% of runtime (middle). This is a ratio-curve change, not a percentage of viewers. Median average view percentage is 70% against the internal 70% target.",
     "avg_curve": [
-      1.5417,
-      1.4151,
-      1.1968,
-      1.0004,
-      0.8677,
-      0.7875,
-      0.7164,
-      0.6698,
-      0.6279,
-      0.6007,
-      0.5605
+      1.6337,
+      1.4906,
+      1.3313,
+      1.1191,
+      0.9748,
+      0.886,
+      0.8083,
+      0.7562,
+      0.7093,
+      0.6818,
+      0.6527
     ],
-    "median_avg_view_pct": 67.84,
+    "median_avg_view_pct": 69.95,
     "worst_drop": {
-      "size_of_opening_ratio": 0.1416,
-      "from_pct": 10,
-      "to_pct": 20
+      "size_of_opening_ratio": 0.1299,
+      "from_pct": 20,
+      "to_pct": 30
     }
   },
   "retention_curve_refresh": {
@@ -470,80 +470,32 @@
     "n": 36,
     "gate_pct": 70.0,
     "metric": "average_view_percentage",
-    "passing": 12,
-    "pass_rate": 0.333,
-    "median_avg_view_pct": 64.06,
+    "passing": 13,
+    "pass_rate": 0.361,
+    "median_avg_view_pct": 66.78,
     "learning_qualified": {
       "minimum_sample_views": 50,
       "sample_basis": "engaged_views_90d; public views are used only when engaged views are unavailable",
-      "n": 20,
+      "n": 17,
       "passing": 8,
-      "pass_rate": 0.4,
-      "median_avg_view_pct": 67.84
+      "pass_rate": 0.471,
+      "median_avg_view_pct": 69.95
     },
-    "provisional_n": 16,
-    "provisional_below_target": 12,
-    "verdict": "12/36 measured videos clear the internal 70% average-view target (median 64%). This is average watch percentage, not the share of viewers who reached the end. 20/36 meet the configured ≥50-view learning sample; 16 low- or unknown-sample reading(s) are provisional."
+    "provisional_n": 19,
+    "provisional_below_target": 14,
+    "verdict": "13/36 measured videos clear the internal 70% average-view target (median 67%). This is average watch percentage, not the share of viewers who reached the end. 17/36 meet the configured ≥50-view learning sample; 19 low- or unknown-sample reading(s) are provisional."
   },
   "average_view_watchlist": {
     "gate_pct": 70.0,
     "minimum_sample_views": 50,
     "evaluated": 36,
-    "below_target": 24,
-    "qualified_evaluated": 20,
-    "qualified_below_target": 12,
-    "provisional_evaluated": 16,
-    "provisional_below_target": 12,
+    "below_target": 23,
+    "qualified_evaluated": 17,
+    "qualified_below_target": 9,
+    "provisional_evaluated": 19,
+    "provisional_below_target": 14,
     "shown": 10,
     "videos": [
-      {
-        "id": "Tm86-6r3k6I",
-        "title": "The Strange Origin Story of the Venus Flytrap #shorts",
-        "topic": "Venus flytrap",
-        "created_at": "2026-09-29T01:24:37.729984+00:00",
-        "category": "culture",
-        "format": "backstory",
-        "hook_style": "you_statement",
-        "duration_seconds": 33.3,
-        "avg_view_pct": 39.3,
-        "views": 335,
-        "engaged_views_90d": 62,
-        "sample_size": 62,
-        "sample_basis": "engaged_views_90d",
-        "sample_qualified": true
-      },
-      {
-        "id": "6dO8y_ojGhI",
-        "title": "How Does Canadian Rain Reach the Gulf of Mexico? #shorts",
-        "topic": "parts of Alberta and Saskatchewan, Canada, are actually within the Mississippi River Basin, meaning some water that falls in Canada eventually flows all the way to the Gulf of Mexico.",
-        "created_at": "2026-09-27T15:15:52.827506+00:00",
-        "category": "geography",
-        "format": "backstory",
-        "hook_style": "question",
-        "duration_seconds": 38.4,
-        "avg_view_pct": 43.7,
-        "views": 975,
-        "engaged_views_90d": 497,
-        "sample_size": 497,
-        "sample_basis": "engaged_views_90d",
-        "sample_qualified": true
-      },
-      {
-        "id": "SBETRh-FF_I",
-        "title": "Inside the 80 Billion Dollar Grand Inga Dam Project #shorts",
-        "topic": "the proposed Grand Inga Dam in the DR Congo would be the largest power plant ever. With a capacity double that of the Three Gorges Dam, the series of seven dams would be the largest clean energy project ever. At an estimated cost of $80 billion the project remains on hold.",
-        "created_at": "2026-09-27T15:15:50.159261+00:00",
-        "category": "geography",
-        "format": "timeline",
-        "hook_style": "number_first",
-        "duration_seconds": 37.9,
-        "avg_view_pct": 48.91,
-        "views": 484,
-        "engaged_views_90d": 200,
-        "sample_size": 200,
-        "sample_basis": "engaged_views_90d",
-        "sample_qualified": true
-      },
       {
         "id": "YBTo7-MaCDc",
         "title": "FIELD #004 — Why the brain has three definitions #shorts",
@@ -655,29 +607,77 @@
         "sample_size": 141,
         "sample_basis": "engaged_views_90d",
         "sample_qualified": true
+      },
+      {
+        "id": "FL8HklUAOIk",
+        "title": "FIELD #012 — How Dogs Use Physics to Drink Water #shorts",
+        "topic": "Dog Paani Kaise Peeta Hai? Tongue Ka Asli Secret!",
+        "created_at": "2026-10-20T20:22:48.746665+00:00",
+        "category": "science",
+        "format": "myth_buster",
+        "hook_style": "question",
+        "duration_seconds": 17.9,
+        "avg_view_pct": 68.69,
+        "views": 726,
+        "engaged_views_90d": 147,
+        "sample_size": 147,
+        "sample_basis": "engaged_views_90d",
+        "sample_qualified": true
+      },
+      {
+        "id": "zWe9txQMrTw",
+        "title": "FIELD #001 — How airplanes carve a sky‑sized Swiss cheese #shorts",
+        "topic": "Fallstreak hole",
+        "created_at": "2026-10-05T20:07:41.803034+00:00",
+        "category": "nature",
+        "format": "creepy_true",
+        "hook_style": "disbelief",
+        "duration_seconds": 17.4,
+        "avg_view_pct": 69.95,
+        "views": 566,
+        "engaged_views_90d": 205,
+        "sample_size": 205,
+        "sample_basis": "engaged_views_90d",
+        "sample_qualified": true
+      },
+      {
+        "id": "oTgoKlCkGE0",
+        "title": "How Your Liver Rebuilds Itself #shorts",
+        "topic": "Why is the liver so weirdly regenerative?",
+        "created_at": "2026-09-25T17:00:40.966352+00:00",
+        "category": "science",
+        "format": "backstory",
+        "hook_style": "bold_claim",
+        "duration_seconds": 45.6,
+        "avg_view_pct": 2.35,
+        "views": 1129,
+        "engaged_views_90d": 1,
+        "sample_size": 1,
+        "sample_basis": "engaged_views_90d",
+        "sample_qualified": false
       }
     ]
   },
   "subscribers": {
     "net_90d": 21,
-    "views_90d": 5516,
-    "per_1k_views": 3.81,
-    "videos": 24,
+    "views_90d": 5454,
+    "per_1k_views": 3.85,
+    "videos": 23,
     "denominator_basis": "engaged_views",
-    "videos_with_engaged_views": 24,
+    "videos_with_engaged_views": 23,
     "complete_engaged_view_coverage": true,
     "days_to_500": 2142.9,
     "days_to_1000": 4285.7
   },
   "shorts_monetization": {
     "metric": "engaged_views",
-    "engaged_views_90d": 6313,
+    "engaged_views_90d": 5595,
     "expanded_ypp_threshold": 3000000,
     "current_full_ypp_threshold": 10000000,
     "feb_2027_full_ypp_threshold": 20000000,
-    "expanded_threshold_progress": 0.002104,
-    "current_full_threshold_progress": 0.000631,
-    "feb_2027_full_threshold_progress": 0.000316,
+    "expanded_threshold_progress": 0.001865,
+    "current_full_threshold_progress": 0.000559,
+    "feb_2027_full_threshold_progress": 0.00028,
     "public_videos": 37,
     "videos_with_metric": 37,
     "coverage": 1.0,

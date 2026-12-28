@@ -4,14 +4,9 @@
     "mistral": {
       "reason": "rate_limited",
       "status_code": 429,
-      "recorded_at": "2026-12-27T23:20:26.191866+00:00",
-      "blocked_until": "2026-12-27T23:40:26.191866+00:00"
+      "recorded_at": "2026-12-28T03:23:48.205689+00:00",
+      "blocked_until": "2026-12-28T03:43:48.205689+00:00"
     }
   },
-  "failures_5xx": {
-    "gemini": {
-      "count": 1,
-      "last_at": "2026-12-27T23:18:28.373846+00:00"
-    }
-  }
+  "failures_5xx": {}
 }
