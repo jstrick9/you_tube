@@ -1,139 +1,6 @@
 [
   {
     "schema_version": 1,
-    "run_id": "20261222-063617-3342",
-    "workflow_run_id": "50991610503",
-    "workflow_run_attempt": "1",
-    "started_at": "2026-12-22T06:36:17.739240+00:00",
-    "finished_at": "2026-12-22T06:41:23.798898+00:00",
-    "duration_seconds": 306.06,
-    "mode": "upload",
-    "target_count": 1,
-    "target_count_known": true,
-    "produced_count": 0,
-    "scheduled_count": 0,
-    "upload_failure_count": 0,
-    "outcome": "no_output",
-    "stage": "cleanup",
-    "stage_entries": {
-      "initialization": 1,
-      "trends": 1,
-      "topic_selection": 2,
-      "vision_preflight": 1,
-      "topic_production": 1,
-      "topic_validation": 1,
-      "script_research": 2,
-      "script_draft": 1,
-      "upload": 1,
-      "cleanup": 1
-    },
-    "retry_budgets": {
-      "script_drafts": 4,
-      "visual_repairs": 2,
-      "selection_rounds": 3,
-      "topics_per_video": 6
-    },
-    "topic_attempts": [
-      {
-        "index": 1,
-        "topic": "The Octopus Mating Ritual Is Absolutely Terrifying!",
-        "topic_key": "the octopus mating ritual is absolutely terrifying",
-        "outcome": "rejected",
-        "stage": "script_draft",
-        "failure_category": "script_or_grounding_rejected"
-      }
-    ],
-    "failures": [
-      {
-        "at": "2026-12-22T06:41:16.383680+00:00",
-        "stage": "script_draft",
-        "category": "provider_rate_limited",
-        "exception_type": "LLMError",
-        "attempt": 1
-      },
-      {
-        "at": "2026-12-22T06:41:16.383819+00:00",
-        "stage": "script_research",
-        "category": "script_or_grounding_rejected"
-      },
-      {
-        "at": "2026-12-22T06:41:23.793498+00:00",
-        "stage": "topic_selection",
-        "category": "no_more_eligible_trending_topics"
-      }
-    ],
-    "retry_events": [
-      {
-        "stage": "topic_selection",
-        "attempt": 1,
-        "limit": 3,
-        "action": "select_fresh_live_candidates"
-      }
-    ],
-    "provider_events": [
-      {
-        "provider": "groq",
-        "status_code": 429,
-        "action": "model_rate_limited",
-        "at": "2026-12-22T06:36:48.770724+00:00",
-        "retry_after_seconds": 12.0
-      },
-      {
-        "provider": "groq",
-        "status_code": 429,
-        "action": "model_rate_limited",
-        "at": "2026-12-22T06:37:16.727793+00:00",
-        "retry_after_seconds": 40.0
-      },
-      {
-        "provider": "groq",
-        "status_code": 429,
-        "action": "model_rate_limited",
-        "at": "2026-12-22T06:37:19.805571+00:00",
-        "retry_after_seconds": 35.0
-      },
-      {
-        "provider": "gemini",
-        "status_code": 503,
-        "action": "transient_failure",
-        "at": "2026-12-22T06:37:27.641118+00:00"
-      },
-      {
-        "provider": "gemini",
-        "status_code": null,
-        "action": "transient_network_failure",
-        "at": "2026-12-22T06:38:57.733138+00:00"
-      },
-      {
-        "provider": "mistral",
-        "status_code": 429,
-        "action": "model_rate_limited",
-        "at": "2026-12-22T06:39:04.167382+00:00"
-      },
-      {
-        "provider": "pollinations",
-        "status_code": 413,
-        "action": "model_request_too_large",
-        "at": "2026-12-22T06:41:16.186701+00:00"
-      },
-      {
-        "provider": "pollinations",
-        "status_code": 413,
-        "action": "model_request_too_large",
-        "at": "2026-12-22T06:41:16.383388+00:00"
-      }
-    ],
-    "grounding_repairs": [],
-    "top_up": true,
-    "rate_limited_models": [
-      "groq:openai/gpt-oss-120b",
-      "groq:openai/gpt-oss-20b",
-      "groq:qwen/qwen3.8-27b",
-      "mistral:mistral-small-latest"
-    ]
-  },
-  {
-    "schema_version": 1,
     "run_id": "20261222-173658-3625",
     "workflow_run_id": "51124815993",
     "workflow_run_attempt": "1",
@@ -4567,6 +4434,287 @@
       "groq:openai/gpt-oss-20b",
       "groq:qwen/qwen3.8-27b",
       "mistral:ministral-8b-latest",
+      "mistral:mistral-small-latest"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "run_id": "20261229-180940-3407",
+    "workflow_run_id": "52582224047",
+    "workflow_run_attempt": "1",
+    "started_at": "2026-12-29T18:09:40.982588+00:00",
+    "finished_at": "2026-12-29T18:22:03.034942+00:00",
+    "duration_seconds": 742.052,
+    "mode": "upload",
+    "target_count": 1,
+    "target_count_known": true,
+    "produced_count": 0,
+    "scheduled_count": 0,
+    "upload_failure_count": 0,
+    "outcome": "no_output",
+    "stage": "cleanup",
+    "stage_entries": {
+      "initialization": 1,
+      "trends": 1,
+      "topic_selection": 3,
+      "vision_preflight": 1,
+      "topic_production": 1,
+      "topic_validation": 6,
+      "script_research": 12,
+      "script_draft": 6,
+      "script_review": 2,
+      "upload": 1,
+      "cleanup": 1
+    },
+    "retry_budgets": {
+      "script_drafts": 4,
+      "visual_repairs": 2,
+      "selection_rounds": 3,
+      "topics_per_video": 6
+    },
+    "topic_attempts": [
+      {
+        "index": 1,
+        "topic": "17,000 Saal Pehle Ye Mammoth Kaise Mara?",
+        "topic_key": "17000 saal pehle ye mammoth kaise mara",
+        "outcome": "rejected",
+        "stage": "script_draft",
+        "failure_category": "script_or_grounding_rejected"
+      },
+      {
+        "index": 1,
+        "topic": "How To Care For A Goat Step By Step",
+        "topic_key": "how to care for a goat step by step",
+        "outcome": "rejected",
+        "stage": "script_draft",
+        "failure_category": "script_or_grounding_rejected"
+      },
+      {
+        "index": 1,
+        "topic": "The Sun Goes Black for 6 Minutes in 2027 (5 Space Events)",
+        "topic_key": "the sun goes black for 6 minutes in 2027 5 space events",
+        "outcome": "rejected",
+        "stage": "script_research",
+        "failure_category": "script_or_grounding_rejected"
+      },
+      {
+        "index": 1,
+        "topic": "Why Do Deer Rub Their Antlers ?",
+        "topic_key": "why do deer rub their antlers",
+        "outcome": "rejected",
+        "stage": "script_draft",
+        "failure_category": "script_or_grounding_rejected"
+      },
+      {
+        "index": 1,
+        "topic": "This Cobra Picked the Wrong Hole",
+        "topic_key": "this cobra picked the wrong hole",
+        "outcome": "rejected",
+        "stage": "script_draft",
+        "failure_category": "script_or_grounding_rejected"
+      },
+      {
+        "index": 1,
+        "topic": "Incredible Facts About Starfish Anatomy",
+        "topic_key": "incredible facts about starfish anatomy",
+        "outcome": "rejected",
+        "stage": "script_research",
+        "failure_category": "script_or_grounding_rejected"
+      }
+    ],
+    "failures": [
+      {
+        "at": "2026-12-29T18:16:26.990146+00:00",
+        "stage": "script_draft",
+        "category": "provider_transient_5xx",
+        "exception_type": "LLMError",
+        "attempt": 3
+      },
+      {
+        "at": "2026-12-29T18:16:26.990295+00:00",
+        "stage": "script_research",
+        "category": "script_or_grounding_rejected"
+      },
+      {
+        "at": "2026-12-29T18:19:07.355232+00:00",
+        "stage": "script_draft",
+        "category": "script_or_review_gate",
+        "exception_type": "LLMError",
+        "attempt": 1
+      },
+      {
+        "at": "2026-12-29T18:19:07.355384+00:00",
+        "stage": "script_research",
+        "category": "script_or_grounding_rejected"
+      },
+      {
+        "at": "2026-12-29T18:19:30.002814+00:00",
+        "stage": "script_research",
+        "category": "trend_angle_unsupported_by_source"
+      },
+      {
+        "at": "2026-12-29T18:19:30.002869+00:00",
+        "stage": "script_research",
+        "category": "script_or_grounding_rejected"
+      },
+      {
+        "at": "2026-12-29T18:21:57.476312+00:00",
+        "stage": "script_draft",
+        "category": "provider_transient_network",
+        "exception_type": "LLMError",
+        "attempt": 1
+      },
+      {
+        "at": "2026-12-29T18:21:57.476443+00:00",
+        "stage": "script_research",
+        "category": "script_or_grounding_rejected"
+      },
+      {
+        "at": "2026-12-29T18:22:01.639920+00:00",
+        "stage": "script_draft",
+        "category": "script_or_review_gate",
+        "exception_type": "LLMError",
+        "attempt": 1
+      },
+      {
+        "at": "2026-12-29T18:22:01.640251+00:00",
+        "stage": "script_research",
+        "category": "script_or_grounding_rejected"
+      },
+      {
+        "at": "2026-12-29T18:22:03.030973+00:00",
+        "stage": "script_research",
+        "category": "source_subject_mismatch"
+      },
+      {
+        "at": "2026-12-29T18:22:03.031099+00:00",
+        "stage": "script_research",
+        "category": "script_or_grounding_rejected"
+      },
+      {
+        "at": "2026-12-29T18:22:03.031177+00:00",
+        "stage": "topic_selection",
+        "category": "topic_attempt_budget_exhausted",
+        "attempt": 6
+      }
+    ],
+    "retry_events": [
+      {
+        "stage": "script_review",
+        "attempt": 1,
+        "limit": 4,
+        "action": "rewrite_with_review_feedback"
+      },
+      {
+        "stage": "script_review",
+        "attempt": 2,
+        "limit": 4,
+        "action": "rewrite_with_review_feedback"
+      },
+      {
+        "stage": "topic_selection",
+        "attempt": 1,
+        "limit": 3,
+        "action": "select_fresh_live_candidates"
+      },
+      {
+        "stage": "topic_selection",
+        "attempt": 2,
+        "limit": 3,
+        "action": "select_fresh_live_candidates"
+      }
+    ],
+    "provider_events": [
+      {
+        "provider": "groq",
+        "status_code": 429,
+        "action": "model_rate_limited",
+        "at": "2026-12-29T18:10:29.261007+00:00",
+        "retry_after_seconds": 14.0
+      },
+      {
+        "provider": "groq",
+        "status_code": 429,
+        "action": "model_rate_limited",
+        "at": "2026-12-29T18:10:57.700024+00:00",
+        "retry_after_seconds": 40.0
+      },
+      {
+        "provider": "groq",
+        "status_code": 429,
+        "action": "model_rate_limited",
+        "at": "2026-12-29T18:11:00.957388+00:00",
+        "retry_after_seconds": 35.0
+      },
+      {
+        "provider": "gemini",
+        "status_code": 503,
+        "action": "transient_failure",
+        "at": "2026-12-29T18:11:14.833532+00:00"
+      },
+      {
+        "provider": "gemini",
+        "status_code": 503,
+        "action": "transient_failure",
+        "at": "2026-12-29T18:11:26.077342+00:00"
+      },
+      {
+        "provider": "mistral",
+        "status_code": 429,
+        "action": "circuit_open",
+        "at": "2026-12-29T18:11:54.267648+00:00",
+        "cooldown_until": "2026-12-29T18:31:54.267044+00:00"
+      },
+      {
+        "provider": "gemini",
+        "status_code": 503,
+        "action": "transient_failure",
+        "at": "2026-12-29T18:12:04.035999+00:00"
+      },
+      {
+        "provider": "gemini",
+        "status_code": 503,
+        "action": "transient_failure",
+        "at": "2026-12-29T18:12:29.371425+00:00"
+      },
+      {
+        "provider": "gemini",
+        "status_code": 503,
+        "action": "transient_failure",
+        "at": "2026-12-29T18:12:51.386760+00:00"
+      },
+      {
+        "provider": "gemini",
+        "status_code": 503,
+        "action": "route_circuit_open",
+        "at": "2026-12-29T18:12:51.387288+00:00",
+        "cooldown_until": "2026-12-29T18:22:51.386798+00:00"
+      },
+      {
+        "provider": "pollinations",
+        "status_code": 413,
+        "action": "model_request_too_large",
+        "at": "2026-12-29T18:16:26.770586+00:00"
+      },
+      {
+        "provider": "pollinations",
+        "status_code": 413,
+        "action": "model_request_too_large",
+        "at": "2026-12-29T18:16:26.989858+00:00"
+      },
+      {
+        "provider": "cloudflare",
+        "status_code": null,
+        "action": "transient_network_failure",
+        "at": "2026-12-29T18:21:55.826931+00:00"
+      }
+    ],
+    "grounding_repairs": [],
+    "top_up": true,
+    "rate_limited_models": [
+      "groq:openai/gpt-oss-120b",
+      "groq:openai/gpt-oss-20b",
+      "groq:qwen/qwen3.8-27b",
       "mistral:mistral-small-latest"
     ]
   }

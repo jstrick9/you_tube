@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
   "providers": {
-    "gemini": {
-      "reason": "repeated_http_5xx",
-      "status_code": 503,
-      "recorded_at": "2026-12-29T07:00:32.081189+00:00",
-      "blocked_until": "2026-12-29T07:10:32.081189+00:00"
-    },
     "mistral": {
       "reason": "rate_limited",
       "status_code": 429,
-      "recorded_at": "2026-12-29T07:02:43.157237+00:00",
-      "blocked_until": "2026-12-29T07:22:43.157237+00:00"
+      "recorded_at": "2026-12-29T18:11:54.267044+00:00",
+      "blocked_until": "2026-12-29T18:31:54.267044+00:00"
+    },
+    "gemini": {
+      "reason": "repeated_http_5xx",
+      "status_code": 503,
+      "recorded_at": "2026-12-29T18:12:51.386798+00:00",
+      "blocked_until": "2026-12-29T18:22:51.386798+00:00"
     }
   },
   "failures_5xx": {
     "gemini": {
       "count": 3,
-      "last_at": "2026-12-29T07:00:32.081171+00:00"
+      "last_at": "2026-12-29T18:12:51.386782+00:00"
     }
   }
 }
