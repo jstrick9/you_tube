@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T20:59:56.838462+00:00",
+  "updated": "2026-12-29T04:58:54.356528+00:00",
   "videos_total": 46,
   "videos_7d": 0,
   "views_7d": 0,
@@ -92,7 +92,7 @@
         },
         {
           "arm": "myth_buster",
-          "mean": 0.476,
+          "mean": 0.477,
           "n": 2
         },
         {
@@ -241,12 +241,12 @@
         },
         {
           "arm": "hot_take",
-          "mean": 0.49,
+          "mean": 0.491,
           "n": 1
         },
         {
           "arm": "challenge",
-          "mean": 0.423,
+          "mean": 0.424,
           "n": 2
         }
       ]
@@ -280,7 +280,7 @@
     {
       "title": "When the Catholic Church Banned Heliocentrism #shorts",
       "id": "vBTIN-iRO9k",
-      "views": 1307,
+      "views": 1308,
       "avg_view_pct": 53.64
     },
     {
@@ -305,7 +305,7 @@
       "title": "Which Substance Has the Highest Melting Point? #shorts",
       "id": "4WkKoRw9r00",
       "views": 1195,
-      "avg_view_pct": 65.85
+      "avg_view_pct": 71.27
     },
     {
       "title": "The Surprising History of Barbie and Mattel #shorts",
@@ -340,10 +340,10 @@
     }
   },
   "retention_curve_refresh": {
-    "attempted_videos": 37,
+    "attempted_videos": 0,
     "usable_reports_returned": 0,
     "reports_with_segment_metrics": 0,
-    "reports_without_usable_rows": 37,
+    "reports_without_usable_rows": 0,
     "note": "Current-pass query results only. Missing rows are not zeroes; this summary does not distinguish an empty report from a failed per-video query."
   },
   "retention_segments": {
@@ -470,9 +470,9 @@
     "n": 36,
     "gate_pct": 70.0,
     "metric": "average_view_percentage",
-    "passing": 13,
-    "pass_rate": 0.361,
-    "median_avg_view_pct": 66.78,
+    "passing": 15,
+    "pass_rate": 0.417,
+    "median_avg_view_pct": 68.0,
     "learning_qualified": {
       "minimum_sample_views": 50,
       "sample_basis": "engaged_views_90d; public views are used only when engaged views are unavailable",
@@ -482,18 +482,18 @@
       "median_avg_view_pct": 69.95
     },
     "provisional_n": 19,
-    "provisional_below_target": 14,
-    "verdict": "13/36 measured videos clear the internal 70% average-view target (median 67%). This is average watch percentage, not the share of viewers who reached the end. 17/36 meet the configured ≥50-view learning sample; 19 low- or unknown-sample reading(s) are provisional."
+    "provisional_below_target": 12,
+    "verdict": "15/36 measured videos clear the internal 70% average-view target (median 68%). This is average watch percentage, not the share of viewers who reached the end. 17/36 meet the configured ≥50-view learning sample; 19 low- or unknown-sample reading(s) are provisional."
   },
   "average_view_watchlist": {
     "gate_pct": 70.0,
     "minimum_sample_views": 50,
     "evaluated": 36,
-    "below_target": 23,
+    "below_target": 21,
     "qualified_evaluated": 17,
     "qualified_below_target": 9,
     "provisional_evaluated": 19,
-    "provisional_below_target": 14,
+    "provisional_below_target": 12,
     "shown": 10,
     "videos": [
       {
@@ -660,7 +660,7 @@
   },
   "subscribers": {
     "net_90d": 21,
-    "views_90d": 5454,
+    "views_90d": 5453,
     "per_1k_views": 3.85,
     "videos": 23,
     "denominator_basis": "engaged_views",
@@ -671,13 +671,13 @@
   },
   "shorts_monetization": {
     "metric": "engaged_views",
-    "engaged_views_90d": 5596,
+    "engaged_views_90d": 5549,
     "expanded_ypp_threshold": 3000000,
     "current_full_ypp_threshold": 10000000,
     "feb_2027_full_ypp_threshold": 20000000,
-    "expanded_threshold_progress": 0.001865,
-    "current_full_threshold_progress": 0.00056,
-    "feb_2027_full_threshold_progress": 0.00028,
+    "expanded_threshold_progress": 0.00185,
+    "current_full_threshold_progress": 0.000555,
+    "feb_2027_full_threshold_progress": 0.000277,
     "public_videos": 37,
     "videos_with_metric": 37,
     "coverage": 1.0,
