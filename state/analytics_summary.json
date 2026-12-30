@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T18:09:27.467485+00:00",
+  "updated": "2026-12-30T00:58:42.457033+00:00",
   "videos_total": 46,
   "videos_7d": 0,
   "views_7d": 0,
@@ -102,7 +102,7 @@
         },
         {
           "arm": "plot_twist",
-          "mean": 0.423,
+          "mean": 0.424,
           "n": 2
         }
       ]
@@ -269,7 +269,7 @@
       "title": "Why you are falling through space right now #shorts",
       "id": "UvqHvc4mOXM",
       "views": 1399,
-      "avg_view_pct": 63.55
+      "avg_view_pct": 66.19
     },
     {
       "title": "FIELD #013 — The Massive Scale of the Green Anaconda #shorts",
@@ -281,7 +281,7 @@
       "title": "When the Catholic Church Banned Heliocentrism #shorts",
       "id": "vBTIN-iRO9k",
       "views": 1309,
-      "avg_view_pct": 53.64
+      "avg_view_pct": 54.72
     },
     {
       "title": "Surprising Facts About the Octopus #shorts",
@@ -293,19 +293,19 @@
       "title": "The Long Development of Ant-Man #shorts",
       "id": "tFm3Zuu2kGA",
       "views": 1204,
-      "avg_view_pct": 89.49
+      "avg_view_pct": null
     },
     {
       "title": "How the Largest Animal Ever Eats Tiny Prey #shorts",
       "id": "1ed_FohPwqs",
       "views": 1204,
-      "avg_view_pct": 54.559999999999995
+      "avg_view_pct": 55.37
     },
     {
       "title": "Which Substance Has the Highest Melting Point? #shorts",
       "id": "4WkKoRw9r00",
       "views": 1195,
-      "avg_view_pct": 71.27
+      "avg_view_pct": 64.87
     },
     {
       "title": "The Surprising History of Barbie and Mattel #shorts",
@@ -316,34 +316,34 @@
   ],
   "rejected": [],
   "retention": {
-    "videos": 14,
+    "videos": 15,
     "where": "middle",
     "verdict": "Largest relative watch-ratio drop: 13% of the opening level between 20% and 30% of runtime (middle). This is a ratio-curve change, not a percentage of viewers. Median average view percentage is 70% against the internal 70% target.",
     "avg_curve": [
-      1.6337,
-      1.4906,
-      1.3313,
-      1.1191,
-      0.9748,
-      0.886,
-      0.8083,
-      0.7562,
-      0.7093,
-      0.6818,
-      0.6527
+      1.6124,
+      1.477,
+      1.2911,
+      1.0844,
+      0.9447,
+      0.8591,
+      0.7858,
+      0.7353,
+      0.6907,
+      0.6643,
+      0.6312
     ],
     "median_avg_view_pct": 69.95,
     "worst_drop": {
-      "size_of_opening_ratio": 0.1299,
+      "size_of_opening_ratio": 0.1282,
       "from_pct": 20,
       "to_pct": 30
     }
   },
   "retention_curve_refresh": {
-    "attempted_videos": 37,
+    "attempted_videos": 0,
     "usable_reports_returned": 0,
     "reports_with_segment_metrics": 0,
-    "reports_without_usable_rows": 37,
+    "reports_without_usable_rows": 0,
     "note": "Current-pass query results only. Missing rows are not zeroes; this summary does not distinguish an empty report from a failed per-video query."
   },
   "retention_segments": {
@@ -467,12 +467,12 @@
     "interpretation": "Small samples and different trending topics, lanes, and posting times can affect outcomes. Treat these summaries as exploratory; no treatment is auto-selected and no score or retention metric adds a publication veto."
   },
   "average_view_target": {
-    "n": 36,
+    "n": 35,
     "gate_pct": 70.0,
     "metric": "average_view_percentage",
-    "passing": 15,
-    "pass_rate": 0.417,
-    "median_avg_view_pct": 68.0,
+    "passing": 14,
+    "pass_rate": 0.4,
+    "median_avg_view_pct": 67.31,
     "learning_qualified": {
       "minimum_sample_views": 50,
       "sample_basis": "engaged_views_90d; public views are used only when engaged views are unavailable",
@@ -481,18 +481,18 @@
       "pass_rate": 0.471,
       "median_avg_view_pct": 69.95
     },
-    "provisional_n": 19,
+    "provisional_n": 18,
     "provisional_below_target": 12,
-    "verdict": "15/36 measured videos clear the internal 70% average-view target (median 68%). This is average watch percentage, not the share of viewers who reached the end. 17/36 meet the configured ≥50-view learning sample; 19 low- or unknown-sample reading(s) are provisional."
+    "verdict": "14/35 measured videos clear the internal 70% average-view target (median 67%). This is average watch percentage, not the share of viewers who reached the end. 17/35 meet the configured ≥50-view learning sample; 18 low- or unknown-sample reading(s) are provisional."
   },
   "average_view_watchlist": {
     "gate_pct": 70.0,
     "minimum_sample_views": 50,
-    "evaluated": 36,
+    "evaluated": 35,
     "below_target": 21,
     "qualified_evaluated": 17,
     "qualified_below_target": 9,
-    "provisional_evaluated": 19,
+    "provisional_evaluated": 18,
     "provisional_below_target": 12,
     "shown": 10,
     "videos": [
@@ -521,26 +521,10 @@
         "format": "sounds_fake",
         "hook_style": "you_statement",
         "duration_seconds": 29.0,
-        "avg_view_pct": 53.77,
+        "avg_view_pct": 53.75,
         "views": 1042,
-        "engaged_views_90d": 437,
-        "sample_size": 437,
-        "sample_basis": "engaged_views_90d",
-        "sample_qualified": true
-      },
-      {
-        "id": "1ed_FohPwqs",
-        "title": "How the Largest Animal Ever Eats Tiny Prey #shorts",
-        "topic": "How Blue Whales Feed",
-        "created_at": "2026-10-01T17:15:58.611792+00:00",
-        "category": "animals",
-        "format": "scale_shock",
-        "hook_style": "question",
-        "duration_seconds": 23.0,
-        "avg_view_pct": 54.56,
-        "views": 1204,
-        "engaged_views_90d": 432,
-        "sample_size": 432,
+        "engaged_views_90d": 439,
+        "sample_size": 439,
         "sample_basis": "engaged_views_90d",
         "sample_qualified": true
       },
@@ -557,6 +541,22 @@
         "views": 304,
         "engaged_views_90d": 92,
         "sample_size": 92,
+        "sample_basis": "engaged_views_90d",
+        "sample_qualified": true
+      },
+      {
+        "id": "1ed_FohPwqs",
+        "title": "How the Largest Animal Ever Eats Tiny Prey #shorts",
+        "topic": "How Blue Whales Feed",
+        "created_at": "2026-10-01T17:15:58.611792+00:00",
+        "category": "animals",
+        "format": "scale_shock",
+        "hook_style": "question",
+        "duration_seconds": 23.0,
+        "avg_view_pct": 55.37,
+        "views": 1204,
+        "engaged_views_90d": 97,
+        "sample_size": 97,
         "sample_basis": "engaged_views_90d",
         "sample_qualified": true
       },
@@ -585,10 +585,10 @@
         "format": "would_you_survive",
         "hook_style": "question",
         "duration_seconds": 34.7,
-        "avg_view_pct": 63.55,
+        "avg_view_pct": 66.19,
         "views": 1399,
-        "engaged_views_90d": 641,
-        "sample_size": 641,
+        "engaged_views_90d": 180,
+        "sample_size": 180,
         "sample_basis": "engaged_views_90d",
         "sample_qualified": true
       },
@@ -601,10 +601,10 @@
         "format": "scale_shock",
         "hook_style": "question",
         "duration_seconds": 32.2,
-        "avg_view_pct": 67.0,
+        "avg_view_pct": 67.31,
         "views": 492,
-        "engaged_views_90d": 141,
-        "sample_size": 141,
+        "engaged_views_90d": 142,
+        "sample_size": 142,
         "sample_basis": "engaged_views_90d",
         "sample_qualified": true
       },
@@ -659,29 +659,29 @@
     ]
   },
   "subscribers": {
-    "net_90d": 21,
-    "views_90d": 5442,
-    "per_1k_views": 3.86,
+    "net_90d": 15,
+    "views_90d": 4649,
+    "per_1k_views": 3.23,
     "videos": 20,
     "denominator_basis": "engaged_views",
     "videos_with_engaged_views": 20,
     "complete_engaged_view_coverage": true,
-    "days_to_500": 2142.9,
-    "days_to_1000": 4285.7
+    "days_to_500": 3000.0,
+    "days_to_1000": 6000.0
   },
   "shorts_monetization": {
     "metric": "engaged_views",
-    "engaged_views_90d": 5549,
+    "engaged_views_90d": 4748,
     "expanded_ypp_threshold": 3000000,
     "current_full_ypp_threshold": 10000000,
     "feb_2027_full_ypp_threshold": 20000000,
-    "expanded_threshold_progress": 0.00185,
-    "current_full_threshold_progress": 0.000555,
-    "feb_2027_full_threshold_progress": 0.000277,
+    "expanded_threshold_progress": 0.001583,
+    "current_full_threshold_progress": 0.000475,
+    "feb_2027_full_threshold_progress": 0.000237,
     "public_videos": 37,
-    "videos_with_metric": 37,
-    "coverage": 1.0,
-    "complete": true,
+    "videos_with_metric": 36,
+    "coverage": 0.973,
+    "complete": false,
     "note": "Partial if coverage is below 100%; only YouTube Analytics engagedViews count toward this proxy."
   },
   "originality": {
