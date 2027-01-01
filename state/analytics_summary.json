@@ -1,22 +1,17 @@
 {
-  "updated": "2027-01-01T08:53:32.629661+00:00",
+  "updated": "2027-01-01T18:19:12.952882+00:00",
   "videos_total": 46,
   "videos_7d": 0,
   "views_7d": 0,
-  "learned_this_run": 0,
+  "learned_this_run": 3,
   "strategy": {
     "category": {
       "status": "learning",
-      "observations": 28,
+      "observations": 31,
       "arms": [
         {
           "arm": "space",
           "mean": 0.513,
-          "n": 1
-        },
-        {
-          "arm": "mysteries",
-          "mean": 0.495,
           "n": 1
         },
         {
@@ -30,30 +25,35 @@
           "n": 7
         },
         {
-          "arm": "history",
-          "mean": 0.487,
-          "n": 5
-        },
-        {
           "arm": "science",
           "mean": 0.471,
           "n": 7
         },
         {
           "arm": "geography",
-          "mean": 0.459,
+          "mean": 0.46,
           "n": 2
         },
         {
           "arm": "culture",
           "mean": 0.447,
           "n": 3
+        },
+        {
+          "arm": "mysteries",
+          "mean": 0.44,
+          "n": 2
+        },
+        {
+          "arm": "history",
+          "mean": 0.388,
+          "n": 7
         }
       ]
     },
     "format": {
       "status": "learning",
-      "observations": 19,
+      "observations": 22,
       "arms": [
         {
           "arm": "scale_shock",
@@ -86,13 +86,8 @@
           "n": 0
         },
         {
-          "arm": "ranked_escalation",
-          "mean": 0.488,
-          "n": 1
-        },
-        {
           "arm": "myth_buster",
-          "mean": 0.477,
+          "mean": 0.478,
           "n": 2
         },
         {
@@ -102,8 +97,13 @@
         },
         {
           "arm": "plot_twist",
-          "mean": 0.426,
-          "n": 2
+          "mean": 0.43,
+          "n": 3
+        },
+        {
+          "arm": "ranked_escalation",
+          "mean": 0.334,
+          "n": 3
         }
       ]
     },
@@ -217,7 +217,7 @@
     },
     "comment_device": {
       "status": "learning",
-      "observations": 11,
+      "observations": 14,
       "arms": [
         {
           "arm": "poll",
@@ -230,23 +230,23 @@
           "n": 4
         },
         {
-          "arm": "none",
-          "mean": 0.5,
-          "n": 0
-        },
-        {
           "arm": "unanswered_question",
           "mean": 0.5,
           "n": 0
         },
         {
-          "arm": "hot_take",
-          "mean": 0.491,
+          "arm": "none",
+          "mean": 0.439,
           "n": 1
         },
         {
           "arm": "challenge",
-          "mean": 0.426,
+          "mean": 0.43,
+          "n": 3
+        },
+        {
+          "arm": "hot_take",
+          "mean": 0.344,
           "n": 2
         }
       ]
@@ -257,37 +257,37 @@
       "title": "CASE #005 — The Roman Army's Bizarre Punishment Ration #shorts",
       "id": "iEXe-QyrmkY",
       "views": 1580,
-      "avg_view_pct": 114.97999999999999
+      "avg_view_pct": null
     },
     {
       "title": "Why Beavers Bully Trees #shorts",
       "id": "Rvls-5FVgdg",
       "views": 1454,
-      "avg_view_pct": 56.08
+      "avg_view_pct": null
     },
     {
       "title": "Why you are falling through space right now #shorts",
       "id": "UvqHvc4mOXM",
       "views": 1399,
-      "avg_view_pct": 67.76
+      "avg_view_pct": null
     },
     {
       "title": "FIELD #013 — The Massive Scale of the Green Anaconda #shorts",
       "id": "NtWEKWFOlNk",
       "views": 1340,
-      "avg_view_pct": 78.69
+      "avg_view_pct": null
     },
     {
       "title": "When the Catholic Church Banned Heliocentrism #shorts",
       "id": "vBTIN-iRO9k",
       "views": 1315,
-      "avg_view_pct": 54.14
+      "avg_view_pct": null
     },
     {
       "title": "Surprising Facts About the Octopus #shorts",
       "id": "jnlRW0Ca1o8",
       "views": 1283,
-      "avg_view_pct": 23.79
+      "avg_view_pct": null
     },
     {
       "title": "The Long Development of Ant-Man #shorts",
@@ -299,51 +299,51 @@
       "title": "How the Largest Animal Ever Eats Tiny Prey #shorts",
       "id": "1ed_FohPwqs",
       "views": 1204,
-      "avg_view_pct": 40.38
+      "avg_view_pct": null
     },
     {
       "title": "Which Substance Has the Highest Melting Point? #shorts",
       "id": "4WkKoRw9r00",
       "views": 1195,
-      "avg_view_pct": 57.47
+      "avg_view_pct": null
     },
     {
       "title": "The Surprising History of Barbie and Mattel #shorts",
       "id": "kM3myuf1c-Y",
       "views": 1188,
-      "avg_view_pct": 57.66
+      "avg_view_pct": null
     }
   ],
   "rejected": [],
   "retention": {
-    "videos": 10,
-    "where": "middle",
-    "verdict": "Largest relative watch-ratio drop: 12% of the opening level between 20% and 30% of runtime (middle). This is a ratio-curve change, not a percentage of viewers. Median average view percentage is 77% against the internal 70% target.",
+    "videos": 28,
+    "where": "hook",
+    "verdict": "Largest relative watch-ratio drop: 20% of the opening level between 10% and 20% of runtime (opening). This is a ratio-curve change, not a percentage of viewers.",
     "avg_curve": [
-      1.7323,
-      1.6114,
-      1.4861,
-      1.2706,
-      1.1056,
-      1.0042,
-      0.9232,
-      0.8645,
-      0.812,
-      0.782,
-      0.7526
+      1.4008,
+      1.3035,
+      1.0294,
+      0.8346,
+      0.7056,
+      0.636,
+      0.5764,
+      0.5377,
+      0.5027,
+      0.4765,
+      0.4209
     ],
-    "median_avg_view_pct": 76.65,
+    "median_avg_view_pct": null,
     "worst_drop": {
-      "size_of_opening_ratio": 0.1244,
-      "from_pct": 20,
-      "to_pct": 30
+      "size_of_opening_ratio": 0.1956,
+      "from_pct": 10,
+      "to_pct": 20
     }
   },
   "retention_curve_refresh": {
-    "attempted_videos": 37,
+    "attempted_videos": 0,
     "usable_reports_returned": 0,
     "reports_with_segment_metrics": 0,
-    "reports_without_usable_rows": 37,
+    "reports_without_usable_rows": 0,
     "note": "Current-pass query results only. Missing rows are not zeroes; this summary does not distinguish an empty report from a failed per-video query."
   },
   "retention_segments": {
@@ -390,13 +390,13 @@
           "malformed": 0
         },
         "median_turn_strength": 9.0,
-        "retention_n": 2,
-        "median_average_view_percentage": 73.69,
-        "over_internal_average_view_target": 1,
+        "retention_n": 0,
+        "median_average_view_percentage": null,
+        "over_internal_average_view_target": 0,
         "turn_start_n": 2,
         "median_turn_start_runtime_pct": 16.25,
         "turn_strength_vs_average_view_percentage": {
-          "n_pairs": 2,
+          "n_pairs": 0,
           "spearman_r": null,
           "note": "Descriptive association only; uses matured videos with valid turn scores, clean averageViewPercentage, and at least the configured minimum engagedViews. Not a causal claim or publication gate."
         },
@@ -419,8 +419,8 @@
           "malformed": 0
         },
         "median_turn_strength": 8.0,
-        "retention_n": 1,
-        "median_average_view_percentage": 67.57,
+        "retention_n": 0,
+        "median_average_view_percentage": null,
         "over_internal_average_view_target": 0,
         "turn_start_n": 1,
         "median_turn_start_runtime_pct": 16.9,
@@ -448,13 +448,13 @@
         "malformed": 0
       },
       "median_turn_strength": 8.0,
-      "retention_n": 3,
-      "median_average_view_percentage": 68.69,
-      "over_internal_average_view_target": 1,
+      "retention_n": 0,
+      "median_average_view_percentage": null,
+      "over_internal_average_view_target": 0,
       "turn_start_n": 3,
       "median_turn_start_runtime_pct": 16.8,
       "turn_strength_vs_average_view_percentage": {
-        "n_pairs": 2,
+        "n_pairs": 0,
         "spearman_r": null,
         "note": "Descriptive association only; uses matured videos with valid turn scores, clean averageViewPercentage, and at least the configured minimum engagedViews. Not a causal claim or publication gate."
       },
@@ -467,220 +467,56 @@
     "interpretation": "Small samples and different trending topics, lanes, and posting times can affect outcomes. Treat these summaries as exploratory; no treatment is auto-selected and no score or retention metric adds a publication veto."
   },
   "average_view_target": {
-    "n": 33,
+    "n": 0,
     "gate_pct": 70.0,
     "metric": "average_view_percentage",
-    "passing": 14,
-    "pass_rate": 0.424,
-    "median_avg_view_pct": 67.76,
     "learning_qualified": {
       "minimum_sample_views": 50,
       "sample_basis": "engaged_views_90d; public views are used only when engaged views are unavailable",
-      "n": 12,
-      "passing": 7,
-      "pass_rate": 0.583,
-      "median_avg_view_pct": 76.65
+      "n": 0,
+      "passing": 0,
+      "pass_rate": null,
+      "median_avg_view_pct": null
     },
-    "provisional_n": 21,
-    "provisional_below_target": 14,
-    "verdict": "14/33 measured videos clear the internal 70% average-view target (median 68%). This is average watch percentage, not the share of viewers who reached the end. 12/33 meet the configured ≥50-view learning sample; 21 low- or unknown-sample reading(s) are provisional."
+    "provisional_n": 0,
+    "provisional_below_target": 0,
+    "verdict": "no average view percentage data yet"
   },
   "average_view_watchlist": {
     "gate_pct": 70.0,
     "minimum_sample_views": 50,
-    "evaluated": 33,
-    "below_target": 19,
-    "qualified_evaluated": 12,
-    "qualified_below_target": 5,
-    "provisional_evaluated": 21,
-    "provisional_below_target": 14,
-    "shown": 10,
-    "videos": [
-      {
-        "id": "Mh57dHFzYa0",
-        "title": "How Helicopter Linemen Work on Live Power Lines #shorts",
-        "topic": "HOW Do Helicopter Linemen Work on Live Power Lines?",
-        "created_at": "2026-10-02T16:53:17.029702+00:00",
-        "category": "technology",
-        "format": "sounds_fake",
-        "hook_style": "you_statement",
-        "duration_seconds": 29.0,
-        "avg_view_pct": 52.02,
-        "views": 1043,
-        "engaged_views_90d": 150,
-        "sample_size": 150,
-        "sample_basis": "engaged_views_90d",
-        "sample_qualified": true
-      },
-      {
-        "id": "YBTo7-MaCDc",
-        "title": "FIELD #004 — Why the brain has three definitions #shorts",
-        "topic": ": The prefrontal cortex being fully developed at age 25 is a myth.",
-        "created_at": "2026-10-06T23:53:22.786592+00:00",
-        "category": "science",
-        "format": "sounds_fake",
-        "hook_style": "bold_claim",
-        "duration_seconds": 19.6,
-        "avg_view_pct": 52.78,
-        "views": 513,
-        "engaged_views_90d": 120,
-        "sample_size": 120,
-        "sample_basis": "engaged_views_90d",
-        "sample_qualified": true
-      },
-      {
-        "id": "Lx22fpNof2w",
-        "title": "FIELD #002 — The Crickets With the Strongest Bite on Earth #shorts",
-        "topic": "How Can a Fly Keep Moving Without Its Head?",
-        "created_at": "2026-10-06T18:33:28.796197+00:00",
-        "category": "animals",
-        "format": "ranked_escalation",
-        "hook_style": "bold_claim",
-        "duration_seconds": 19.9,
-        "avg_view_pct": 60.98,
-        "views": 954,
-        "engaged_views_90d": 367,
-        "sample_size": 367,
-        "sample_basis": "engaged_views_90d",
-        "sample_qualified": true
-      },
-      {
-        "id": "FL8HklUAOIk",
-        "title": "FIELD #012 — How Dogs Use Physics to Drink Water #shorts",
-        "topic": "Dog Paani Kaise Peeta Hai? Tongue Ka Asli Secret!",
-        "created_at": "2026-10-20T20:22:48.746665+00:00",
-        "category": "science",
-        "format": "myth_buster",
-        "hook_style": "question",
-        "duration_seconds": 17.9,
-        "avg_view_pct": 68.69,
-        "views": 726,
-        "engaged_views_90d": 147,
-        "sample_size": 147,
-        "sample_basis": "engaged_views_90d",
-        "sample_qualified": true
-      },
-      {
-        "id": "zWe9txQMrTw",
-        "title": "FIELD #001 — How airplanes carve a sky‑sized Swiss cheese #shorts",
-        "topic": "Fallstreak hole",
-        "created_at": "2026-10-05T20:07:41.803034+00:00",
-        "category": "nature",
-        "format": "creepy_true",
-        "hook_style": "disbelief",
-        "duration_seconds": 17.4,
-        "avg_view_pct": 69.95,
-        "views": 566,
-        "engaged_views_90d": 205,
-        "sample_size": 205,
-        "sample_basis": "engaged_views_90d",
-        "sample_qualified": true
-      },
-      {
-        "id": "XQjMkyKZPyQ",
-        "title": "Why millions bite open plastic water bags #shorts",
-        "topic": "water is sold in plastic sachets as a cheaper way of transporting and consuming drinking water, particularly in Africa.",
-        "created_at": "2026-09-30T16:55:19.500206+00:00",
-        "category": "food",
-        "format": "would_you_survive",
-        "hook_style": "bold_claim",
-        "duration_seconds": 38.4,
-        "avg_view_pct": 18.11,
-        "views": 3,
-        "engaged_views_90d": 1,
-        "sample_size": 1,
-        "sample_basis": "engaged_views_90d",
-        "sample_qualified": false
-      },
-      {
-        "id": "jnlRW0Ca1o8",
-        "title": "Surprising Facts About the Octopus #shorts",
-        "topic": "Octopus",
-        "created_at": "2026-09-24T18:04:58.142709+00:00",
-        "category": "science",
-        "format": "by_the_numbers",
-        "hook_style": "you_statement",
-        "duration_seconds": 30.6,
-        "avg_view_pct": 23.79,
-        "views": 1283,
-        "engaged_views_90d": 2,
-        "sample_size": 2,
-        "sample_basis": "engaged_views_90d",
-        "sample_qualified": false
-      },
-      {
-        "id": "q5lleO0lrkI",
-        "title": "The World's Highest Bottle Return Scheme #shorts",
-        "topic": "Germany charges a 25 cent deposit on every single-use drink bottle and can, and gets 98% of them back, the highest return rate of any deposit scheme in the world",
-        "created_at": "2026-09-24T00:10:42.207385+00:00",
-        "category": "geography",
-        "format": "facts3",
-        "hook_style": "bold_claim",
-        "duration_seconds": 32.6,
-        "avg_view_pct": 34.11,
-        "views": 44,
-        "engaged_views_90d": 9,
-        "sample_size": 9,
-        "sample_basis": "engaged_views_90d",
-        "sample_qualified": false
-      },
-      {
-        "id": "1ed_FohPwqs",
-        "title": "How the Largest Animal Ever Eats Tiny Prey #shorts",
-        "topic": "How Blue Whales Feed",
-        "created_at": "2026-10-01T17:15:58.611792+00:00",
-        "category": "animals",
-        "format": "scale_shock",
-        "hook_style": "question",
-        "duration_seconds": 23.0,
-        "avg_view_pct": 40.38,
-        "views": 1204,
-        "engaged_views_90d": 1,
-        "sample_size": 1,
-        "sample_basis": "engaged_views_90d",
-        "sample_qualified": false
-      },
-      {
-        "id": "SlY7iKy1K3o",
-        "title": "CASE #007 — Alcatraz Escape: The Head That Wasn't Real #shorts",
-        "topic": "DUNIA ki Sabse Badi Mystery",
-        "created_at": "2026-10-08T19:36:23.676718+00:00",
-        "category": "mysteries",
-        "format": "ranked_escalation",
-        "hook_style": "you_statement",
-        "duration_seconds": 19.7,
-        "avg_view_pct": 44.41,
-        "views": 79,
-        "engaged_views_90d": 26,
-        "sample_size": 26,
-        "sample_basis": "engaged_views_90d",
-        "sample_qualified": false
-      }
-    ]
+    "evaluated": 0,
+    "below_target": 0,
+    "qualified_evaluated": 0,
+    "qualified_below_target": 0,
+    "provisional_evaluated": 0,
+    "provisional_below_target": 0,
+    "shown": 0,
+    "videos": []
   },
   "subscribers": {
-    "net_90d": 7,
-    "views_90d": 2993,
-    "per_1k_views": 2.34,
+    "net_90d": 0,
+    "views_90d": 9092,
+    "per_1k_views": 0.0,
     "videos": 14,
-    "denominator_basis": "engaged_views",
-    "videos_with_engaged_views": 14,
-    "complete_engaged_view_coverage": true,
-    "days_to_500": 6428.6,
-    "days_to_1000": 12857.1
+    "denominator_basis": "public_views_fallback",
+    "videos_with_engaged_views": 0,
+    "complete_engaged_view_coverage": false,
+    "days_to_500": null,
+    "days_to_1000": null
   },
   "shorts_monetization": {
     "metric": "engaged_views",
-    "engaged_views_90d": 3328,
+    "engaged_views_90d": 0,
     "expanded_ypp_threshold": 3000000,
     "current_full_ypp_threshold": 10000000,
     "feb_2027_full_ypp_threshold": 20000000,
-    "expanded_threshold_progress": 0.001109,
-    "current_full_threshold_progress": 0.000333,
-    "feb_2027_full_threshold_progress": 0.000166,
+    "expanded_threshold_progress": 0.0,
+    "current_full_threshold_progress": 0.0,
+    "feb_2027_full_threshold_progress": 0.0,
     "public_videos": 37,
-    "videos_with_metric": 36,
-    "coverage": 0.973,
+    "videos_with_metric": 0,
+    "coverage": 0.0,
     "complete": false,
     "note": "Partial if coverage is below 100%; only YouTube Analytics engagedViews count toward this proxy."
   },
